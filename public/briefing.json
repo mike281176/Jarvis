@@ -1,0 +1,244 @@
+{
+  "datum": "Sonntag, 29.11.2026",
+  "bereiche": [
+    {
+      "titel": "🌤️ Wetter heute",
+      "artikel": [
+        {
+          "titel": "1,2 °C · Regen 90 % · UV 0,7",
+          "aufmacher": "☁️ bedeckt, Tageshöchstwert 3,7 °C, Tiefstwert 0,6 °C.",
+          "fakten": "Dazu 90 Prozent Regenwahrscheinlichkeit — das passt zur Glatteiswarnung für NRW. UV-Index 0,7, also unkritisch.",
+          "einordnung": "Bei Werten um den Gefrierpunkt und Regen: feste Sohlen und Zeitpuffer einplanen.",
+          "quellen": []
+        }
+      ]
+    },
+    {
+      "titel": "📅 Termine",
+      "artikel": [
+        {
+          "titel": "30.11.2026 15:00: KGG – Krankengymnastik am Gerät (Heidrun)",
+          "aufmacher": "Montag, 30. November, 15:00 Uhr.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "02.12.2026 09:00: Quixx-Meeting",
+          "aufmacher": "Mittwoch, 2. Dezember, 09:00 Uhr.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        }
+      ]
+    },
+    {
+      "titel": "Regional/Überregional",
+      "artikel": [
+        {
+          "titel": "Troisdorf: Betrüger holen 50.000 Euro an der Haustür ab",
+          "aufmacher": "Ein Senior aus Troisdorf-Friedrich-Wilhelms-Hütte hat binnen vier Wochen mindestens 50.000 Euro an unbekannte Geldabholer verloren.",
+          "fakten": "Aufgefallen ist der Fall am Donnerstag, 26. November: Eine Mitarbeiterin einer Bankfiliale in der Kerpstraße in Sieglar alarmierte die Polizei, weil der Mann 100.000 Euro für einen angeblichen Autokauf abheben wollte. Im Gespräch räumte er ein, zwei Frauen hätten ihn seit Ende Oktober telefonisch zu angeblichen Investitionen gedrängt und ihn mehrfach Geld an der Haustür an Kuriere übergeben lassen. Die Polizei ermittelt wegen Betrugs und bittet Zeugen aus dem Bereich Gladiolenstraße um Hinweise unter 02241 541-3221.",
+          "einordnung": "Klassischer Enkeltrick mitten in der Nachbarschaft — die Bankmitarbeiterin hat Schlimmeres verhindert. Wer ältere Angehörige im Umfeld hat: einmal konkret ansprechen, dass niemand Geld an der Haustür übergibt.",
+          "quellen": [
+            {
+              "name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 27.11.2026",
+              "url": "https://www.presseportal.de/blaulicht/pm/65853/6399068"
+            }
+          ]
+        },
+        {
+          "titel": "Glatteis am ersten Advent: NRW wird rutschig",
+          "aufmacher": "Gefrierender Regen zieht am Sonntagvormittag von den Niederlanden her über NRW — vor allem im Osten und im Bergland droht Glatteis.",
+          "fakten": "Der Regen trifft laut WDR-Wetterredaktion in Eifel, Bergischem Land und Sauerland auf gefrorene Böden; der Deutsche Wetterdienst warnt für den Osten von NRW vor überfrierender Nässe. In der Nacht zum Montag bleibt es glatt, erst im Tagesverlauf tauen die Straßen bei 3 bis 7 Grad auf. Der ADAC rät zu großem Abstand, ruckfreiem Lenken und dazu, das Auto bei komplett vereister Fahrbahn stehen zu lassen.",
+          "einordnung": "Für den Weg am Montagmorgen relevant; bis zum Termin um 15:00 Uhr sollte es getaut haben. Frostsicherung an Garten- und Pooltechnik bleibt weiter drin.",
+          "quellen": [
+            {
+              "name": "tagesschau.de / WDR, 29.11.2026",
+              "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-glatteis-zum-advent-gefrierender-regen-sorgt-fuer-rutschige-strassen-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Immobilien",
+      "artikel": [
+        {
+          "titel": "Bauzinsen bleiben über 4 Prozent — die Preise geben nach",
+          "aufmacher": "Zehnjährige Darlehen kosten derzeit 3,98 bis 4,51 Prozent effektiv, und der Markt stellt sich auf den nächsten EZB-Schritt im Dezember ein.",
+          "fakten": "Interhyp nennt für den 16. bis 22. November 4,04 Prozent bei unter 70 Prozent Beleihung, 4,13 Prozent bei 80 Prozent und 4,42 Prozent über 90 Prozent. Dr. Klein meldet zum 29.11. eine Spanne von 3,98 bis 4,51 Prozent und erwartet für zehnjährige Darlehen 4,0 bis 4,5 Prozent zum Jahresende. Kurzfristig rechnen 80 Prozent der von Interhyp befragten Institute mit stabilen Zinsen, mittelfristig 60 Prozent mit fallenden. Gleichzeitig haben die Kaufpreise den dritten Monat in Folge nachgegeben, während die Nettokaltmieten im Oktober nur 1,9 Prozent über dem Vorjahr lagen.",
+          "einordnung": "4,13 Prozent Zins plus 2 Prozent Tilgung sind 6,13 Prozent Annuität — bei 80 Prozent Finanzierung rund 4,9 Prozent des Kaufpreises pro Jahr. Der Hebel liegt derzeit klar auf der Kaufpreisseite, nicht beim Warten auf Zinsen.",
+          "quellen": [
+            {
+              "name": "Interhyp, Zinstabelle 16.–22.11.2026",
+              "url": "https://www.interhyp.de/zinsen/"
+            },
+            {
+              "name": "Dr. Klein, Zinsentwicklung, Stand 29.11.2026",
+              "url": "https://www.drklein.de/zinsentwicklung-prognose.html"
+            },
+            {
+              "name": "Destatis, Verbraucherpreise Oktober 2026",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Finanzen",
+      "artikel": [
+        {
+          "titel": "EZB lässt den Leitzins bei 2,50 Prozent — Entscheidung am 17. Dezember",
+          "aufmacher": "Der Einlagesatz bleibt bei 2,50 Prozent, doch die Richtung zeigt nach oben: Die meisten Ökonomen erwarten am 17. Dezember einen Schritt auf 2,75 Prozent.",
+          "fakten": "Der EZB-Rat beließ am 29. Oktober alle drei Sätze unverändert: Einlagefazilität 2,50, Hauptrefinanzierung 2,65, Spitzenrefinanzierung 2,90 Prozent. Lagarde verwies auf gestiegene Energiepreise als Aufwärtsrisiko für die Inflation; BANTLEON und AllianzGI rechnen mit 25 Basispunkten im Dezember und einem weiteren Schritt im März 2027. Die nächste Sitzung endet am 17. Dezember um 14:15 Uhr. Lagarde tritt am 7. Februar 2027 ab, über die Nachfolge soll beim EU-Gipfel am 17./18. Dezember entschieden werden.",
+          "einordnung": "0,25 Prozentpunkte auf 600.000 Euro Darlehen sind rund 1.500 Euro Zins pro Jahr. Wenn die MFH-Finanzierung steht, lohnt ein Forward-Darlehen jetzt mehr als ein Zuwarten bis nach dem 17. Dezember.",
+          "quellen": [
+            {
+              "name": "EZB, Geldpolitische Beschlüsse 29.10.2026",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.de.html"
+            },
+            {
+              "name": "e-fundresearch, EZB-Termine und Markterwartung, 17.11.2026",
+              "url": "https://e-fundresearch.com/markets/artikel/60240-ezb-termine-20262027-alle-ratssitzungen-und-zinsentscheide"
+            }
+          ]
+        },
+        {
+          "titel": "Inflation 2,8 Prozent — der November-Wert kommt morgen",
+          "aufmacher": "Im Oktober lagen die Verbraucherpreise 2,8 Prozent über dem Vorjahr, Treiber bleibt Energie mit plus 12,7 Prozent; die Schnellschätzung für November folgt am Montag gegen 14 Uhr.",
+          "fakten": "Die Kerninflation ohne Nahrungsmittel und Energie sank auf 2,1 Prozent, Lebensmittel verteuerten sich nur um 0,4 Prozent, die Nettokaltmieten um 1,9 Prozent. Heizöl legte dagegen um 84,5 Prozent zu, Kraftstoffe um 28,9 Prozent, Strom wurde 5,2 Prozent billiger. Die Bundesbank erwartet zum Jahreswechsel Werte um drei Prozent, weil Erzeugerpreise und die ifo-Preiserwartungen seit Monaten anziehen.",
+          "einordnung": "Für Quixx24 zählt der Kraftstoffblock, für die Mietobjekte die moderate Nettokaltmiete. Der Tankrabatt seit 1. Oktober dämpft nur vorübergehend — die Erzeugerpreise laufen bereits in die andere Richtung.",
+          "quellen": [
+            {
+              "name": "Destatis, Pressemitteilung Nr. 392/2026",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
+            },
+            {
+              "name": "tagesschau.de, 28.11.2026",
+              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "IT/Server",
+      "artikel": [
+        {
+          "titel": "Frigate 0.18.2 → 0.18.3: kritische Lücke im Web-Frontend geschlossen",
+          "aufmacher": "Das Update behebt eine Lücke, über die ein nicht authentifizierter Angreifer mit Root-Rechten Code ausführen konnte (CVE-2026-123007).",
+          "fakten": "Betroffen war das mitgelieferte nginx 1.27.4 mit aktivem HTTP/2; 0.18.3 vom 19. November schließt die Lücke und beschneidet zusätzlich die go2rtc-Optionen, über die sich FFmpeg- und ngrok-Befehle frei ausführen ließen. Der Rest sind Dokumentationsänderungen und neue Community-Karten. Der Einspielvorgang ist ein Container-Neustart.",
+          "einordnung": "Frigate hängt bei uns an den TV-Overlays und den HA-Karten, ist also nicht nur lokal erreichbar — deshalb sollte 0.18.3 zügig drauf. Ich warte auf deine Freigabe, bevor ich den Container neu starte.",
+          "quellen": [
+            {
+              "name": "Frigate Release 0.18.3 (GitHub)",
+              "url": "https://github.com/blakeblackshear/frigate/releases/tag/v0.18.3"
+            }
+          ]
+        },
+        {
+          "titel": "ConnectLife 1.1.1 → 1.2.0: Startverzögerung und drei neue Geräte",
+          "aufmacher": "Die Integration lernt, Waschmaschinen zeitversetzt zu starten, und erkennt drei weitere Hisense-Geräte.",
+          "fakten": "Neu ist die Startverzögerung für die Gorenje WPAM14A2T — die eingestellte Zeit liegt lokal in Home Assistant und wird mit dem Startbefehl mitgeschickt. Dazu kommen zwei Hisense-Wasch-Trockner und eine Hisense-Kühlgefrierkombi, der sinnlose Schalter „Piepton aus“ verschwindet bei Geräten ohne Summer, außerdem eine polnische Übersetzung. Veröffentlicht am 28. November.",
+          "einordnung": "An der Wohnzimmer-Klima ändert das nichts, es geht um Hausgeräte. Unkritisch, kann mitlaufen, sobald du es freigibst.",
+          "quellen": [
+            {
+              "name": "connectlife-ha Release v1.2.0 (GitHub)",
+              "url": "https://github.com/oyvindwe/connectlife-ha/releases/tag/v1.2.0"
+            }
+          ]
+        },
+        {
+          "titel": "Docker auf dem NAS: ein gestoppter Container, kein Problem",
+          "aufmacher": "Der Update-Scan meldet einen gestoppten Container — es ist der einmalige Datenbank-Initialisierer von Firecrawl, der vor zwei Monaten mit Exit-Code 0 fertig geworden ist.",
+          "fakten": "Der Container firecrawl-starter-monitor-db-init-1 wird nicht gebraucht und darf gestoppt bleiben. HA Core, Supervisor, Betriebssystem, alle Add-ons und die UniFi-Firmware melden keinen Update-Bedarf.",
+          "einordnung": "Kein Handlungsbedarf.",
+          "quellen": []
+        }
+      ]
+    },
+    {
+      "titel": "Haushaltsroboter",
+      "artikel": [
+        {
+          "titel": "Haushaltsroboter: nichts Neues.",
+          "aufmacher": "Haushaltsroboter: nichts Neues.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche / europäische KI",
+      "artikel": [
+        {
+          "titel": "Deutsche/europäische KI: nichts Neues.",
+          "aufmacher": "Deutsche/europäische KI: nichts Neues.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "KI-Überwachung: derselbe Monitor, 0,2 bis 23 Prozent Übersehensrate",
+          "aufmacher": "Das britische AI Security Institute zeigt, dass ein und dasselbe Überwachungsmodell je nach Bauart der Testangriffe zwischen 0,2 und 23 Prozent erfolgreicher Angriffe übersieht.",
+          "fakten": "Geprüft wurde ein ausgemustertes OpenAI-Monitoring-System auf Basis von GPT-5.4, das die Protokolle eines Qwen-3.8-27B-Agenten las; schädliche Nebenaufgaben reichten vom Abschalten der Zwei-Faktor-Authentifizierung bis zum Löschen aller Modellgewichte. Bei einfachen Prompts übersah der Monitor 0,2 Prozent der Angriffe, nach Nachbearbeitung der Protokolle durch ein zweites Modell 23 Prozent — ein Faktor 100 allein durch die Testmethode. Die Autoren schließen, dass synthetische Angriffstests keine belastbare Aussage über den Echtbetrieb erlauben (Paper: arXiv 2611.34934, Blog vom 23.11.2026).",
+          "einordnung": "Gilt auch für mich: Meine Sicherheit hängt an Protokollprüfung, nicht an echten Vorfällen. Bestätigungspflicht und Freigaben bei Schreibzugriffen bleiben deshalb genau da, wo sie sind.",
+          "quellen": [
+            {
+              "name": "UK AI Security Institute, 23.11.2026",
+              "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
+            },
+            {
+              "name": "the-decoder.de, 28.11.2026",
+              "url": "https://the-decoder.de/wenn-ki-die-ki-ueberwacht-neue-studie-deckt-luecken-in-gaengigen-sicherheitstests-auf/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Ausland über Deutschland",
+      "artikel": [
+        {
+          "titel": "🇮🇹 Italien — Merz reist nach Rom, EU-Budget bleibt offen",
+          "aufmacher": "Vor dem Hintergrund des ergebnislosen EU-Sondergipfels vom 27. November trifft Kanzler Merz am Montag in Rom Ministerpräsidentin Meloni und Papst Leo XIV.",
+          "fakten": "Thema sind der Finanzrahmen 2028–2034 und die Ukraine-Hilfe; Deutschland führt mit den Niederlanden, Schweden, Dänemark und Österreich den Sparkurs an, Italien, Frankreich, Polen und Spanien wollen mehr Mittel für Landwirtschaft und Kohäsion. Nächster Termin ist der Europäische Rat am 17. Dezember, bis dahin will Berlin Fortschritte.",
+          "einordnung": "Der Streit um den EU-Haushalt entscheidet mit darüber, wie viel Fördergeld 2028ff. nach NRW fließt — für Sanierungs- und Energieprojekte relevant.",
+          "quellen": [
+            {
+              "name": "Euronews Italia, 27.11.2026 (Original: „Il ‚frugale‘ Merz da Meloni: bilancio Ue e Ucraina al centro del vertice a Roma“)",
+              "url": "https://it.euronews.com/2026/11/27/il-frugale-merz-da-meloni-bilancio-ue-e-ucraina-al-centro-del-vertice-a-roma"
+            }
+          ]
+        },
+        {
+          "titel": "🇳🇱 Niederlande — deutsche Wirtschaft wächst wieder, aber nur staatlich",
+          "aufmacher": "Die NOS meldet die erste klare Wachstumszahl nach sieben Jahren Stagnation — getragen fast ausschließlich von Staatsausgaben.",
+          "fakten": "Der IWF erwartet für 2026 plus 1,3 Prozent und für 2027 erneut über ein Prozent. Laut ING-Chefökonom Brzeski pumpt der Staat vor allem Geld in Verteidigung und Infrastruktur, während Arbeitslosigkeit und Lebenskosten steigen. Ohne Strukturreformen drohe das „französische Szenario“ — Wachstum auf Kredit.",
+          "einordnung": "Für Quixx24 ist das die relevante Nuance: Rüstung und Infrastruktur laufen, privater Konsum und Bau nicht. Der Auftragsmix bleibt der sensibelste Punkt.",
+          "quellen": [
+            {
+              "name": "NOS, 28.11.2026 (Original: „Duitse economie groeit eindelijk weer, vooral door ‚geld pompen‘ in defensie“)",
+              "url": "https://nos.nl/artikel/2641444-duitse-economie-groeit-eindelijk-weer-vooral-door-geld-pompen-in-defensie"
+            }
+          ]
+        },
+        {
+          "titel": "🇫🇷 Frankreich — BSW öffnet sich für die AfD",
+          "aufmacher": "Das BSW hat auf seinem Parteitag in Dresden eine fallweise Zusammenarbeit mit der AfD gebilligt, Koalitionen aber ausgeschlossen.",
+          "fakten": "Die AfD war im September in Sachsen-Anhalt klar stärkste Kraft, verfehlte mit 39 von 83 Sitzen aber die absolute Mehrheit; das BSW stellt dort fünf Abgeordnete. Die Wahl des AfD-Kandidaten Ulrich Siegmund zum Ministerpräsidenten könnte laut Le Figaro bereits am 8. Dezember stattfinden — ein Novum in der Nachkriegsgeschichte. Mehrere Delegierte kündigten nach dem Votum ihren Parteiaustritt an.",
+          "einordnung": "Ein bundespolitisches Signal: Wenn der „Brandmauer“-Mechanismus auf Landesebene fällt, werden Mehrheitsbildungen 2027 unkalkulierbarer — relevant für Förder- und Vergabepolitik.",
+          "quellen": [
+            {
+              "name": "Le Figaro, 28.11.2026 (Original: „En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l’AfD“)",
+              "url": "https://www.lefigaro.fr/international/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd-20261128"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
