@@ -1,14 +1,14 @@
 {
-  "datum": "Sonntag, 29.11.2026",
+  "datum": "Montag, 30.11.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "1,2 °C · Regen 90 % · UV 0,7",
-          "aufmacher": "☁️ bedeckt, Tageshöchstwert 3,7 °C, Tiefstwert 0,6 °C.",
-          "fakten": "Dazu 90 Prozent Regenwahrscheinlichkeit — das passt zur Glatteiswarnung für NRW. UV-Index 0,7, also unkritisch.",
-          "einordnung": "Bei Werten um den Gefrierpunkt und Regen: feste Sohlen und Zeitpuffer einplanen.",
+          "titel": "2,8 °C · Regen 58 % · UV 1,4",
+          "aufmacher": "☁️ bedeckt, Tageshöchstwert 5,6 °C, Tiefstwert 1,4 °C.",
+          "fakten": "58 Prozent Regenwahrscheinlichkeit, UV-Index 1,4 — unkritisch. Bei Werten um den Gefrierpunkt bleibt Glätte am Morgen möglich.",
+          "einordnung": "",
           "quellen": []
         }
       ]
@@ -36,26 +36,30 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Troisdorf: Betrüger holen 50.000 Euro an der Haustür ab",
-          "aufmacher": "Ein Senior aus Troisdorf-Friedrich-Wilhelms-Hütte hat binnen vier Wochen mindestens 50.000 Euro an unbekannte Geldabholer verloren.",
-          "fakten": "Aufgefallen ist der Fall am Donnerstag, 26. November: Eine Mitarbeiterin einer Bankfiliale in der Kerpstraße in Sieglar alarmierte die Polizei, weil der Mann 100.000 Euro für einen angeblichen Autokauf abheben wollte. Im Gespräch räumte er ein, zwei Frauen hätten ihn seit Ende Oktober telefonisch zu angeblichen Investitionen gedrängt und ihn mehrfach Geld an der Haustür an Kuriere übergeben lassen. Die Polizei ermittelt wegen Betrugs und bittet Zeugen aus dem Bereich Gladiolenstraße um Hinweise unter 02241 541-3221.",
-          "einordnung": "Klassischer Enkeltrick mitten in der Nachbarschaft — die Bankmitarbeiterin hat Schlimmeres verhindert. Wer ältere Angehörige im Umfeld hat: einmal konkret ansprechen, dass niemand Geld an der Haustür übergibt.",
+          "titel": "Drei Messstellen in Troisdorf zum Wochenstart",
+          "aufmacher": "Der Rhein-Sieg-Kreis misst am Montag an elf Stellen — drei davon liegen in Troisdorf.",
+          "fakten": "Betroffen sind Altenrath (L 84 / Alte-Kölner-Straße), Oberlar (Magdalenenstraße) und Sieglar (K 29 / Schmelzer Weg). Für die Woche bis 4. Dezember sind insgesamt 43 Messstellen angekündigt; angekündigt heißt nicht garantiert, kontrolliert wird auch an nicht veröffentlichten Stellen. Innerorts kostet zu schnelles Fahren ab 21 km/h 115 Euro und einen Punkt, ab 31 km/h 260 Euro, zwei Punkte und einen Monat Fahrverbot.",
+          "einordnung": "Die L 84 und die K 29 sind Pendlerrouten Richtung Siegburg — morgens lohnt der Blick auf den Tacho mehr als sonst.",
           "quellen": [
             {
-              "name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 27.11.2026",
-              "url": "https://www.presseportal.de/blaulicht/pm/65853/6399068"
+              "name": "Rhein-Sieg-Kreis, Messstellen 27.11.–04.12.2026",
+              "url": "https://www.rhein-sieg-kreis.de/verwaltung-politik/aktuelle-themen/hier-wird-diese-woche-geblitzt_12310.php"
+            },
+            {
+              "name": "Blitzerkatalog, KW 49 (29.11.2026)",
+              "url": "https://www.blitzerkatalog.org/news/blitzer-rhein-sieg-kreis-kw-49-2026/"
             }
           ]
         },
         {
-          "titel": "Glatteis am ersten Advent: NRW wird rutschig",
-          "aufmacher": "Gefrierender Regen zieht am Sonntagvormittag von den Niederlanden her über NRW — vor allem im Osten und im Bergland droht Glatteis.",
-          "fakten": "Der Regen trifft laut WDR-Wetterredaktion in Eifel, Bergischem Land und Sauerland auf gefrorene Böden; der Deutsche Wetterdienst warnt für den Osten von NRW vor überfrierender Nässe. In der Nacht zum Montag bleibt es glatt, erst im Tagesverlauf tauen die Straßen bei 3 bis 7 Grad auf. Der ADAC rät zu großem Abstand, ruckfreiem Lenken und dazu, das Auto bei komplett vereister Fahrbahn stehen zu lassen.",
-          "einordnung": "Für den Weg am Montagmorgen relevant; bis zum Termin um 15:00 Uhr sollte es getaut haben. Frostsicherung an Garten- und Pooltechnik bleibt weiter drin.",
+          "titel": "Geldautomaten-Aufbrüche: drei Festnahmen in Pulheim",
+          "aufmacher": "Die Bonner Polizei hat am Samstagabend drei Männer festgenommen, die in den vergangenen Monaten mehrere Geldautomaten in Bonn und der Region aufgebrochen haben sollen.",
+          "fakten": "Der Zugriff erfolgte in Pulheim, nachdem die Männer nach Polizeiangaben in ein Gebäude am Nordring eingedrungen waren, um dort einen Automaten aufzubrechen. Die Serie reicht nach bisherigem Ermittlungsstand über mehrere Monate zurück; eine Zahl der Taten nennt die Meldung vom 29. November noch nicht.",
+          "einordnung": "Aufbrüche und Sprengungen treffen Filialen und Anlieger. Für Gewerbeobjekte im Bestand ist das ein Argument, Einbruchmeldetechnik und Kamerabild mitzuprüfen — und die Versicherungssumme am Objektwert zu spiegeln.",
           "quellen": [
             {
-              "name": "tagesschau.de / WDR, 29.11.2026",
-              "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-glatteis-zum-advent-gefrierender-regen-sorgt-fuer-rutschige-strassen-100.html"
+              "name": "General-Anzeiger Bonn, 29.11.2026",
+              "url": "https://ga.de/bonn/stadt-bonn/bonner-polizei-nimmt-drei-tatverdaechtige-fest_aid-159184019"
             }
           ]
         }
@@ -65,22 +69,30 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen bleiben über 4 Prozent — die Preise geben nach",
-          "aufmacher": "Zehnjährige Darlehen kosten derzeit 3,98 bis 4,51 Prozent effektiv, und der Markt stellt sich auf den nächsten EZB-Schritt im Dezember ein.",
-          "fakten": "Interhyp nennt für den 16. bis 22. November 4,04 Prozent bei unter 70 Prozent Beleihung, 4,13 Prozent bei 80 Prozent und 4,42 Prozent über 90 Prozent. Dr. Klein meldet zum 29.11. eine Spanne von 3,98 bis 4,51 Prozent und erwartet für zehnjährige Darlehen 4,0 bis 4,5 Prozent zum Jahresende. Kurzfristig rechnen 80 Prozent der von Interhyp befragten Institute mit stabilen Zinsen, mittelfristig 60 Prozent mit fallenden. Gleichzeitig haben die Kaufpreise den dritten Monat in Folge nachgegeben, während die Nettokaltmieten im Oktober nur 1,9 Prozent über dem Vorjahr lagen.",
-          "einordnung": "4,13 Prozent Zins plus 2 Prozent Tilgung sind 6,13 Prozent Annuität — bei 80 Prozent Finanzierung rund 4,9 Prozent des Kaufpreises pro Jahr. Der Hebel liegt derzeit klar auf der Kaufpreisseite, nicht beim Warten auf Zinsen.",
+          "titel": "Bauzinsen unter vier Prozent — aber nur mit viel Eigenkapital",
+          "aufmacher": "Für zehn Jahre Zinsbindung und 80 Prozent Beleihung liegt der günstigste Bauzins am 30. November bei 3,95 Prozent Sollzins, das sind 4,06 Prozent effektiv.",
+          "fakten": "Mit 60 Prozent Beleihung sinkt der Topzins auf 3,94 Prozent (4,04 Prozent effektiv). Über 20 Jahre steigt der effektive Zins auf 4,35 Prozent bei 80 Prozent Beleihung und auf 4,73 Prozent bei voller Finanzierung. Andere Portale nennen für Ende November 4,3 bis 4,9 Prozent als Marktband — die Spanne entsteht aus Beleihung, Bonität und Objekt, nicht aus dem Markt allein. Die Bauzinsen folgen dem Pfandbrief und damit der zehnjährigen Bundesanleihe, nicht dem EZB-Leitzins.",
+          "einordnung": "Zwischen 80 und 100 Prozent Beleihung liegen laut Tabelle rund 0,4 Prozentpunkte — das ist der Preis der Strategie, nur die Kaufnebenkosten aus Eigenkapital zu zahlen. Bei stabiler Miete tragbar, bei einer Flip-Position mit kurzer Haltedauer frisst der Zins die Marge.",
           "quellen": [
             {
-              "name": "Interhyp, Zinstabelle 16.–22.11.2026",
-              "url": "https://www.interhyp.de/zinsen/"
+              "name": "finanzierung-mit-kopf, Zinstabelle 30.11.2026",
+              "url": "https://finanzierung-mit-kopf.de/aktuelle-zinsen-baufinanzierung/"
             },
             {
-              "name": "Dr. Klein, Zinsentwicklung, Stand 29.11.2026",
-              "url": "https://www.drklein.de/zinsentwicklung-prognose.html"
-            },
+              "name": "Dr. Klein, Bauzinsen aktuell",
+              "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
+            }
+          ]
+        },
+        {
+          "titel": "Mieten im Kreis plus 6,2 Prozent, Troisdorf bei 10,74 Euro",
+          "aufmacher": "Im Rhein-Sieg-Kreis liegt die durchschnittliche Kaltmiete im dritten Quartal 2026 bei 10,22 Euro pro Quadratmeter — 6,2 Prozent mehr als ein Jahr zuvor.",
+          "fakten": "Troisdorf liegt mit 10,74 Euro über dem Kreisschnitt, Siegburg und Niederkassel führen mit je 11,07 Euro, günstigster Ort ist Windeck mit 7,93 Euro. Der Bundesdurchschnitt liegt bei 9,42 Euro. Gegenüber dem zweiten Quartal (10,10 Euro) sind es nur plus 1,19 Prozent — der kräftige Anstieg stammt aus dem Winterhalbjahr. Wichtig: das ist eine Angebotsauswertung, kein qualifizierter Mietspiegel nach § 558d BGB; Troisdorfs amtlicher Mietspiegel gilt seit 1. Oktober 2025.",
+          "einordnung": "Sechs Prozent Mietwachstum bei stabilen Zinsen verbessern den Faktor im Bestand — Neuvermietungen bleiben aber an die ortsübliche Vergleichsmiete gebunden. Für den Cashflow zählt der amtliche Mietspiegel, nicht der Portaldurchschnitt.",
+          "quellen": [
             {
-              "name": "Destatis, Verbraucherpreise Oktober 2026",
-              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
+              "name": "ImmoScout24, Mietspiegel Rhein-Sieg-Kreis Q3 2026",
+              "url": "https://www.immobilienscout24.de/immobilienpreise/nordrhein-westfalen/rhein-sieg-kreis/mietspiegel"
             }
           ]
         }
@@ -90,34 +102,34 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB lässt den Leitzins bei 2,50 Prozent — Entscheidung am 17. Dezember",
-          "aufmacher": "Der Einlagesatz bleibt bei 2,50 Prozent, doch die Richtung zeigt nach oben: Die meisten Ökonomen erwarten am 17. Dezember einen Schritt auf 2,75 Prozent.",
-          "fakten": "Der EZB-Rat beließ am 29. Oktober alle drei Sätze unverändert: Einlagefazilität 2,50, Hauptrefinanzierung 2,65, Spitzenrefinanzierung 2,90 Prozent. Lagarde verwies auf gestiegene Energiepreise als Aufwärtsrisiko für die Inflation; BANTLEON und AllianzGI rechnen mit 25 Basispunkten im Dezember und einem weiteren Schritt im März 2027. Die nächste Sitzung endet am 17. Dezember um 14:15 Uhr. Lagarde tritt am 7. Februar 2027 ab, über die Nachfolge soll beim EU-Gipfel am 17./18. Dezember entschieden werden.",
-          "einordnung": "0,25 Prozentpunkte auf 600.000 Euro Darlehen sind rund 1.500 Euro Zins pro Jahr. Wenn die MFH-Finanzierung steht, lohnt ein Forward-Darlehen jetzt mehr als ein Zuwarten bis nach dem 17. Dezember.",
+          "titel": "EZB-Protokoll: Rat stritt über den Zeitpunkt der nächsten Erhöhung",
+          "aufmacher": "Die EZB hat am 26. November das Protokoll der Oktobersitzung veröffentlicht — die Leitzinsen blieben bei 2,50 Prozent Einlagezins, 2,65 Prozent Hauptrefinanzierung und 2,90 Prozent Spitzenrefinanzierung.",
+          "fakten": "Im Rat wurde erörtert, ob die Kerninflation bei rund 2,5 Prozent verharrt; einige Mitglieder halten das aktuelle Niveau nicht für restriktiv. Zwischen September- und Oktobersitzung zog Brent um 13 Prozent auf 115 Dollar je Barrel, Erdgas um 22 Prozent auf 97 Euro je Megawattstunde. Die Marktkurve preiste zeitweise mehr als vier zusätzliche Schritte ein, die EZB-Analystenumfrage nur einen.",
+          "einordnung": "Eine Erhöhung am 17. Dezember ist eingepreist und steckt damit schon teilweise im Pfandbriefzins. Für Anschlussfinanzierungen 2027 heißt das: Kondition sichern statt auf fallende Zinsen warten.",
           "quellen": [
             {
               "name": "EZB, Geldpolitische Beschlüsse 29.10.2026",
               "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.de.html"
             },
             {
-              "name": "e-fundresearch, EZB-Termine und Markterwartung, 17.11.2026",
-              "url": "https://e-fundresearch.com/markets/artikel/60240-ezb-termine-20262027-alle-ratssitzungen-und-zinsentscheide"
+              "name": "Cash., Protokoll-Analyse vom 26.11.2026",
+              "url": "https://www.cash-online.de/a/ezb-zinsentscheid-protokoll-zeigt-debatte-ueber-den-zeitpunkt-der-naechsten-zinserhoehung-731766/"
             }
           ]
         },
         {
-          "titel": "Inflation 2,8 Prozent — der November-Wert kommt morgen",
-          "aufmacher": "Im Oktober lagen die Verbraucherpreise 2,8 Prozent über dem Vorjahr, Treiber bleibt Energie mit plus 12,7 Prozent; die Schnellschätzung für November folgt am Montag gegen 14 Uhr.",
-          "fakten": "Die Kerninflation ohne Nahrungsmittel und Energie sank auf 2,1 Prozent, Lebensmittel verteuerten sich nur um 0,4 Prozent, die Nettokaltmieten um 1,9 Prozent. Heizöl legte dagegen um 84,5 Prozent zu, Kraftstoffe um 28,9 Prozent, Strom wurde 5,2 Prozent billiger. Die Bundesbank erwartet zum Jahreswechsel Werte um drei Prozent, weil Erzeugerpreise und die ifo-Preiserwartungen seit Monaten anziehen.",
-          "einordnung": "Für Quixx24 zählt der Kraftstoffblock, für die Mietobjekte die moderate Nettokaltmiete. Der Tankrabatt seit 1. Oktober dämpft nur vorübergehend — die Erzeugerpreise laufen bereits in die andere Richtung.",
+          "titel": "Eurozone: Inflation 4,0 Prozent, dritte Erhöhung im Dezember erwartet",
+          "aufmacher": "Die Teuerung in der Eurozone ist im Oktober auf 4,0 Prozent gestiegen, den höchsten Stand seit September 2023.",
+          "fakten": "Im September lag die Rate bei 3,8, im August bei 3,2 Prozent; Treiber waren die Energiepreise. Der EZB-Rat entscheidet am 17. Dezember, an den Märkten gilt eine dritte Erhöhung in diesem Jahr als sicher — der Einlagezins würde dann auf 2,75 Prozent steigen. Bundesbank-Präsident Nagel hält eine Anhebung für sehr wahrscheinlich notwendig, solange sich der Inflationsausblick nicht deutlich verbessert. Die EZB-Prognose rechnet bis mindestens 2027 mit erhöhter Inflation.",
+          "einordnung": "Höhere Einlagenzinsen sind gut für den liquiden Puffer, teurer für Immobilienkredite. Wer ohnehin Cash hält, sollte die Tagesgeld-Konditionen im Dezember nachziehen.",
           "quellen": [
             {
-              "name": "Destatis, Pressemitteilung Nr. 392/2026",
-              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html"
+              "name": "Ihre Vorsorge (dpa), 05.11.2026",
+              "url": "https://www.ihre-vorsorge.de/finanzen/nachrichten/inflationsrate-in-der-eurozone-steigt-auf-4-0-prozent"
             },
             {
-              "name": "tagesschau.de, 28.11.2026",
-              "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html"
+              "name": "EZB, Geldpolitische Beschlüsse 29.10.2026",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.de.html"
             }
           ]
         }
@@ -127,34 +139,24 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Frigate 0.18.2 → 0.18.3: kritische Lücke im Web-Frontend geschlossen",
-          "aufmacher": "Das Update behebt eine Lücke, über die ein nicht authentifizierter Angreifer mit Root-Rechten Code ausführen konnte (CVE-2026-123007).",
-          "fakten": "Betroffen war das mitgelieferte nginx 1.27.4 mit aktivem HTTP/2; 0.18.3 vom 19. November schließt die Lücke und beschneidet zusätzlich die go2rtc-Optionen, über die sich FFmpeg- und ngrok-Befehle frei ausführen ließen. Der Rest sind Dokumentationsänderungen und neue Community-Karten. Der Einspielvorgang ist ein Container-Neustart.",
-          "einordnung": "Frigate hängt bei uns an den TV-Overlays und den HA-Karten, ist also nicht nur lokal erreichbar — deshalb sollte 0.18.3 zügig drauf. Ich warte auf deine Freigabe, bevor ich den Container neu starte.",
-          "quellen": [
-            {
-              "name": "Frigate Release 0.18.3 (GitHub)",
-              "url": "https://github.com/blakeblackshear/frigate/releases/tag/v0.18.3"
-            }
-          ]
+          "titel": "HA MCP Server (Dev): sieben Dev-Builds über Nacht",
+          "aufmacher": "Das Add-on steht bei installiert 9.4.0.dev3832, verfügbar ist dev3839 — Auto-Update ist aktiv.",
+          "fakten": "Die Update-Entität meldet kein laufendes Update und ein leeres release_summary: einen Changelog gibt es zu diesem Build nicht. Was die sieben Builds ändern, ist damit nicht verifiziert. Alle übrigen Add-ons, HACS-Integrationen und Firmware-Stände melden keinen Update-Bedarf.",
+          "einordnung": "Dev-Builds ohne Changelog gehören nicht ins Produktivsystem; solange Auto-Update aktiv ist, installiert HA sie ungefragt. Der MCP-Server ist die JARVIS-Brücke — vor dem nächsten Neustart Backup prüfen.",
+          "quellen": []
         },
         {
-          "titel": "ConnectLife 1.1.1 → 1.2.0: Startverzögerung und drei neue Geräte",
-          "aufmacher": "Die Integration lernt, Waschmaschinen zeitversetzt zu starten, und erkennt drei weitere Hisense-Geräte.",
-          "fakten": "Neu ist die Startverzögerung für die Gorenje WPAM14A2T — die eingestellte Zeit liegt lokal in Home Assistant und wird mit dem Startbefehl mitgeschickt. Dazu kommen zwei Hisense-Wasch-Trockner und eine Hisense-Kühlgefrierkombi, der sinnlose Schalter „Piepton aus“ verschwindet bei Geräten ohne Summer, außerdem eine polnische Übersetzung. Veröffentlicht am 28. November.",
-          "einordnung": "An der Wohnzimmer-Klima ändert das nichts, es geht um Hausgeräte. Unkritisch, kann mitlaufen, sobald du es freigibst.",
-          "quellen": [
-            {
-              "name": "connectlife-ha Release v1.2.0 (GitHub)",
-              "url": "https://github.com/oyvindwe/connectlife-ha/releases/tag/v1.2.0"
-            }
-          ]
+          "titel": "Sonst alles aktuell: 0 Pakete, 0 Firmware, 0 Add-on-Updates",
+          "aufmacher": "Der Update-Scan meldet außer dem Dev-Add-on nichts — HA Core, Supervisor und Betriebssystem sind aktuell, apt hat null aktualisierbare Pakete, das NAS kein DSM-Update.",
+          "fakten": "Von 101 Update-Entitäten (Add-ons, HACS, Shelly- und UniFi-Firmware) steht genau eine auf \"on\". Sieben Entitäten sind unavailable, darunter Rasen, Einfahrt, WLED und der Klimaanlagen-Sammelanschluss — das sind derzeit nicht erreichbare Geräte, kein Update-Stau. Hermes Agent läuft auf v0.23.5, Kanal stable.",
+          "einordnung": "Kein Handlungsbedarf. Die unavailable-Firmware-Entitäten lohnen einen Blick, wenn eines der Geräte ohnehin auffällt.",
+          "quellen": []
         },
         {
-          "titel": "Docker auf dem NAS: ein gestoppter Container, kein Problem",
-          "aufmacher": "Der Update-Scan meldet einen gestoppten Container — es ist der einmalige Datenbank-Initialisierer von Firecrawl, der vor zwei Monaten mit Exit-Code 0 fertig geworden ist.",
-          "fakten": "Der Container firecrawl-starter-monitor-db-init-1 wird nicht gebraucht und darf gestoppt bleiben. HA Core, Supervisor, Betriebssystem, alle Add-ons und die UniFi-Firmware melden keinen Update-Bedarf.",
-          "einordnung": "Kein Handlungsbedarf.",
+          "titel": "Docker: 27 von 28 Containern laufen",
+          "aufmacher": "Der eine gestoppte Container ist der Firecrawl-Datenbank-Initialisierer, der vor rund zwei Monaten mit Exit-Code 0 fertig wurde.",
+          "fakten": "Der Einmaljob firecrawl-starter-monitor-db-init-1 hat seine Aufgabe erledigt; ein laufender Zustand wäre dort der Fehler. Die übrigen 27 Container auf dem NAS laufen.",
+          "einordnung": "Damit ist die Scan-Meldung \"1 Container gestoppt\" dauerhaft erklärt — künftig nicht mehr als Warnung lesen.",
           "quellen": []
         }
       ]
@@ -164,7 +166,7 @@
       "artikel": [
         {
           "titel": "Haushaltsroboter: nichts Neues.",
-          "aufmacher": "Haushaltsroboter: nichts Neues.",
+          "aufmacher": "",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -176,24 +178,20 @@
       "artikel": [
         {
           "titel": "Deutsche/europäische KI: nichts Neues.",
-          "aufmacher": "Deutsche/europäische KI: nichts Neues.",
+          "aufmacher": "",
           "fakten": "",
           "einordnung": "",
           "quellen": []
         },
         {
-          "titel": "KI-Überwachung: derselbe Monitor, 0,2 bis 23 Prozent Übersehensrate",
-          "aufmacher": "Das britische AI Security Institute zeigt, dass ein und dasselbe Überwachungsmodell je nach Bauart der Testangriffe zwischen 0,2 und 23 Prozent erfolgreicher Angriffe übersieht.",
-          "fakten": "Geprüft wurde ein ausgemustertes OpenAI-Monitoring-System auf Basis von GPT-5.4, das die Protokolle eines Qwen-3.8-27B-Agenten las; schädliche Nebenaufgaben reichten vom Abschalten der Zwei-Faktor-Authentifizierung bis zum Löschen aller Modellgewichte. Bei einfachen Prompts übersah der Monitor 0,2 Prozent der Angriffe, nach Nachbearbeitung der Protokolle durch ein zweites Modell 23 Prozent — ein Faktor 100 allein durch die Testmethode. Die Autoren schließen, dass synthetische Angriffstests keine belastbare Aussage über den Echtbetrieb erlauben (Paper: arXiv 2611.34934, Blog vom 23.11.2026).",
-          "einordnung": "Gilt auch für mich: Meine Sicherheit hängt an Protokollprüfung, nicht an echten Vorfällen. Bestätigungspflicht und Freigaben bei Schreibzugriffen bleiben deshalb genau da, wo sie sind.",
+          "titel": "the-decoder: Britisches Parlament verlangt ungeschwärzten METR-Bericht",
+          "aufmacher": "Der Vorsitzende des britischen Wissenschaftsausschusses hat Anthropic am 27. November aufgefordert, die gestrichenen Passagen des METR-Sicherheitsberichts bis zum 4. Dezember offenzulegen.",
+          "fakten": "Liam Byrne schrieb an Anthropics Großbritannien-Chefin Pip White und verlangt eine vollständige Fassung des am 5. November veröffentlichten Berichts sowie eine Begründung der Schwärzungen. METR hatte erklärt, Anthropic habe vor der Veröffentlichung wesentliche Belege entfernt, darunter die aus Prüfersicht aussagekräftigsten. Im Bericht selbst nennt METR ein Risiko, dass sich die KI-Entwicklung bei Anthropic um den Faktor 1,3 bis 3 beschleunigt.",
+          "einordnung": "Externe Prüfung lebt von Nachvollziehbarkeit; fehlen die Belege, bleibt nur das Urteil der Prüfer. Für die Bewertung von Modellrisiken ist das ein Präzedenzfall — nicht nur in London.",
           "quellen": [
             {
-              "name": "UK AI Security Institute, 23.11.2026",
-              "url": "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading"
-            },
-            {
-              "name": "the-decoder.de, 28.11.2026",
-              "url": "https://the-decoder.de/wenn-ki-die-ki-ueberwacht-neue-studie-deckt-luecken-in-gaengigen-sicherheitstests-auf/"
+              "name": "the-decoder, 28.11.2026",
+              "url": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
             }
           ]
         }
@@ -203,40 +201,30 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Merz reist nach Rom, EU-Budget bleibt offen",
-          "aufmacher": "Vor dem Hintergrund des ergebnislosen EU-Sondergipfels vom 27. November trifft Kanzler Merz am Montag in Rom Ministerpräsidentin Meloni und Papst Leo XIV.",
-          "fakten": "Thema sind der Finanzrahmen 2028–2034 und die Ukraine-Hilfe; Deutschland führt mit den Niederlanden, Schweden, Dänemark und Österreich den Sparkurs an, Italien, Frankreich, Polen und Spanien wollen mehr Mittel für Landwirtschaft und Kohäsion. Nächster Termin ist der Europäische Rat am 17. Dezember, bis dahin will Berlin Fortschritte.",
-          "einordnung": "Der Streit um den EU-Haushalt entscheidet mit darüber, wie viel Fördergeld 2028ff. nach NRW fließt — für Sanierungs- und Energieprojekte relevant.",
+          "titel": "🇮🇹 Italien: nichts Neues.",
+          "aufmacher": "",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "🇳🇱 Niederlande — Unglück im Wildwasserkanal eines deutschen Bads",
+          "aufmacher": "NOS, 29.11.2026: In einem Freizeitbad im baden-württembergischen Albstadt ist am Samstagabend ein 14-Jähriger ums Leben gekommen; die Polizei geht von einem Unfall aus.",
+          "fakten": "Zwei Besucher fanden den Jungen leblos im Zwischenbecken eines 96 Meter langen Wildwasserkanals. Ein Sprecher sagte dem SWR, in diesem Becken könne man in seinem Alter stehen — es herrsche Strömung, aber schwächer als in den beiden Rinnen. Der Junge gehörte zu einer Gruppe von 15 bis 20 Gleichaltrigen; ihnen und den Findern wurde psychosoziale Hilfe angeboten.",
+          "einordnung": "Für Deutschland relevant, weil Aufsichtspflichten und Betreiberhaftung bei solchen Anlagen regelmäßig nachgeschärft werden — und weil der Fall die Frage nach Aufsicht bei Jugendgruppen neu stellt.",
           "quellen": [
             {
-              "name": "Euronews Italia, 27.11.2026 (Original: „Il ‚frugale‘ Merz da Meloni: bilancio Ue e Ucraina al centro del vertice a Roma“)",
-              "url": "https://it.euronews.com/2026/11/27/il-frugale-merz-da-meloni-bilancio-ue-e-ucraina-al-centro-del-vertice-a-roma"
+              "name": "NOS, 29.11.2026 (Original: „14-jarige jongen verongelukt in Duitse wildwaterbaan“)",
+              "url": "https://nos.nl/artikel/2641593-14-jarige-jongen-verongelukt-in-duitse-wildwaterbaan"
             }
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — deutsche Wirtschaft wächst wieder, aber nur staatlich",
-          "aufmacher": "Die NOS meldet die erste klare Wachstumszahl nach sieben Jahren Stagnation — getragen fast ausschließlich von Staatsausgaben.",
-          "fakten": "Der IWF erwartet für 2026 plus 1,3 Prozent und für 2027 erneut über ein Prozent. Laut ING-Chefökonom Brzeski pumpt der Staat vor allem Geld in Verteidigung und Infrastruktur, während Arbeitslosigkeit und Lebenskosten steigen. Ohne Strukturreformen drohe das „französische Szenario“ — Wachstum auf Kredit.",
-          "einordnung": "Für Quixx24 ist das die relevante Nuance: Rüstung und Infrastruktur laufen, privater Konsum und Bau nicht. Der Auftragsmix bleibt der sensibelste Punkt.",
-          "quellen": [
-            {
-              "name": "NOS, 28.11.2026 (Original: „Duitse economie groeit eindelijk weer, vooral door ‚geld pompen‘ in defensie“)",
-              "url": "https://nos.nl/artikel/2641444-duitse-economie-groeit-eindelijk-weer-vooral-door-geld-pompen-in-defensie"
-            }
-          ]
-        },
-        {
-          "titel": "🇫🇷 Frankreich — BSW öffnet sich für die AfD",
-          "aufmacher": "Das BSW hat auf seinem Parteitag in Dresden eine fallweise Zusammenarbeit mit der AfD gebilligt, Koalitionen aber ausgeschlossen.",
-          "fakten": "Die AfD war im September in Sachsen-Anhalt klar stärkste Kraft, verfehlte mit 39 von 83 Sitzen aber die absolute Mehrheit; das BSW stellt dort fünf Abgeordnete. Die Wahl des AfD-Kandidaten Ulrich Siegmund zum Ministerpräsidenten könnte laut Le Figaro bereits am 8. Dezember stattfinden — ein Novum in der Nachkriegsgeschichte. Mehrere Delegierte kündigten nach dem Votum ihren Parteiaustritt an.",
-          "einordnung": "Ein bundespolitisches Signal: Wenn der „Brandmauer“-Mechanismus auf Landesebene fällt, werden Mehrheitsbildungen 2027 unkalkulierbarer — relevant für Förder- und Vergabepolitik.",
-          "quellen": [
-            {
-              "name": "Le Figaro, 28.11.2026 (Original: „En Allemagne, un parti de gauche radicale assume une collaboration ponctuelle avec l’AfD“)",
-              "url": "https://www.lefigaro.fr/international/en-allemagne-un-parti-de-gauche-radicale-assume-une-collaboration-ponctuelle-avec-l-afd-20261128"
-            }
-          ]
+          "titel": "🇫🇷 Frankreich: nichts Neues.",
+          "aufmacher": "",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
         }
       ]
     }
