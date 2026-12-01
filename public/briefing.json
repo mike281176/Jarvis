@@ -1,13 +1,13 @@
 {
-  "datum": "Montag, 30.11.2026",
+  "datum": "Dienstag, 01.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "2,8 °C · Regen 58 % · UV 1,4",
-          "aufmacher": "☁️ bedeckt, Tageshöchstwert 5,6 °C, Tiefstwert 1,4 °C.",
-          "fakten": "58 Prozent Regenwahrscheinlichkeit, UV-Index 1,4 — unkritisch. Bei Werten um den Gefrierpunkt bleibt Glätte am Morgen möglich.",
+          "titel": "1,1 °C · Regen 0 % · UV 1,4",
+          "aufmacher": "⛅ leicht bewölkt, Tageshöchstwert 5,4 °C, Tiefstwert 0,9 °C.",
+          "fakten": "Keine Niederschläge angekündigt, UV-Index 1,4 — unkritisch. Bei Werten um den Gefrierpunkt am Morgen mit Glätte auf Brücken und Nebenstraßen rechnen.",
           "einordnung": "",
           "quellen": []
         }
@@ -16,13 +16,6 @@
     {
       "titel": "📅 Termine",
       "artikel": [
-        {
-          "titel": "30.11.2026 15:00: KGG – Krankengymnastik am Gerät (Heidrun)",
-          "aufmacher": "Montag, 30. November, 15:00 Uhr.",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
         {
           "titel": "02.12.2026 09:00: Quixx-Meeting",
           "aufmacher": "Mittwoch, 2. Dezember, 09:00 Uhr.",
@@ -36,30 +29,30 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Drei Messstellen in Troisdorf zum Wochenstart",
-          "aufmacher": "Der Rhein-Sieg-Kreis misst am Montag an elf Stellen — drei davon liegen in Troisdorf.",
-          "fakten": "Betroffen sind Altenrath (L 84 / Alte-Kölner-Straße), Oberlar (Magdalenenstraße) und Sieglar (K 29 / Schmelzer Weg). Für die Woche bis 4. Dezember sind insgesamt 43 Messstellen angekündigt; angekündigt heißt nicht garantiert, kontrolliert wird auch an nicht veröffentlichten Stellen. Innerorts kostet zu schnelles Fahren ab 21 km/h 115 Euro und einen Punkt, ab 31 km/h 260 Euro, zwei Punkte und einen Monat Fahrverbot.",
-          "einordnung": "Die L 84 und die K 29 sind Pendlerrouten Richtung Siegburg — morgens lohnt der Blick auf den Tacho mehr als sonst.",
+          "titel": "Siegstrecke sieben Monate dicht — zeitweise bis Troisdorf und Siegburg",
+          "aufmacher": "Von Sonntag, 13. Dezember 2026, bis Freitag, 9. Juli 2027 ist die Siegstrecke zwischen Hennef und Siegen voll gesperrt — zeitweise reicht das bis Troisdorf und Siegburg.",
+          "fakten": "Die DB InfraGO erneuert zwischen Troisdorf und Siegen rund 24 Kilometer Gleis, tauscht 40.000 Schwellen, 90.000 Tonnen Schotter und 16 Weichen und modernisiert drei Brücken sowie mehrere Bahnhöfe; mehr als 100 Millionen Euro fließen in die Maßnahmen auf 80 Streckenkilometern. Der General-Anzeiger meldete am 30. November, dass die Sperrung zeitweise bis Siegburg und Troisdorf ausgeweitet wird. Ersatzverkehr, Ersatzhaltestellen und Fahrpläne stehen unter zuginfo.nrw.",
+          "einordnung": "Sieben Monate Umweg Richtung Siegburg, Hennef und Siegerland: Pendelzeiten früher einplanen und regionale Termine anders takten.",
           "quellen": [
             {
-              "name": "Rhein-Sieg-Kreis, Messstellen 27.11.–04.12.2026",
-              "url": "https://www.rhein-sieg-kreis.de/verwaltung-politik/aktuelle-themen/hier-wird-diese-woche-geblitzt_12310.php"
+              "name": "DB InfraGO: Modernisierung der Siegstrecke (26.11.2026)",
+              "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/db-infrago-beginnt-im-dezember-2026-mit-umfassender-modernisierung-der-siegstrecke.html"
             },
             {
-              "name": "Blitzerkatalog, KW 49 (29.11.2026)",
-              "url": "https://www.blitzerkatalog.org/news/blitzer-rhein-sieg-kreis-kw-49-2026/"
+              "name": "General-Anzeiger Bonn: Siegstrecke ab Dezember gesperrt (30.11.2026)",
+              "url": "https://www.ga.de/region/sieg-und-rhein/siegburg/deutsche-bahn-siegstrecke-ab-dezember-gesperrt-details_aid-159036675"
             }
           ]
         },
         {
-          "titel": "Geldautomaten-Aufbrüche: drei Festnahmen in Pulheim",
-          "aufmacher": "Die Bonner Polizei hat am Samstagabend drei Männer festgenommen, die in den vergangenen Monaten mehrere Geldautomaten in Bonn und der Region aufgebrochen haben sollen.",
-          "fakten": "Der Zugriff erfolgte in Pulheim, nachdem die Männer nach Polizeiangaben in ein Gebäude am Nordring eingedrungen waren, um dort einen Automaten aufzubrechen. Die Serie reicht nach bisherigem Ermittlungsstand über mehrere Monate zurück; eine Zahl der Taten nennt die Meldung vom 29. November noch nicht.",
-          "einordnung": "Aufbrüche und Sprengungen treffen Filialen und Anlieger. Für Gewerbeobjekte im Bestand ist das ein Argument, Einbruchmeldetechnik und Kamerabild mitzuprüfen — und die Versicherungssumme am Objektwert zu spiegeln.",
+          "titel": "Rentenreform: Kanzleramt berät stundenlang, Ergebnis offen",
+          "aufmacher": "Die Koalition hat am Montag über die Rentenreform verhandelt — ein Ergebnis ist bis zum Dienstagmorgen nicht bekannt.",
+          "fakten": "Im Kanzleramt saßen die Fraktionsspitzen von Union und SPD, Arbeitsminister Alexander Schweitzer (SPD), Kanzleramtsministerin Nina Warken und Innenminister Alexander Dobrindt zusammen. Strittig sind die abschlagsfreie Rente nach 45 Beitragsjahren, die Minijob-Regelung und die Generationengerechtigkeit. Das Regelrentenalter liegt derzeit bei 66 Jahren und vier Monaten; rund 30 Prozent aller neuen Altersrenten gehen an besonders langjährig Versicherte.",
+          "einordnung": "Wer ohne Pflichtbeiträge vorsorgt, sollte die Reform nicht zur Planungsgrundlage machen — Entnahme- und Depotstrategie bleiben der tragende Teil.",
           "quellen": [
             {
-              "name": "General-Anzeiger Bonn, 29.11.2026",
-              "url": "https://ga.de/bonn/stadt-bonn/bonner-polizei-nimmt-drei-tatverdaechtige-fest_aid-159184019"
+              "name": "tagesschau: Schweigen nach Rentengesprächen im Kanzleramt (01.12.2026)",
+              "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
             }
           ]
         }
@@ -69,30 +62,18 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen unter vier Prozent — aber nur mit viel Eigenkapital",
-          "aufmacher": "Für zehn Jahre Zinsbindung und 80 Prozent Beleihung liegt der günstigste Bauzins am 30. November bei 3,95 Prozent Sollzins, das sind 4,06 Prozent effektiv.",
-          "fakten": "Mit 60 Prozent Beleihung sinkt der Topzins auf 3,94 Prozent (4,04 Prozent effektiv). Über 20 Jahre steigt der effektive Zins auf 4,35 Prozent bei 80 Prozent Beleihung und auf 4,73 Prozent bei voller Finanzierung. Andere Portale nennen für Ende November 4,3 bis 4,9 Prozent als Marktband — die Spanne entsteht aus Beleihung, Bonität und Objekt, nicht aus dem Markt allein. Die Bauzinsen folgen dem Pfandbrief und damit der zehnjährigen Bundesanleihe, nicht dem EZB-Leitzins.",
-          "einordnung": "Zwischen 80 und 100 Prozent Beleihung liegen laut Tabelle rund 0,4 Prozentpunkte — das ist der Preis der Strategie, nur die Kaufnebenkosten aus Eigenkapital zu zahlen. Bei stabiler Miete tragbar, bei einer Flip-Position mit kurzer Haltedauer frisst der Zins die Marge.",
+          "titel": "Bauzinsen: 3,86 Prozent mit Eigenkapital, 4,29 Prozent bei 90 Prozent Beleihung",
+          "aufmacher": "Zehnjährige Baufinanzierungen kosten derzeit 3,86 Prozent effektiv bei 60 Prozent Beleihung — bei 90 Prozent sind es 4,29 Prozent.",
+          "fakten": "Das Zinsupdate vom 27. November weist für 15 Jahre 4,53 und für 30 Jahre 4,92 Prozent aus; die 0,43 Punkte Unterschied zwischen 60 und 90 Prozent Beleihung kosten bei 100.000 Euro Darlehen rund 35 Euro im Monat. Finanztip nennt für den Zehn-Jahres-Kredit 4,3 bis 4,4 Prozent, sieht die Zinsen seit November nahe der 4,5-Prozent-Marke und hält kurzfristig Schwankungen von 0,1 bis 0,2 Punkten in beide Richtungen für möglich.",
+          "einordnung": "Maximaler Hebel bedeutet praktisch immer der 90-Prozent-Satz — der Aufschlag ist der Preis der Strategie. Nach der Ankaufsphase lohnt es, die Refinanzierung bei mehreren Banken parallel anzufragen statt bei der ersten zu verlängern.",
           "quellen": [
             {
-              "name": "finanzierung-mit-kopf, Zinstabelle 30.11.2026",
-              "url": "https://finanzierung-mit-kopf.de/aktuelle-zinsen-baufinanzierung/"
+              "name": "Baufivergleich: Bauzinsen Dezember 2026 (Stand 27.11.2026)",
+              "url": "https://baufivergleich.de/aktuelle-zinsen/"
             },
             {
-              "name": "Dr. Klein, Bauzinsen aktuell",
-              "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
-            }
-          ]
-        },
-        {
-          "titel": "Mieten im Kreis plus 6,2 Prozent, Troisdorf bei 10,74 Euro",
-          "aufmacher": "Im Rhein-Sieg-Kreis liegt die durchschnittliche Kaltmiete im dritten Quartal 2026 bei 10,22 Euro pro Quadratmeter — 6,2 Prozent mehr als ein Jahr zuvor.",
-          "fakten": "Troisdorf liegt mit 10,74 Euro über dem Kreisschnitt, Siegburg und Niederkassel führen mit je 11,07 Euro, günstigster Ort ist Windeck mit 7,93 Euro. Der Bundesdurchschnitt liegt bei 9,42 Euro. Gegenüber dem zweiten Quartal (10,10 Euro) sind es nur plus 1,19 Prozent — der kräftige Anstieg stammt aus dem Winterhalbjahr. Wichtig: das ist eine Angebotsauswertung, kein qualifizierter Mietspiegel nach § 558d BGB; Troisdorfs amtlicher Mietspiegel gilt seit 1. Oktober 2025.",
-          "einordnung": "Sechs Prozent Mietwachstum bei stabilen Zinsen verbessern den Faktor im Bestand — Neuvermietungen bleiben aber an die ortsübliche Vergleichsmiete gebunden. Für den Cashflow zählt der amtliche Mietspiegel, nicht der Portaldurchschnitt.",
-          "quellen": [
-            {
-              "name": "ImmoScout24, Mietspiegel Rhein-Sieg-Kreis Q3 2026",
-              "url": "https://www.immobilienscout24.de/immobilienpreise/nordrhein-westfalen/rhein-sieg-kreis/mietspiegel"
+              "name": "Finanztip: Aktuelle Bauzinsen (Stand 27.11.2026)",
+              "url": "https://www.finanztip.de/baufinanzierung/hypothekenzinsen/"
             }
           ]
         }
@@ -102,34 +83,14 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB-Protokoll: Rat stritt über den Zeitpunkt der nächsten Erhöhung",
-          "aufmacher": "Die EZB hat am 26. November das Protokoll der Oktobersitzung veröffentlicht — die Leitzinsen blieben bei 2,50 Prozent Einlagezins, 2,65 Prozent Hauptrefinanzierung und 2,90 Prozent Spitzenrefinanzierung.",
-          "fakten": "Im Rat wurde erörtert, ob die Kerninflation bei rund 2,5 Prozent verharrt; einige Mitglieder halten das aktuelle Niveau nicht für restriktiv. Zwischen September- und Oktobersitzung zog Brent um 13 Prozent auf 115 Dollar je Barrel, Erdgas um 22 Prozent auf 97 Euro je Megawattstunde. Die Marktkurve preiste zeitweise mehr als vier zusätzliche Schritte ein, die EZB-Analystenumfrage nur einen.",
-          "einordnung": "Eine Erhöhung am 17. Dezember ist eingepreist und steckt damit schon teilweise im Pfandbriefzins. Für Anschlussfinanzierungen 2027 heißt das: Kondition sichern statt auf fallende Zinsen warten.",
+          "titel": "Inflation im November auf 2,6 Prozent gefallen",
+          "aufmacher": "Die Inflationsrate in Deutschland sinkt vorläufig auf 2,6 Prozent, nach 2,8 Prozent im Oktober.",
+          "fakten": "Gegenüber Oktober gingen die Verbraucherpreise um 0,5 Prozent zurück. Die Kernrate ohne Nahrungsmittel und Energie liegt bei 2,2 Prozent, Energie verteuert sich noch um 9,6 Prozent (Oktober 12,7 Prozent, September 15,1 Prozent). Endgültige Zahlen veröffentlicht Destatis am 10. Dezember; die EZB entscheidet am 17. Dezember, der Einlagesatz liegt seit 16. September bei 2,50 Prozent.",
+          "einordnung": "Die Gesamtrate fällt, die Kernrate bleibt über dem Ziel — das spricht gegen eine schnelle Zinssenkung und damit gegen sinkende Bauzinsen.",
           "quellen": [
             {
-              "name": "EZB, Geldpolitische Beschlüsse 29.10.2026",
-              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.de.html"
-            },
-            {
-              "name": "Cash., Protokoll-Analyse vom 26.11.2026",
-              "url": "https://www.cash-online.de/a/ezb-zinsentscheid-protokoll-zeigt-debatte-ueber-den-zeitpunkt-der-naechsten-zinserhoehung-731766/"
-            }
-          ]
-        },
-        {
-          "titel": "Eurozone: Inflation 4,0 Prozent, dritte Erhöhung im Dezember erwartet",
-          "aufmacher": "Die Teuerung in der Eurozone ist im Oktober auf 4,0 Prozent gestiegen, den höchsten Stand seit September 2023.",
-          "fakten": "Im September lag die Rate bei 3,8, im August bei 3,2 Prozent; Treiber waren die Energiepreise. Der EZB-Rat entscheidet am 17. Dezember, an den Märkten gilt eine dritte Erhöhung in diesem Jahr als sicher — der Einlagezins würde dann auf 2,75 Prozent steigen. Bundesbank-Präsident Nagel hält eine Anhebung für sehr wahrscheinlich notwendig, solange sich der Inflationsausblick nicht deutlich verbessert. Die EZB-Prognose rechnet bis mindestens 2027 mit erhöhter Inflation.",
-          "einordnung": "Höhere Einlagenzinsen sind gut für den liquiden Puffer, teurer für Immobilienkredite. Wer ohnehin Cash hält, sollte die Tagesgeld-Konditionen im Dezember nachziehen.",
-          "quellen": [
-            {
-              "name": "Ihre Vorsorge (dpa), 05.11.2026",
-              "url": "https://www.ihre-vorsorge.de/finanzen/nachrichten/inflationsrate-in-der-eurozone-steigt-auf-4-0-prozent"
-            },
-            {
-              "name": "EZB, Geldpolitische Beschlüsse 29.10.2026",
-              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.de.html"
+              "name": "Destatis: Inflationsrate November 2026 voraussichtlich +2,6 % (30.11.2026)",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
             }
           ]
         }
@@ -139,24 +100,22 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "HA MCP Server (Dev): sieben Dev-Builds über Nacht",
-          "aufmacher": "Das Add-on steht bei installiert 9.4.0.dev3832, verfügbar ist dev3839 — Auto-Update ist aktiv.",
-          "fakten": "Die Update-Entität meldet kein laufendes Update und ein leeres release_summary: einen Changelog gibt es zu diesem Build nicht. Was die sieben Builds ändern, ist damit nicht verifiziert. Alle übrigen Add-ons, HACS-Integrationen und Firmware-Stände melden keinen Update-Bedarf.",
-          "einordnung": "Dev-Builds ohne Changelog gehören nicht ins Produktivsystem; solange Auto-Update aktiv ist, installiert HA sie ungefragt. Der MCP-Server ist die JARVIS-Brücke — vor dem nächsten Neustart Backup prüfen.",
-          "quellen": []
+          "titel": "Home Assistant: zwei Integrationen mit Update, Rest aktuell",
+          "aufmacher": "Der HA MCP Server (Dev) und die Bosch-SHC-Integration haben neue Versionen — sonst ist nichts offen.",
+          "fakten": "MCP Server (Dev): 9.4.0.dev3862 auf dev3868, Auto-Update aktiv. Bosch Smart Home Controller: v0.12.47 auf v0.12.50 — Raumklima-Entitäten behalten beim Wiedereinschalten ihren Auto- oder Handbetrieb, ein einzelner Heizkörperthermostat gibt seinen Temperatur-Offset an Better Thermostat weiter, die Deprecation-Warnungen für Home Assistant 2026.12 sind behoben. Alle übrigen Integrationen, Add-ons und Firmware-Stände: keine offenen Updates.",
+          "einordnung": "Das Bosch-Update lohnt, wenn Better Thermostat mit den Bosch-Thermostaten gekoppelt ist; der Dev-Kanal des MCP-Servers zieht ohnehin selbst.",
+          "quellen": [
+            {
+              "name": "boschshc-hass v0.12.50 Release Notes",
+              "url": "https://github.com/tschamm/boschshc-hass/releases/tag/v0.12.50"
+            }
+          ]
         },
         {
-          "titel": "Sonst alles aktuell: 0 Pakete, 0 Firmware, 0 Add-on-Updates",
-          "aufmacher": "Der Update-Scan meldet außer dem Dev-Add-on nichts — HA Core, Supervisor und Betriebssystem sind aktuell, apt hat null aktualisierbare Pakete, das NAS kein DSM-Update.",
-          "fakten": "Von 101 Update-Entitäten (Add-ons, HACS, Shelly- und UniFi-Firmware) steht genau eine auf \"on\". Sieben Entitäten sind unavailable, darunter Rasen, Einfahrt, WLED und der Klimaanlagen-Sammelanschluss — das sind derzeit nicht erreichbare Geräte, kein Update-Stau. Hermes Agent läuft auf v0.23.5, Kanal stable.",
-          "einordnung": "Kein Handlungsbedarf. Die unavailable-Firmware-Entitäten lohnen einen Blick, wenn eines der Geräte ohnehin auffällt.",
-          "quellen": []
-        },
-        {
-          "titel": "Docker: 27 von 28 Containern laufen",
-          "aufmacher": "Der eine gestoppte Container ist der Firecrawl-Datenbank-Initialisierer, der vor rund zwei Monaten mit Exit-Code 0 fertig wurde.",
-          "fakten": "Der Einmaljob firecrawl-starter-monitor-db-init-1 hat seine Aufgabe erledigt; ein laufender Zustand wäre dort der Fehler. Die übrigen 27 Container auf dem NAS laufen.",
-          "einordnung": "Damit ist die Scan-Meldung \"1 Container gestoppt\" dauerhaft erklärt — künftig nicht mehr als Warnung lesen.",
+          "titel": "Docker: 27 von 28 Containern laufen — der Ausreißer ist ein Altlast-Skript",
+          "aufmacher": "Der eine gestoppte Container ist kein Ausfall, sondern ein einmaliger Datenbank-Init von Firecrawl.",
+          "fakten": "Betroffen ist firecrawl-starter-monitor-db-init-1, beendet mit Exit-Code 0 vor rund zwei Monaten. Alle 27 übrigen Container laufen; weder Pakete noch Firmware oder Add-ons melden Updates.",
+          "einordnung": "Kein Handlungsbedarf — die Zeile taucht im Scan nur auf, weil der Container nie entfernt wurde.",
           "quellen": []
         }
       ]
@@ -177,21 +136,26 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Deutsche/europäische KI: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "the-decoder: Britisches Parlament verlangt ungeschwärzten METR-Bericht",
-          "aufmacher": "Der Vorsitzende des britischen Wissenschaftsausschusses hat Anthropic am 27. November aufgefordert, die gestrichenen Passagen des METR-Sicherheitsberichts bis zum 4. Dezember offenzulegen.",
-          "fakten": "Liam Byrne schrieb an Anthropics Großbritannien-Chefin Pip White und verlangt eine vollständige Fassung des am 5. November veröffentlichten Berichts sowie eine Begründung der Schwärzungen. METR hatte erklärt, Anthropic habe vor der Veröffentlichung wesentliche Belege entfernt, darunter die aus Prüfersicht aussagekräftigsten. Im Bericht selbst nennt METR ein Risiko, dass sich die KI-Entwicklung bei Anthropic um den Faktor 1,3 bis 3 beschleunigt.",
-          "einordnung": "Externe Prüfung lebt von Nachvollziehbarkeit; fehlen die Belege, bleibt nur das Urteil der Prüfer. Für die Bewertung von Modellrisiken ist das ein Präzedenzfall — nicht nur in London.",
+          "titel": "Mistral veröffentlicht Clipstral — offenes Multimodell für Bild- und Videosuche",
+          "aufmacher": "Mistral hat am 30. November Mistral Multimodal Embed vorgestellt: ein offenes Modell mit 1,2 Milliarden Parametern, das Bilder, Videos und Text in einem gemeinsamen Vektorraum abbildet.",
+          "fakten": "1,24 Milliarden Parameter (409 Millionen Vision, 50 Millionen Video, 783 Millionen Text), 1024-dimensionale Embeddings, Apache-2.0-Lizenz, Gewichte und Code auf Hugging Face. Laut Mistral die beste Bild- und Video-Retrieval-Leistung unter offenen multimodalen Modellen bis 4 Milliarden Parameter; Eingaben in nativer Auflösung, Videos mit 16 Frames, Text beliebiger Länge und in mehreren Sprachen.",
+          "einordnung": "Damit wird eine lokale Suche über gescannte Paperless-Dokumente und Bilder ohne Cloud realistisch — genau der Weg, den RAG und Vault verfolgen.",
           "quellen": [
             {
-              "name": "the-decoder, 28.11.2026",
-              "url": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
+              "name": "Mistral: Introducing Mistral Multimodal Embed (30.11.2026)",
+              "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+            }
+          ]
+        },
+        {
+          "titel": "the-decoder: Claude soll eine Schwachstelle in Post-Quanten-Kryptografie gefunden haben",
+          "aufmacher": "Anthropic will diese Woche ein kryptanalytisches Ergebnis veröffentlichen, das vollständig durch Prompting von Claude entstanden sein soll.",
+          "fakten": "Nach Angaben des Forschers Nadim Kobeissi betrifft es gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ablösen sollen — nicht RSA selbst und nicht Bitcoin oder Ethereum. Diese Verfahren wären demnach für einen Angreifer mit Quantencomputer angreifbar; solche Rechner existieren bislang nicht. Für heutige Angreifer bleiben sie nach Einschätzung des Sicherheitsforschers Jack Cable sicher.",
+          "einordnung": "Für Zertifikate, VPN und Backups ändert sich heute nichts — relevant wird es erst bei Schlüsseln, die Jahrzehnte halten sollen.",
+          "quellen": [
+            {
+              "name": "THE DECODER: Claude und gitterbasierte Kryptografie (30.11.2026)",
+              "url": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
             }
           ]
         }
@@ -201,30 +165,40 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "🇳🇱 Niederlande — Unglück im Wildwasserkanal eines deutschen Bads",
-          "aufmacher": "NOS, 29.11.2026: In einem Freizeitbad im baden-württembergischen Albstadt ist am Samstagabend ein 14-Jähriger ums Leben gekommen; die Polizei geht von einem Unfall aus.",
-          "fakten": "Zwei Besucher fanden den Jungen leblos im Zwischenbecken eines 96 Meter langen Wildwasserkanals. Ein Sprecher sagte dem SWR, in diesem Becken könne man in seinem Alter stehen — es herrsche Strömung, aber schwächer als in den beiden Rinnen. Der Junge gehörte zu einer Gruppe von 15 bis 20 Gleichaltrigen; ihnen und den Findern wurde psychosoziale Hilfe angeboten.",
-          "einordnung": "Für Deutschland relevant, weil Aufsichtspflichten und Betreiberhaftung bei solchen Anlagen regelmäßig nachgeschärft werden — und weil der Fall die Frage nach Aufsicht bei Jugendgruppen neu stellt.",
+          "titel": "🇮🇹 Italien — Merz in Rom: offen für deutsche Beteiligung am Kampfjet GCAP",
+          "aufmacher": "Meloni hat Merz am Montag in Rom empfangen und sich offen für eine deutsche Beteiligung am Kampfjet-Programm GCAP gezeigt, eine Erweiterung müsse aber mit den Gründungspartnern Großbritannien und Japan abgestimmt werden. Merz sagte, nach dem Scheitern des deutsch-französischen Projekts wolle er mit anderen europäischen Partnern einen Jet der sechsten Generation entwickeln und die Verteidigungsminister mit der Industrie sprechen lassen. Beim EU-Haushalt bleiben die Differenzen: Italien drängt auf ein Rollover der NGEU-Rückzahlungen, gemeinsame Schulden sind weiter strittig.",
+          "fakten": "ANSA, 30.11.2026 — Original: «Meloni riceve Merz: 'Favorevoli a coinvolgere la Germania nel progetto Gcap'».",
+          "einordnung": "Für Deutschland relevant, weil Berlin nach dem Ende des französischen Gemeinschaftsprojekts sichtbar neue Industriepartner sucht.",
           "quellen": [
             {
-              "name": "NOS, 29.11.2026 (Original: „14-jarige jongen verongelukt in Duitse wildwaterbaan“)",
-              "url": "https://nos.nl/artikel/2641593-14-jarige-jongen-verongelukt-in-duitse-wildwaterbaan"
+              "name": "ANSA (IT), 30.11.2026",
+              "url": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-riceve-merz-favorevoli-a-coinvolgere-la-germania-nel-progetto-gcap_ae020a9f-1702-436a-9bcb-fa48f9ef8f47.html"
             }
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
+          "titel": "🇳🇱 Niederlande — Trier: Festnahme nach Sperrung des Weihnachtsmarkts",
+          "aufmacher": "Die Polizei in Trier hat einen 22-jährigen Austauschstudenten aus Jordanien festgenommen, nachdem der Weihnachtsmarkt am frühen Nachmittag aus Vorsicht geschlossen worden war. Der Markt öffnete um 18 Uhr wieder; der Hinweis kam nach dpa-Angaben von einem ausländischen Geheimdienst, die Polizei durchsuchte eine Studentenwohnung im Stadtteil Olewig. NOS ordnet den Fall vor dem Hintergrund der Anschläge auf deutsche Weihnachtsmärkte 2016 in Berlin und 2024 in Magdeburg ein.",
+          "fakten": "NOS, 30.11.2026 — Original: «Verdachte (22) aangehouden in Trier om dreiging waardoor kerstmarkt sloot».",
+          "einordnung": "Für deutsche Städte heißt das: Die Sicherheitsauflagen für Weihnachtsmärkte bleiben hoch — auch im Rhein-Sieg-Kreis.",
+          "quellen": [
+            {
+              "name": "NOS (NL), 30.11.2026",
+              "url": "https://nos.nl/artikel/2641670-verdachte-22-aangehouden-in-trier-om-dreiging-waardoor-kerstmarkt-sloot"
+            }
+          ]
+        },
+        {
+          "titel": "🇫🇷 Frankreich — Le Figaro: Trier und die Debatte nach Magdeburg",
+          "aufmacher": "Le Figaro berichtet über die Sperrung des Trierer Weihnachtsmarkts und zitiert die Polizei, der Ursprung der Gefahr lasse sich derzeit nicht sicher lokalisieren; die Beamten rieten, größere Menschenansammlungen in der Innenstadt zu meiden. Der Artikel stellt den Fall in die Reihe der Anschläge von Berlin 2016 mit elf und Magdeburg 2024 mit sechs Toten und verweist auf verstärkte Sicherheitskräfte und Fahrzeugsperren. Die französische Presse liest den Vorfall damit vor allem als Beitrag zur deutschen Debatte über Sicherheit und Einwanderung.",
+          "fakten": "Le Figaro, 30.11.2026 — Original: «Allemagne : la police ferme le marché de Noël de Trèves en raison d'une «menace» pour la sécurité».",
+          "einordnung": "Die Wahrnehmung unterscheidet sich: Paris schaut auf die politische Debatte, nicht auf den Einzelfall.",
+          "quellen": [
+            {
+              "name": "Le Figaro (FR), 30.11.2026",
+              "url": "https://www.lefigaro.fr/international/allemagne-la-police-ferme-le-marche-de-noel-de-treves-en-raison-d-une-menace-potentielle-pour-la-securite-20261130"
+            }
+          ]
         }
       ]
     }
