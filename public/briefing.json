@@ -1,13 +1,13 @@
 {
-  "datum": "Dienstag, 01.12.2026",
+  "datum": "Mittwoch, 02.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "1,1 °C · Regen 0 % · UV 1,4",
-          "aufmacher": "⛅ leicht bewölkt, Tageshöchstwert 5,4 °C, Tiefstwert 0,9 °C.",
-          "fakten": "Keine Niederschläge angekündigt, UV-Index 1,4 — unkritisch. Bei Werten um den Gefrierpunkt am Morgen mit Glätte auf Brücken und Nebenstraßen rechnen.",
+          "titel": "2,6 °C · Regen 2 % · UV 0,2",
+          "aufmacher": "☁️ bedeckt, Tageshöchstwert 5,6 °C, Tiefstwert 1,5 °C.",
+          "fakten": "Kaum Niederschlag (2 %) und praktisch keine UV-Strahlung. Die Temperatur bleibt den ganzen Tag im einstelligen Bereich — morgens ist mit Glätte auf Brücken zu rechnen.",
           "einordnung": "",
           "quellen": []
         }
@@ -29,30 +29,18 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Siegstrecke sieben Monate dicht — zeitweise bis Troisdorf und Siegburg",
-          "aufmacher": "Von Sonntag, 13. Dezember 2026, bis Freitag, 9. Juli 2027 ist die Siegstrecke zwischen Hennef und Siegen voll gesperrt — zeitweise reicht das bis Troisdorf und Siegburg.",
-          "fakten": "Die DB InfraGO erneuert zwischen Troisdorf und Siegen rund 24 Kilometer Gleis, tauscht 40.000 Schwellen, 90.000 Tonnen Schotter und 16 Weichen und modernisiert drei Brücken sowie mehrere Bahnhöfe; mehr als 100 Millionen Euro fließen in die Maßnahmen auf 80 Streckenkilometern. Der General-Anzeiger meldete am 30. November, dass die Sperrung zeitweise bis Siegburg und Troisdorf ausgeweitet wird. Ersatzverkehr, Ersatzhaltestellen und Fahrpläne stehen unter zuginfo.nrw.",
-          "einordnung": "Sieben Monate Umweg Richtung Siegburg, Hennef und Siegerland: Pendelzeiten früher einplanen und regionale Termine anders takten.",
+          "titel": "Rechte Rheinstrecke: Züge zwischen Troisdorf und Wiesbaden rollen ab 11. Dezember wieder",
+          "aufmacher": "Nach der Korridorsanierung kehrt der Verkehr auf der rechten Rheinstrecke schrittweise zurück — zuerst rollen Güterzüge, zwei Tage später der Nahverkehr.",
+          "fakten": "Die DB InfraGO startet am Abend des 11. Dezember mit einzelnen Güterzügen, ab dem 13. Dezember fahren RE 8 und RB 27 zwischen Mönchengladbach und Koblenz sowie die Rheingau-Linie RB 10 wieder planmäßig bis Wiesbaden. Der neue Rheingau-Loreley-Express (RE 19) folgt erst am 20. Dezember, weil die Neufahrzeuge verspätet geliefert werden. Zwischen Troisdorf und Bonn-Beuel geht das neue Betriebskonzept samt S-Bahn-Verbindung nach Köln in Betrieb, die Ersatzbusse fahren zunächst parallel weiter.",
+          "einordnung": "Für Pendler aus Troisdorf und Beuel ist der 13. Dezember der Stichtag — bis dahin bleiben Ersatzverkehr und längere Fahrzeiten bestehen. Zusammen mit der Siegstreckensperrung ab 13. Dezember wird der Bahnknoten Troisdorf damit gleichzeitig entlastet und belastet.",
           "quellen": [
             {
-              "name": "DB InfraGO: Modernisierung der Siegstrecke (26.11.2026)",
-              "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/db-infrago-beginnt-im-dezember-2026-mit-umfassender-modernisierung-der-siegstrecke.html"
+              "name": "Deutsche Bahn, 01.12.2026",
+              "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Korridorsanierung-Troisdorf-Wiesbaden-Zugverkehr-soll-schrittweise-starten-14106662"
             },
             {
-              "name": "General-Anzeiger Bonn: Siegstrecke ab Dezember gesperrt (30.11.2026)",
-              "url": "https://www.ga.de/region/sieg-und-rhein/siegburg/deutsche-bahn-siegstrecke-ab-dezember-gesperrt-details_aid-159036675"
-            }
-          ]
-        },
-        {
-          "titel": "Rentenreform: Kanzleramt berät stundenlang, Ergebnis offen",
-          "aufmacher": "Die Koalition hat am Montag über die Rentenreform verhandelt — ein Ergebnis ist bis zum Dienstagmorgen nicht bekannt.",
-          "fakten": "Im Kanzleramt saßen die Fraktionsspitzen von Union und SPD, Arbeitsminister Alexander Schweitzer (SPD), Kanzleramtsministerin Nina Warken und Innenminister Alexander Dobrindt zusammen. Strittig sind die abschlagsfreie Rente nach 45 Beitragsjahren, die Minijob-Regelung und die Generationengerechtigkeit. Das Regelrentenalter liegt derzeit bei 66 Jahren und vier Monaten; rund 30 Prozent aller neuen Altersrenten gehen an besonders langjährig Versicherte.",
-          "einordnung": "Wer ohne Pflichtbeiträge vorsorgt, sollte die Reform nicht zur Planungsgrundlage machen — Entnahme- und Depotstrategie bleiben der tragende Teil.",
-          "quellen": [
-            {
-              "name": "tagesschau: Schweigen nach Rentengesprächen im Kanzleramt (01.12.2026)",
-              "url": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html"
+              "name": "General-Anzeiger, 01.12.2026",
+              "url": "https://ga.de/news/wirtschaft/regional/bahn-schickt-zunaechst-gueterzuege-auf-die-rechte-rheinstrecke_aid-159309445"
             }
           ]
         }
@@ -62,18 +50,18 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen: 3,86 Prozent mit Eigenkapital, 4,29 Prozent bei 90 Prozent Beleihung",
-          "aufmacher": "Zehnjährige Baufinanzierungen kosten derzeit 3,86 Prozent effektiv bei 60 Prozent Beleihung — bei 90 Prozent sind es 4,29 Prozent.",
-          "fakten": "Das Zinsupdate vom 27. November weist für 15 Jahre 4,53 und für 30 Jahre 4,92 Prozent aus; die 0,43 Punkte Unterschied zwischen 60 und 90 Prozent Beleihung kosten bei 100.000 Euro Darlehen rund 35 Euro im Monat. Finanztip nennt für den Zehn-Jahres-Kredit 4,3 bis 4,4 Prozent, sieht die Zinsen seit November nahe der 4,5-Prozent-Marke und hält kurzfristig Schwankungen von 0,1 bis 0,2 Punkten in beide Richtungen für möglich.",
-          "einordnung": "Maximaler Hebel bedeutet praktisch immer der 90-Prozent-Satz — der Aufschlag ist der Preis der Strategie. Nach der Ankaufsphase lohnt es, die Refinanzierung bei mehreren Banken parallel anzufragen statt bei der ersten zu verlängern.",
+          "titel": "Bauzinsen geben leicht nach — bei Vollfinanzierung bleiben es 4,38 Prozent effektiv",
+          "aufmacher": "Die Bauzinsen sind seit dem Oktober-Hoch leicht gesunken, der Aufschlag für wenig Eigenkapital bleibt aber der teuerste Teil der Rechnung.",
+          "fakten": "Am 2. Dezember liegt der günstigste Zehnjahreszins bei 3,87 Prozent Sollzins und 3,97 Prozent effektiv bei 80 Prozent Beleihung; bei 100 Prozent Finanzierung sind es 4,26 Prozent Sollzins und 4,38 Prozent effektiv. Baufi24 notiert 4,08 Prozent nominal bei 90 Prozent Beleihung, nach 4,10 Prozent am Vortag. Im Oktober hatte die Rendite der zehnjährigen Bundesanleihe ein 17-Jahres-Hoch erreicht, die Bauzinsen lagen zeitweise bei knapp 4,5 Prozent; für 2027 erwartet Baufi24 eine Spanne von 4,0 bis 4,3 Prozent.",
+          "einordnung": "Für die Hebel-Strategie zählt die 100-Prozent-Zeile: 4,38 Prozent effektiv muss der Cashflow tragen, wenn nur die Kaufnebenkosten aus Eigenkapital kommen. Warten auf die EZB bringt dabei wenig — die Bauzinsen folgen der Anleiherendite, nicht dem Leitzins.",
           "quellen": [
             {
-              "name": "Baufivergleich: Bauzinsen Dezember 2026 (Stand 27.11.2026)",
-              "url": "https://baufivergleich.de/aktuelle-zinsen/"
+              "name": "finanzierung-mit-kopf.de, Stand 02.12.2026",
+              "url": "https://finanzierung-mit-kopf.de/aktuelle-zinsen-baufinanzierung"
             },
             {
-              "name": "Finanztip: Aktuelle Bauzinsen (Stand 27.11.2026)",
-              "url": "https://www.finanztip.de/baufinanzierung/hypothekenzinsen/"
+              "name": "Baufi24, Stand 02.12.2026",
+              "url": "https://www.baufi24.de/bauzinsen"
             }
           ]
         }
@@ -83,14 +71,18 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "Inflation im November auf 2,6 Prozent gefallen",
-          "aufmacher": "Die Inflationsrate in Deutschland sinkt vorläufig auf 2,6 Prozent, nach 2,8 Prozent im Oktober.",
-          "fakten": "Gegenüber Oktober gingen die Verbraucherpreise um 0,5 Prozent zurück. Die Kernrate ohne Nahrungsmittel und Energie liegt bei 2,2 Prozent, Energie verteuert sich noch um 9,6 Prozent (Oktober 12,7 Prozent, September 15,1 Prozent). Endgültige Zahlen veröffentlicht Destatis am 10. Dezember; die EZB entscheidet am 17. Dezember, der Einlagesatz liegt seit 16. September bei 2,50 Prozent.",
-          "einordnung": "Die Gesamtrate fällt, die Kernrate bleibt über dem Ziel — das spricht gegen eine schnelle Zinssenkung und damit gegen sinkende Bauzinsen.",
+          "titel": "EZB dürfte am 17. Dezember auf 2,75 Prozent erhöhen",
+          "aufmacher": "Die Notenbank hebt den Leitzins voraussichtlich ein weiteres Mal an — obwohl die Teuerung in Frankreich und Spanien im November gefallen ist.",
+          "fakten": "Seit dem 29. Oktober liegen Einlagenzins bei 2,50 Prozent, Hauptrefinanzierungssatz bei 2,65 Prozent und Spitzenrefinanzierungssatz bei 2,90 Prozent. In einer Reuters-Umfrage unter 71 Ökonomen rechneten alle mit 2,75 Prozent nach der Sitzung am 17. Dezember; rund 65 Prozent sehen darin bereits den Höchststand, ein Viertel erwartet einen weiteren Schritt im ersten Quartal 2027. Die Teuerung im Euroraum lag im Oktober bei 4,0 Prozent, in Deutschland zuletzt bei 2,6 Prozent. Frankreich meldete für November vorläufig 2,9 Prozent, Spanien 4,1 Prozent.",
+          "einordnung": "Steigende Zinsen stützen Tagesgeld, verteuern aber Anschlussfinanzierungen — bei geplanten Refinanzierungen mehrerer Objekte ein Argument für längere Zinsbindung, solange die Konditionen noch bei 4 Prozent liegen.",
           "quellen": [
             {
-              "name": "Destatis: Inflationsrate November 2026 voraussichtlich +2,6 % (30.11.2026)",
-              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+              "name": "Cash., 27.11.2026",
+              "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-oekonomen-erwarten-zinserhoehung-trotz-sinkender-inflation-731937"
+            },
+            {
+              "name": "CHECK24, Stand 01.12.2026",
+              "url": "https://www.check24.de/konto-kredit/ratgeber/zinsentwicklung"
             }
           ]
         }
@@ -100,22 +92,22 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Home Assistant: zwei Integrationen mit Update, Rest aktuell",
-          "aufmacher": "Der HA MCP Server (Dev) und die Bosch-SHC-Integration haben neue Versionen — sonst ist nichts offen.",
-          "fakten": "MCP Server (Dev): 9.4.0.dev3862 auf dev3868, Auto-Update aktiv. Bosch Smart Home Controller: v0.12.47 auf v0.12.50 — Raumklima-Entitäten behalten beim Wiedereinschalten ihren Auto- oder Handbetrieb, ein einzelner Heizkörperthermostat gibt seinen Temperatur-Offset an Better Thermostat weiter, die Deprecation-Warnungen für Home Assistant 2026.12 sind behoben. Alle übrigen Integrationen, Add-ons und Firmware-Stände: keine offenen Updates.",
-          "einordnung": "Das Bosch-Update lohnt, wenn Better Thermostat mit den Bosch-Thermostaten gekoppelt ist; der Dev-Kanal des MCP-Servers zieht ohnehin selbst.",
+          "titel": "Zigbee2MQTT 2.14.4 liegt bereit — reine Gerätepflege",
+          "aufmacher": "Das Update vom 1. Dezember bringt fast ausschließlich neuen Geräte-Support, keine Breaking Changes.",
+          "fakten": "Neu sind unter anderem Erkennungszonen und Personenverfolgung beim Aqara FP400, die Anzeigeausrichtung beim SONOFF TRVZB, Wochenpläne für Thermosphere-Thermostate und ein Überlastschutz bei Third Reality. Dazu Firmware-Updates für mehrere Namron- und Plugwise-Geräte. Installiert ist 2.14.3-1, verfügbar 2.14.4-1; Auto-Update ist aktiv.",
+          "einordnung": "Unkritisch, betrifft bei mir vor allem Thermostate und Präsenzmelder — Installation zusammen mit dem nächsten HA-Backup.",
           "quellen": [
             {
-              "name": "boschshc-hass v0.12.50 Release Notes",
-              "url": "https://github.com/tschamm/boschshc-hass/releases/tag/v0.12.50"
+              "name": "Zigbee2MQTT Releases (2.14.4)",
+              "url": "https://github.com/Koenkk/zigbee2mqtt/releases"
             }
           ]
         },
         {
-          "titel": "Docker: 27 von 28 Containern laufen — der Ausreißer ist ein Altlast-Skript",
-          "aufmacher": "Der eine gestoppte Container ist kein Ausfall, sondern ein einmaliger Datenbank-Init von Firecrawl.",
-          "fakten": "Betroffen ist firecrawl-starter-monitor-db-init-1, beendet mit Exit-Code 0 vor rund zwei Monaten. Alle 27 übrigen Container laufen; weder Pakete noch Firmware oder Add-ons melden Updates.",
-          "einordnung": "Kein Handlungsbedarf — die Zeile taucht im Scan nur auf, weil der Container nie entfernt wurde.",
+          "titel": "MCP-Server bekommt neuen Dev-Build, ein Docker-Container steht",
+          "aufmacher": "Beim HA MCP Server (Dev) ist ein neuer Dev-Build verfügbar, der Container-Watchdog meldet zusätzlich einen gestoppten Dienst.",
+          "fakten": "Der Home Assistant MCP Server (Dev) geht von 9.4.0.dev3868 auf 9.4.0.dev3873 — Dev-Builds ohne Release Notes, Auto-Update aktiv. Der Update-Scan meldet einen gestoppten Docker-Container auf dem NAS; der Scan zählt nur, nennt keinen Namen. Alle übrigen rund 100 Update-Entitäten (HA Core, Supervisor, OS, Shelly-, UniFi- und Zigbee-Firmware) sind aktuell.",
+          "einordnung": "Der gestoppte Container ist vermutlich wieder ein beendeter Einmal-Job wie der Firecrawl-Init — ich sehe ihn mir beim nächsten NAS-Zugriff an, bevor ich etwas melde.",
           "quellen": []
         }
       ]
@@ -124,7 +116,28 @@
       "titel": "Haushaltsroboter",
       "artikel": [
         {
-          "titel": "Haushaltsroboter: nichts Neues.",
+          "titel": "LG gibt CLOiD Beine — Weltpremiere am 5. Januar, Preis weiter offen",
+          "aufmacher": "LG zeigt seinen Haushaltsroboter CLOiD erstmals als zweibeinige Version; bislang war er nur mit Radantrieb zu sehen.",
+          "fakten": "Die Premiere findet im Rahmen der LG-World-Premiere-Pressekonferenz am 5. Januar um 8 Uhr PST in Las Vegas statt, einen Tag vor der CES 2027. LG nennt weder Preis noch Verkaufsstart; die Rede ist von NVIDIA-Hardware und dem Thema Physical AI. Damit bleibt CLOiD eine Ankündigung ohne Kaufmöglichkeit — bestellbar ist weiterhin nur der 1X NEO zu 20.000 USD beziehungsweise 499 USD im Monat (rund 18.340 Euro beziehungsweise 457 Euro, Kurs vom 1. Dezember).",
+          "einordnung": "Kein Kaufgrund, aber ein Datum zum Vormerken: Was LG am 5. Januar zeigt, entscheidet, ob CLOiD 2027 überhaupt in den Haushalt kommt.",
+          "quellen": [
+            {
+              "name": "LG Electronics, 01.12.2026",
+              "url": "https://www.lgcorp.com/main/media/release/30854"
+            },
+            {
+              "name": "Humanoids Daily, 01.12.2026",
+              "url": "https://www.humanoidsdaily.com/news/lg-bipedal-cloid-ces-2027-world-premiere"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche / europäische KI",
+      "artikel": [
+        {
+          "titel": "Deutsche/europäische KI: nichts Neues.",
           "aufmacher": "",
           "fakten": "",
           "einordnung": "",
@@ -133,70 +146,36 @@
       ]
     },
     {
-      "titel": "Deutsche / europäische KI",
-      "artikel": [
-        {
-          "titel": "Mistral veröffentlicht Clipstral — offenes Multimodell für Bild- und Videosuche",
-          "aufmacher": "Mistral hat am 30. November Mistral Multimodal Embed vorgestellt: ein offenes Modell mit 1,2 Milliarden Parametern, das Bilder, Videos und Text in einem gemeinsamen Vektorraum abbildet.",
-          "fakten": "1,24 Milliarden Parameter (409 Millionen Vision, 50 Millionen Video, 783 Millionen Text), 1024-dimensionale Embeddings, Apache-2.0-Lizenz, Gewichte und Code auf Hugging Face. Laut Mistral die beste Bild- und Video-Retrieval-Leistung unter offenen multimodalen Modellen bis 4 Milliarden Parameter; Eingaben in nativer Auflösung, Videos mit 16 Frames, Text beliebiger Länge und in mehreren Sprachen.",
-          "einordnung": "Damit wird eine lokale Suche über gescannte Paperless-Dokumente und Bilder ohne Cloud realistisch — genau der Weg, den RAG und Vault verfolgen.",
-          "quellen": [
-            {
-              "name": "Mistral: Introducing Mistral Multimodal Embed (30.11.2026)",
-              "url": "https://mistral.ai/news/mistral-multimodal-embed/"
-            }
-          ]
-        },
-        {
-          "titel": "the-decoder: Claude soll eine Schwachstelle in Post-Quanten-Kryptografie gefunden haben",
-          "aufmacher": "Anthropic will diese Woche ein kryptanalytisches Ergebnis veröffentlichen, das vollständig durch Prompting von Claude entstanden sein soll.",
-          "fakten": "Nach Angaben des Forschers Nadim Kobeissi betrifft es gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ablösen sollen — nicht RSA selbst und nicht Bitcoin oder Ethereum. Diese Verfahren wären demnach für einen Angreifer mit Quantencomputer angreifbar; solche Rechner existieren bislang nicht. Für heutige Angreifer bleiben sie nach Einschätzung des Sicherheitsforschers Jack Cable sicher.",
-          "einordnung": "Für Zertifikate, VPN und Backups ändert sich heute nichts — relevant wird es erst bei Schlüsseln, die Jahrzehnte halten sollen.",
-          "quellen": [
-            {
-              "name": "THE DECODER: Claude und gitterbasierte Kryptografie (30.11.2026)",
-              "url": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Merz in Rom: offen für deutsche Beteiligung am Kampfjet GCAP",
-          "aufmacher": "Meloni hat Merz am Montag in Rom empfangen und sich offen für eine deutsche Beteiligung am Kampfjet-Programm GCAP gezeigt, eine Erweiterung müsse aber mit den Gründungspartnern Großbritannien und Japan abgestimmt werden. Merz sagte, nach dem Scheitern des deutsch-französischen Projekts wolle er mit anderen europäischen Partnern einen Jet der sechsten Generation entwickeln und die Verteidigungsminister mit der Industrie sprechen lassen. Beim EU-Haushalt bleiben die Differenzen: Italien drängt auf ein Rollover der NGEU-Rückzahlungen, gemeinsame Schulden sind weiter strittig.",
-          "fakten": "ANSA, 30.11.2026 — Original: «Meloni riceve Merz: 'Favorevoli a coinvolgere la Germania nel progetto Gcap'».",
-          "einordnung": "Für Deutschland relevant, weil Berlin nach dem Ende des französischen Gemeinschaftsprojekts sichtbar neue Industriepartner sucht.",
+          "titel": "🇮🇹 Italien: nichts Neues.",
+          "aufmacher": "",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "🇳🇱 Niederlande — Trier: Staatsanwaltschaft bestätigt Terrorverdacht",
+          "aufmacher": "Die Generalstaatsanwaltschaft sieht «konkrete Beweise aus verschiedenen Quellen», dass der festgenommene 22-Jährige eine erhebliche Gefahr für die Öffentlichkeit darstellte.",
+          "fakten": "Der Student war am 1. Dezember in Trier festgenommen worden, nachdem er über soziale Medien einen Selbstmordanschlag angekündigt haben soll. Der Weihnachtsmarkt blieb bis 18 Uhr geschlossen, auch eine Lichtshow fiel aus; die Polizei sieht inzwischen keinen Anlass mehr, die Innenstadt zu meiden. Am selben Tag jährte sich der Anschlag von 2019 mit fünf Toten.",
+          "einordnung": "Für die eigene Veranstaltungsplanung heißt das: Die Gefahrenlage wird binnen Stunden entschieden, nicht Wochen vorher — Weihnachtsmärkte im Rhein-Sieg-Kreis bleiben entsprechend gesichert.",
           "quellen": [
             {
-              "name": "ANSA (IT), 30.11.2026",
-              "url": "https://www.ansa.it/sito/notizie/politica/2026/11/30/meloni-riceve-merz-favorevoli-a-coinvolgere-la-germania-nel-progetto-gcap_ae020a9f-1702-436a-9bcb-fa48f9ef8f47.html"
+              "name": "NOS (NL), 01.12.2026 — Original: «Duitse OM: student dreigde met zelfmoordaanslag in Trier»",
+              "url": "https://nos.nl/artikel/2641811-duitse-om-student-dreigde-met-zelfmoordaanslag-in-trier"
             }
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — Trier: Festnahme nach Sperrung des Weihnachtsmarkts",
-          "aufmacher": "Die Polizei in Trier hat einen 22-jährigen Austauschstudenten aus Jordanien festgenommen, nachdem der Weihnachtsmarkt am frühen Nachmittag aus Vorsicht geschlossen worden war. Der Markt öffnete um 18 Uhr wieder; der Hinweis kam nach dpa-Angaben von einem ausländischen Geheimdienst, die Polizei durchsuchte eine Studentenwohnung im Stadtteil Olewig. NOS ordnet den Fall vor dem Hintergrund der Anschläge auf deutsche Weihnachtsmärkte 2016 in Berlin und 2024 in Magdeburg ein.",
-          "fakten": "NOS, 30.11.2026 — Original: «Verdachte (22) aangehouden in Trier om dreiging waardoor kerstmarkt sloot».",
-          "einordnung": "Für deutsche Städte heißt das: Die Sicherheitsauflagen für Weihnachtsmärkte bleiben hoch — auch im Rhein-Sieg-Kreis.",
+          "titel": "🇫🇷 Frankreich — Les Echos: Deutsche Industrie wächst, französische schrumpft",
+          "aufmacher": "Der deutsche Einkaufsmanagerindex steigt auf den höchsten Stand seit März 2022 — Les Echos nutzt das als Kontrast zur eigenen Industrie.",
+          "fakten": "Der manufacturing PMI für Deutschland kletterte im November von 54,2 auf 55,1 Punkte. Die Produktion wuchs so stark wie seit über fünf Jahren nicht, der Auftragsbestand so stark wie seit viereinhalb Jahren nicht, und die Beschäftigung stieg erstmals seit Mitte 2023. Die Kosteninflation bleibt wegen Energie, Rohstoffen und Transport historisch hoch; die französische Industrie schrumpfte im selben Monat erneut.",
+          "einordnung": "Ein Frühindikator mit Bezug zu den Bauzinsen: brummende Industrie bedeutet eher steigende Anleiherenditen — kein Grund, mit der Finanzierung auf fallende Zinsen zu warten.",
           "quellen": [
             {
-              "name": "NOS (NL), 30.11.2026",
-              "url": "https://nos.nl/artikel/2641670-verdachte-22-aangehouden-in-trier-om-dreiging-waardoor-kerstmarkt-sloot"
-            }
-          ]
-        },
-        {
-          "titel": "🇫🇷 Frankreich — Le Figaro: Trier und die Debatte nach Magdeburg",
-          "aufmacher": "Le Figaro berichtet über die Sperrung des Trierer Weihnachtsmarkts und zitiert die Polizei, der Ursprung der Gefahr lasse sich derzeit nicht sicher lokalisieren; die Beamten rieten, größere Menschenansammlungen in der Innenstadt zu meiden. Der Artikel stellt den Fall in die Reihe der Anschläge von Berlin 2016 mit elf und Magdeburg 2024 mit sechs Toten und verweist auf verstärkte Sicherheitskräfte und Fahrzeugsperren. Die französische Presse liest den Vorfall damit vor allem als Beitrag zur deutschen Debatte über Sicherheit und Einwanderung.",
-          "fakten": "Le Figaro, 30.11.2026 — Original: «Allemagne : la police ferme le marché de Noël de Trèves en raison d'une «menace» pour la sécurité».",
-          "einordnung": "Die Wahrnehmung unterscheidet sich: Paris schaut auf die politische Debatte, nicht auf den Einzelfall.",
-          "quellen": [
-            {
-              "name": "Le Figaro (FR), 30.11.2026",
-              "url": "https://www.lefigaro.fr/international/allemagne-la-police-ferme-le-marche-de-noel-de-treves-en-raison-d-une-menace-potentielle-pour-la-securite-20261130"
+              "name": "Les Echos / Reuters (FR), 01.12.2026 — Original: «Allemagne/PMI : Le secteur manufacturier poursuit sa forte croissance»",
+              "url": "https://investir.lesechos.fr/marches-indices/economie-politique/allemagnepmi-le-secteur-manufacturier-poursuit-sa-forte-croissance-2265438"
             }
           ]
         }
