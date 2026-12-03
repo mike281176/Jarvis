@@ -1,13 +1,13 @@
 {
-  "datum": "Mittwoch, 02.12.2026",
+  "datum": "Donnerstag, 03.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "2,6 °C · Regen 2 % · UV 0,2",
-          "aufmacher": "☁️ bedeckt, Tageshöchstwert 5,6 °C, Tiefstwert 1,5 °C.",
-          "fakten": "Kaum Niederschlag (2 %) und praktisch keine UV-Strahlung. Die Temperatur bleibt den ganzen Tag im einstelligen Bereich — morgens ist mit Glätte auf Brücken zu rechnen.",
+          "titel": "5,5 °C · Regen 86 % · UV 0,25",
+          "aufmacher": "☁️ bedeckt, Tageshöchstwert 7,5 °C, Tiefstwert 5,1 °C.",
+          "fakten": "Hohe Regenwahrscheinlichkeit (86 %), praktisch keine UV-Strahlung. Dazu windig-kühl — die Straßen bleiben den ganzen Tag nass.",
           "einordnung": "",
           "quellen": []
         }
@@ -17,8 +17,8 @@
       "titel": "📅 Termine",
       "artikel": [
         {
-          "titel": "02.12.2026 09:00: Quixx-Meeting",
-          "aufmacher": "Mittwoch, 2. Dezember, 09:00 Uhr.",
+          "titel": "Keine Termine in den nächsten drei Tagen",
+          "aufmacher": "Der Google-Kalender ist bis einschließlich 06.12.2026 leer.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -29,19 +29,23 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Rechte Rheinstrecke: Züge zwischen Troisdorf und Wiesbaden rollen ab 11. Dezember wieder",
-          "aufmacher": "Nach der Korridorsanierung kehrt der Verkehr auf der rechten Rheinstrecke schrittweise zurück — zuerst rollen Güterzüge, zwei Tage später der Nahverkehr.",
-          "fakten": "Die DB InfraGO startet am Abend des 11. Dezember mit einzelnen Güterzügen, ab dem 13. Dezember fahren RE 8 und RB 27 zwischen Mönchengladbach und Koblenz sowie die Rheingau-Linie RB 10 wieder planmäßig bis Wiesbaden. Der neue Rheingau-Loreley-Express (RE 19) folgt erst am 20. Dezember, weil die Neufahrzeuge verspätet geliefert werden. Zwischen Troisdorf und Bonn-Beuel geht das neue Betriebskonzept samt S-Bahn-Verbindung nach Köln in Betrieb, die Ersatzbusse fahren zunächst parallel weiter.",
-          "einordnung": "Für Pendler aus Troisdorf und Beuel ist der 13. Dezember der Stichtag — bis dahin bleiben Ersatzverkehr und längere Fahrzeiten bestehen. Zusammen mit der Siegstreckensperrung ab 13. Dezember wird der Bahnknoten Troisdorf damit gleichzeitig entlastet und belastet.",
+          "titel": "Siegstrecke ab 13. Dezember für fast sieben Monate dicht",
+          "aufmacher": "Ab dem 13. Dezember 2026 ist die Siegstrecke zwischen Hennef und Siegen voll gesperrt — und bleibt es bis zum 9. Juli 2027.",
+          "fakten": "Auf dem Abschnitt werden Gleise, Weichen, mehrere Eisenbahnbrücken, Bahnhöfe und Bahnübergänge erneuert; die Linien RE 9 und RB 90 fahren in dieser Zeit mit Ersatzbussen. Betroffen sind vor allem Pendler aus dem Rhein-Sieg-Kreis, dem Kreis Altenkirchen und Siegen. Im selben Fahrplanwechsel geht der sanierte Korridor Troisdorf–Wiesbaden wieder in Betrieb, sodass der Knoten Troisdorf gleichzeitig entlastet und auf der Siegachse gekappt wird.",
+          "einordnung": "Für Troisdorf und Hennef ist das die einschneidendste Verkehrsänderung des Winters: Fahrgemeinschaften, Deutschlandticket-Alternativen über Siegburg/Bonn und Homeoffice-Tage sollten jetzt stehen, nicht im Januar.",
           "quellen": [
-            {
-              "name": "Deutsche Bahn, 01.12.2026",
-              "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-frankfurt-de/presseinformationen-regional/Korridorsanierung-Troisdorf-Wiesbaden-Zugverkehr-soll-schrittweise-starten-14106662"
-            },
-            {
-              "name": "General-Anzeiger, 01.12.2026",
-              "url": "https://ga.de/news/wirtschaft/regional/bahn-schickt-zunaechst-gueterzuege-auf-die-rechte-rheinstrecke_aid-159309445"
-            }
+            {"name": "VRS, Linie RE 9: Großbaustelle 13.12.2026–09.07.2027", "url": "https://www.vrs.de/lis/linie/de:nrw:re9:"},
+            {"name": "Zuginfo NRW, Meldung 141105", "url": "https://www.zuginfo.nrw/?msg=141105"},
+            {"name": "DB InfraGO via AusBadHonnef, 02.12.2026", "url": "https://ausbadhonnef.de/2026/12/02/korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten"}
+          ]
+        },
+        {
+          "titel": "Troisdorf streicht Streetwork trotz wachsender Crack-Szene",
+          "aufmacher": "225.000 Euro weniger für die Suchthilfe: Ab Januar soll es in Troisdorf keine Streetworker mehr geben.",
+          "fakten": "Gestrichen werden zwei halbe Streetwork-Stellen und das Projekt „Rhein-Sieg-Kreis-Feger“ mit zwei weiteren halben Stellen. Träger ist die Diakonie im Rhein-Sieg-Kreis, die im Café Koko nach eigenen Angaben gut 20 Menschen am Morgen betreut; die Kürzungen kommen von Kreis und Stadt. Die Leitung der Suchthilfe warnt, ohne aufsuchende Arbeit falle der Zugang zu Beratung, Gesundheitsversorgung und Entlastung der Innenstadt weg.",
+          "einordnung": "Ein Standortthema mit Immobilienbezug: Wenn Suchtdruck und Müll in die Troisdorfer Innenstadt wandern, sinkt die Vermietbarkeit einfacher Wohnlagen — bei Objekten in Laufweite des Zentrums ein Faktor für die Objektauswahl.",
+          "quellen": [
+            {"name": "WDR, 27.11.2026", "url": "https://www1.wdr.de/nrw/rheinland/rhein-sieg-kreis/kein-geld-fuer-streetworker-troisdorf-100.html"}
           ]
         }
       ]
@@ -50,19 +54,14 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen geben leicht nach — bei Vollfinanzierung bleiben es 4,38 Prozent effektiv",
-          "aufmacher": "Die Bauzinsen sind seit dem Oktober-Hoch leicht gesunken, der Aufschlag für wenig Eigenkapital bleibt aber der teuerste Teil der Rechnung.",
-          "fakten": "Am 2. Dezember liegt der günstigste Zehnjahreszins bei 3,87 Prozent Sollzins und 3,97 Prozent effektiv bei 80 Prozent Beleihung; bei 100 Prozent Finanzierung sind es 4,26 Prozent Sollzins und 4,38 Prozent effektiv. Baufi24 notiert 4,08 Prozent nominal bei 90 Prozent Beleihung, nach 4,10 Prozent am Vortag. Im Oktober hatte die Rendite der zehnjährigen Bundesanleihe ein 17-Jahres-Hoch erreicht, die Bauzinsen lagen zeitweise bei knapp 4,5 Prozent; für 2027 erwartet Baufi24 eine Spanne von 4,0 bis 4,3 Prozent.",
-          "einordnung": "Für die Hebel-Strategie zählt die 100-Prozent-Zeile: 4,38 Prozent effektiv muss der Cashflow tragen, wenn nur die Kaufnebenkosten aus Eigenkapital kommen. Warten auf die EZB bringt dabei wenig — die Bauzinsen folgen der Anleiherendite, nicht dem Leitzins.",
+          "titel": "Bauzinsen bleiben über vier Prozent — der Aufschlag liegt bei der Beleihung",
+          "aufmacher": "Zehnjährige Baufinanzierungen werden derzeit bei rund 4,26 Prozent gehandelt; wer wenig Eigenkapital mitbringt, zahlt noch mehr.",
+          "fakten": "Interhyp meldet für Kredite mit zehn Jahren Zinsbindung zuletzt 4,26 Prozent, wie die WirtschaftsWoche berichtet. Im breiten Markt liegen die Sollzinsen laut Dr. Klein je nach Beleihung zwischen 4,07 und 4,60 Prozent. Wüstenrot bestätigt für den 1. Dezember eine Spanne von 4,0 bis 4,5 Prozent und begründet den Anstieg seit dem Sommer mit der wieder strafferen Geldpolitik. Für 80 Prozent Beleihung werden weiterhin einzelne Angebote knapp unter vier Prozent Sollzins notiert.",
+          "einordnung": "Für Zukäufe zählt die obere Zeile: Bei gut vier Prozent Zins trägt sich ein MFH nur mit Faktor deutlich unter 25 und sauberer Mietsteigerung — die Kaufpreisverhandlung wird wichtiger als die Zinsfrage. Wer 2016 zu unter zwei Prozent finanziert hat, sollte die Anschlussfinanzierung jetzt mit Forward-Darlehen durchrechnen, statt auf fallende Zinsen zu warten.",
           "quellen": [
-            {
-              "name": "finanzierung-mit-kopf.de, Stand 02.12.2026",
-              "url": "https://finanzierung-mit-kopf.de/aktuelle-zinsen-baufinanzierung"
-            },
-            {
-              "name": "Baufi24, Stand 02.12.2026",
-              "url": "https://www.baufi24.de/bauzinsen"
-            }
+            {"name": "WirtschaftsWoche, 02.12.2026", "url": "https://www.wiwo.de/finanzen/immobilien/immobilienfinanzierung-droht-ein-crash-durch-hoehere-bauzinsen/100274069.html"},
+            {"name": "Dr. Klein, aktuelle Bauzinsen", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"},
+            {"name": "Wüstenrot, Zinsentwicklung (Stand 01.12.2026)", "url": "https://www.wuestenrot.de/baufinanzierung/zinsentwicklung"}
           ]
         }
       ]
@@ -71,19 +70,14 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB dürfte am 17. Dezember auf 2,75 Prozent erhöhen",
-          "aufmacher": "Die Notenbank hebt den Leitzins voraussichtlich ein weiteres Mal an — obwohl die Teuerung in Frankreich und Spanien im November gefallen ist.",
-          "fakten": "Seit dem 29. Oktober liegen Einlagenzins bei 2,50 Prozent, Hauptrefinanzierungssatz bei 2,65 Prozent und Spitzenrefinanzierungssatz bei 2,90 Prozent. In einer Reuters-Umfrage unter 71 Ökonomen rechneten alle mit 2,75 Prozent nach der Sitzung am 17. Dezember; rund 65 Prozent sehen darin bereits den Höchststand, ein Viertel erwartet einen weiteren Schritt im ersten Quartal 2027. Die Teuerung im Euroraum lag im Oktober bei 4,0 Prozent, in Deutschland zuletzt bei 2,6 Prozent. Frankreich meldete für November vorläufig 2,9 Prozent, Spanien 4,1 Prozent.",
-          "einordnung": "Steigende Zinsen stützen Tagesgeld, verteuern aber Anschlussfinanzierungen — bei geplanten Refinanzierungen mehrerer Objekte ein Argument für längere Zinsbindung, solange die Konditionen noch bei 4 Prozent liegen.",
+          "titel": "EZB steuert am 17. Dezember auf die dritte Zinserhöhung des Jahres",
+          "aufmacher": "Euro-Inflation 3,7 Prozent, Deutschland 2,6 Prozent — und trotzdem dürfte der Leitzins am 17. Dezember von 2,50 auf 2,75 Prozent steigen.",
+          "fakten": "Die Teuerung im Euroraum fiel im November von 4,0 auf 3,7 Prozent, erwartet worden war nur ein Rückgang auf 3,9 Prozent; Energie verteuert sich weiterhin um 18,1 Prozent im Jahresvergleich. In Deutschland sank die Rate auf 2,6 Prozent, gestützt auf den Tankrabatt von bis zu 17 Cent je Liter, der zum Jahresende ausläuft. Nach Juni und September wäre Dezember die dritte Erhöhung 2026; die Commerzbank rechnet zusätzlich im März mit einem weiteren Viertelprozentpunkt.",
+          "einordnung": "Steigende Kurzfristzinsen stützen Geldmarktanlagen, belasten aber lange Anleihen und refinanzierungsnahe Immobilienwerte. Für das Depot bleibt die kurze Duration sinnvoll, für Immobilien gilt: nicht auf sinkende Zinsen kalkulieren.",
           "quellen": [
-            {
-              "name": "Cash., 27.11.2026",
-              "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-oekonomen-erwarten-zinserhoehung-trotz-sinkender-inflation-731937"
-            },
-            {
-              "name": "CHECK24, Stand 01.12.2026",
-              "url": "https://www.check24.de/konto-kredit/ratgeber/zinsentwicklung"
-            }
+            {"name": "tagesschau.de, 01.12.2026", "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"},
+            {"name": "Handelsblatt, 30.11.2026", "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html"},
+            {"name": "tagesschau.de, 30.11.2026 (Inflationsrate Deutschland)", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"}
           ]
         }
       ]
@@ -92,23 +86,13 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Zigbee2MQTT 2.14.4 liegt bereit — reine Gerätepflege",
-          "aufmacher": "Das Update vom 1. Dezember bringt fast ausschließlich neuen Geräte-Support, keine Breaking Changes.",
-          "fakten": "Neu sind unter anderem Erkennungszonen und Personenverfolgung beim Aqara FP400, die Anzeigeausrichtung beim SONOFF TRVZB, Wochenpläne für Thermosphere-Thermostate und ein Überlastschutz bei Third Reality. Dazu Firmware-Updates für mehrere Namron- und Plugwise-Geräte. Installiert ist 2.14.3-1, verfügbar 2.14.4-1; Auto-Update ist aktiv.",
-          "einordnung": "Unkritisch, betrifft bei mir vor allem Thermostate und Präsenzmelder — Installation zusammen mit dem nächsten HA-Backup.",
+          "titel": "Zwei Add-on-Updates, sonst ist der Hausstand aktuell",
+          "aufmacher": "Am Systemstand hat sich kaum etwas bewegt — nur zwei Add-ons warten auf einen Klick.",
+          "fakten": "Home Assistant Core, Supervisor, Betriebssystem, Zigbee2MQTT, Frigate und alle Shelly- und UniFi-Firmwarestände sind aktuell. Offen sind nur der Home Assistant MCP Server (Dev-Build) von 9.4.0.dev3873 auf dev3877 und Music Assistant von 2.10.14 auf 2.10.15. Der Update-Scan meldet „1 Container gestoppt“ — dabei handelt es sich um den einmaligen Datenbank-Init-Job von Firecrawl, der vor zwei Monaten mit Exit-Code 0 planmäßig beendet wurde.",
+          "einordnung": "Music Assistant 2.10.15 ist der letzte Patch der 2.10-Reihe: WiiM-Sprung beim Spulen behoben, WebDAV-Freigaben repariert, Smart Fades wird auf schwacher Hardware automatisch abgeschaltet. Am 16. Dezember folgt 2.11 — dafür vorher ein Backup ziehen, nicht mittendrin.",
           "quellen": [
-            {
-              "name": "Zigbee2MQTT Releases (2.14.4)",
-              "url": "https://github.com/Koenkk/zigbee2mqtt/releases"
-            }
+            {"name": "Music Assistant, Release 2.10.15 (02.12.2026)", "url": "https://github.com/music-assistant/server/releases/tag/2.10.15"}
           ]
-        },
-        {
-          "titel": "MCP-Server bekommt neuen Dev-Build, ein Docker-Container steht",
-          "aufmacher": "Beim HA MCP Server (Dev) ist ein neuer Dev-Build verfügbar, der Container-Watchdog meldet zusätzlich einen gestoppten Dienst.",
-          "fakten": "Der Home Assistant MCP Server (Dev) geht von 9.4.0.dev3868 auf 9.4.0.dev3873 — Dev-Builds ohne Release Notes, Auto-Update aktiv. Der Update-Scan meldet einen gestoppten Docker-Container auf dem NAS; der Scan zählt nur, nennt keinen Namen. Alle übrigen rund 100 Update-Entitäten (HA Core, Supervisor, OS, Shelly-, UniFi- und Zigbee-Firmware) sind aktuell.",
-          "einordnung": "Der gestoppte Container ist vermutlich wieder ein beendeter Einmal-Job wie der Firecrawl-Init — ich sehe ihn mir beim nächsten NAS-Zugriff an, bevor ich etwas melde.",
-          "quellen": []
         }
       ]
     },
@@ -116,20 +100,11 @@
       "titel": "Haushaltsroboter",
       "artikel": [
         {
-          "titel": "LG gibt CLOiD Beine — Weltpremiere am 5. Januar, Preis weiter offen",
-          "aufmacher": "LG zeigt seinen Haushaltsroboter CLOiD erstmals als zweibeinige Version; bislang war er nur mit Radantrieb zu sehen.",
-          "fakten": "Die Premiere findet im Rahmen der LG-World-Premiere-Pressekonferenz am 5. Januar um 8 Uhr PST in Las Vegas statt, einen Tag vor der CES 2027. LG nennt weder Preis noch Verkaufsstart; die Rede ist von NVIDIA-Hardware und dem Thema Physical AI. Damit bleibt CLOiD eine Ankündigung ohne Kaufmöglichkeit — bestellbar ist weiterhin nur der 1X NEO zu 20.000 USD beziehungsweise 499 USD im Monat (rund 18.340 Euro beziehungsweise 457 Euro, Kurs vom 1. Dezember).",
-          "einordnung": "Kein Kaufgrund, aber ein Datum zum Vormerken: Was LG am 5. Januar zeigt, entscheidet, ob CLOiD 2027 überhaupt in den Haushalt kommt.",
-          "quellen": [
-            {
-              "name": "LG Electronics, 01.12.2026",
-              "url": "https://www.lgcorp.com/main/media/release/30854"
-            },
-            {
-              "name": "Humanoids Daily, 01.12.2026",
-              "url": "https://www.humanoidsdaily.com/news/lg-bipedal-cloid-ces-2027-world-premiere"
-            }
-          ]
+          "titel": "Haushaltsroboter: nichts Neues.",
+          "aufmacher": "",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
         }
       ]
     },
@@ -137,11 +112,23 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Deutsche/europäische KI: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
+          "titel": "Mistral: Spracherkennung für 53 Sprachen und Wasserzeichen für alle Ausgaben",
+          "aufmacher": "Mistral hat binnen zwei Tagen zwei Produkte nachgeschoben: Voxtral Transcribe 3 für Sprache und ein Markierungssystem, das KI-Ausgaben unsichtbar kennzeichnet.",
+          "fakten": "Voxtral Transcribe 3 (1. Dezember) erkennt Sprache in 53 Sprachen, davon 22 EU-Amtssprachen, und führt bei Transkription und Sprechertrennung die offenen Vergleichstabellen; die kleine Variante verarbeitet Audio bis 60 Minuten für 0,003 Dollar je Minute. Am 2. Dezember folgte das Output-Marking: ein nicht wahrnehmbares Wasserzeichen plus C2PA-Metadaten mit Signatur und Zeitstempel, dazu eine Erkennungs-API und die Prüfseite mistral.ai/verify. In der Anwendung Vibe ist die Markierung dauerhaft an, Studio- und API-Kunden können sie abschalten; Mistral begründet den Schritt ausdrücklich mit dem EU AI Act.",
+          "einordnung": "Beides ist für Jarvis direkt brauchbar: Voxtral Realtime ist ein Kandidat für die Transkription des Sprachkanals, und die Prüfseite erlaubt es, selbst erzeugte Texte und Bilder nachvollziehbar zu kennzeichnen.",
+          "quellen": [
+            {"name": "Mistral AI, 01.12.2026 (Voxtral Transcribe 3)", "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"},
+            {"name": "Mistral AI, 02.12.2026 (Output-Marking)", "url": "https://mistral.ai/news/content-authenticity"}
+          ]
+        },
+        {
+          "titel": "Google: Gemini 4 Live antwortet nach 0,39 Sekunden",
+          "aufmacher": "Google hat mit Gemini 4 Live und Gemini 4 Live Translate zwei Echtzeit-Audiomodelle gestartet, die deutlich schneller reagieren als der Vorgänger.",
+          "fakten": "Die erste kurze Reaktion soll nach 0,39 Sekunden kommen — mehr als dreimal so schnell wie Gemini 3.8 Live; das Modell kann sich zudem selbst melden, wenn sich im Kamerabild oder auf dem Bildschirm etwas ändert. Im Kundenservice-Benchmark Tau-Voice 2.0 erreicht es 79,6 Prozent und liegt damit auf Platz 4 hinter Phonic 1.1 (87,1), LingX-Live-1 (80,7) und GPT-Live-1 Astra (80,4). Live Translate halbiert die Startzeit für Übersetzungen in über 70 Sprachen nahezu auf unter zwei Sekunden.",
+          "einordnung": "Der Wettlauf bei Sprachmodellen entscheidet, wie brauchbar ein Assistent im Raum wird: Unter einer Sekunde Reaktion fühlt sich wie ein Gespräch an, darüber wie Funkverkehr.",
+          "quellen": [
+            {"name": "the-decoder.de, 02.12.2026", "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle"}
+          ]
         }
       ]
     },
@@ -149,34 +136,30 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
+          "titel": "🇮🇹 Italien — Milano Finanza, 02.12.2026",
+          "aufmacher": "Europas Militärausgaben haben sich in elf Jahren verdoppelt und erreichen 2025 rund 525 Milliarden Euro.",
+          "fakten": "Getrieben wird der Anstieg laut Milano Finanza von Deutschland und Polen; Italien fällt in der Rangliste der europäischen Investoren auf Platz sechs zurück, hinter Spanien und Polen. Für Deutschland heißt das: Berlin gibt den Ton bei der europäischen Aufrüstung vor — und bindet damit Haushaltsmittel, die anderswo fehlen.",
           "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "🇳🇱 Niederlande — Trier: Staatsanwaltschaft bestätigt Terrorverdacht",
-          "aufmacher": "Die Generalstaatsanwaltschaft sieht «konkrete Beweise aus verschiedenen Quellen», dass der festgenommene 22-Jährige eine erhebliche Gefahr für die Öffentlichkeit darstellte.",
-          "fakten": "Der Student war am 1. Dezember in Trier festgenommen worden, nachdem er über soziale Medien einen Selbstmordanschlag angekündigt haben soll. Der Weihnachtsmarkt blieb bis 18 Uhr geschlossen, auch eine Lichtshow fiel aus; die Polizei sieht inzwischen keinen Anlass mehr, die Innenstadt zu meiden. Am selben Tag jährte sich der Anschlag von 2019 mit fünf Toten.",
-          "einordnung": "Für die eigene Veranstaltungsplanung heißt das: Die Gefahrenlage wird binnen Stunden entschieden, nicht Wochen vorher — Weihnachtsmärkte im Rhein-Sieg-Kreis bleiben entsprechend gesichert.",
           "quellen": [
-            {
-              "name": "NOS (NL), 01.12.2026 — Original: «Duitse OM: student dreigde met zelfmoordaanslag in Trier»",
-              "url": "https://nos.nl/artikel/2641811-duitse-om-student-dreigde-met-zelfmoordaanslag-in-trier"
-            }
+            {"name": "Milano Finanza, 02.12.2026 (Original: „Difesa, la spesa militare europea supera i 500 miliardi. Record di investimenti in Germania, Italia rallenta“)", "url": "https://www.milanofinanza.it/news/difesa-la-spesa-militare-europea-supera-i-500-miliardi-la-germania-guida-gli-investimenti-italia-202612021132049169"}
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — Les Echos: Deutsche Industrie wächst, französische schrumpft",
-          "aufmacher": "Der deutsche Einkaufsmanagerindex steigt auf den höchsten Stand seit März 2022 — Les Echos nutzt das als Kontrast zur eigenen Industrie.",
-          "fakten": "Der manufacturing PMI für Deutschland kletterte im November von 54,2 auf 55,1 Punkte. Die Produktion wuchs so stark wie seit über fünf Jahren nicht, der Auftragsbestand so stark wie seit viereinhalb Jahren nicht, und die Beschäftigung stieg erstmals seit Mitte 2023. Die Kosteninflation bleibt wegen Energie, Rohstoffen und Transport historisch hoch; die französische Industrie schrumpfte im selben Monat erneut.",
-          "einordnung": "Ein Frühindikator mit Bezug zu den Bauzinsen: brummende Industrie bedeutet eher steigende Anleiherenditen — kein Grund, mit der Finanzierung auf fallende Zinsen zu warten.",
+          "titel": "🇳🇱 Niederlande — NOS, 02.12.2026",
+          "aufmacher": "Bei schweren russischen Angriffen auf Kyiv sind nach NOS-Angaben zehn Menschen getötet worden; auch das Gebäude der deutschen Botschaft wurde getroffen.",
+          "fakten": "Die niederländische Berichterstattung führt den Treffer auf die deutsche Vertretung als eigenen Punkt. Für Deutschland bedeutet das eine Eskalation mit diplomatischer Dimension: Die Bundesregierung muss auf einen Angriff reagieren, der ihre eigene Infrastruktur in Kiew getroffen hat.",
+          "einordnung": "",
           "quellen": [
-            {
-              "name": "Les Echos / Reuters (FR), 01.12.2026 — Original: «Allemagne/PMI : Le secteur manufacturier poursuit sa forte croissance»",
-              "url": "https://investir.lesechos.fr/marches-indices/economie-politique/allemagnepmi-le-secteur-manufacturier-poursuit-sa-forte-croissance-2265438"
-            }
+            {"name": "NOS, 02.12.2026 (Original: „Zware Russische aanvallen gaan door: tien doden in Kyiv en Duitse ambassade geraakt“)", "url": "https://nos.nl/artikel/2641994-zware-russische-aanvallen-gaan-door-tien-doden-in-kyiv-en-duitse-ambassade-geraakt"}
+          ]
+        },
+        {
+          "titel": "🇫🇷 Frankreich — Le Figaro, 02.12.2026",
+          "aufmacher": "Die Bundesregierung hat einen Preisdeckel für Benzin und Diesel beschlossen, der Anfang Januar in Kraft treten soll.",
+          "fakten": "Ab dem 5. Januar setzt das Bundeskartellamt täglich einen Höchstpreis fest; Raststätten an Autobahnen dürfen 35 Cent mehr verlangen, das Verfahren gilt zunächst drei Monate und ist bis zu einem Jahr verlängerbar. Wirtschaftsministerin Katherina Reiche warnte vor Versorgungsrisiken und bevorzugte Direktzahlungen, Finanzminister Lars Klingbeil setzte den Deckel durch; der Mineralölverband En2x spricht von Bürokratie ohne Wirkung auf die Ursachen.",
+          "einordnung": "",
+          "quellen": [
+            {"name": "Le Figaro, 02.12.2026 (Original: „L'Allemagne instaure un plafond sur les prix des carburants à partir de janvier“)", "url": "https://www.lefigaro.fr/conjoncture/l-allemagne-instaure-un-plafond-sur-les-prix-des-carburants-a-partir-de-janvier-20261202"}
           ]
         }
       ]
