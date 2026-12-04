@@ -1,13 +1,13 @@
 {
-  "datum": "Donnerstag, 03.12.2026",
+  "datum": "Freitag, 04.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "5,5 °C · Regen 86 % · UV 0,25",
-          "aufmacher": "☁️ bedeckt, Tageshöchstwert 7,5 °C, Tiefstwert 5,1 °C.",
-          "fakten": "Hohe Regenwahrscheinlichkeit (86 %), praktisch keine UV-Strahlung. Dazu windig-kühl — die Straßen bleiben den ganzen Tag nass.",
+          "titel": "6 °C · Regen 3 % · UV 0,75",
+          "aufmacher": "🌦️ Niesel, Tageshöchstwert 9,9 °C, Tiefstwert 2,9 °C.",
+          "fakten": "Nur noch schwache Schauerneigung (3 %), praktisch keine UV-Strahlung (0,75). Kühl und trüb, aber trocken genug für Arbeiten draußen.",
           "einordnung": "",
           "quellen": []
         }
@@ -18,7 +18,7 @@
       "artikel": [
         {
           "titel": "Keine Termine in den nächsten drei Tagen",
-          "aufmacher": "Der Google-Kalender ist bis einschließlich 06.12.2026 leer.",
+          "aufmacher": "Der Google-Kalender ist bis einschließlich Sonntag, 06.12.2026, leer.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -29,23 +29,23 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Siegstrecke ab 13. Dezember für fast sieben Monate dicht",
-          "aufmacher": "Ab dem 13. Dezember 2026 ist die Siegstrecke zwischen Hennef und Siegen voll gesperrt — und bleibt es bis zum 9. Juli 2027.",
-          "fakten": "Auf dem Abschnitt werden Gleise, Weichen, mehrere Eisenbahnbrücken, Bahnhöfe und Bahnübergänge erneuert; die Linien RE 9 und RB 90 fahren in dieser Zeit mit Ersatzbussen. Betroffen sind vor allem Pendler aus dem Rhein-Sieg-Kreis, dem Kreis Altenkirchen und Siegen. Im selben Fahrplanwechsel geht der sanierte Korridor Troisdorf–Wiesbaden wieder in Betrieb, sodass der Knoten Troisdorf gleichzeitig entlastet und auf der Siegachse gekappt wird.",
-          "einordnung": "Für Troisdorf und Hennef ist das die einschneidendste Verkehrsänderung des Winters: Fahrgemeinschaften, Deutschlandticket-Alternativen über Siegburg/Bonn und Homeoffice-Tage sollten jetzt stehen, nicht im Januar.",
+          "titel": "Troisdorf–Wiesbaden: Züge rollen ab 11. Dezember wieder",
+          "aufmacher": "Nach der Korridorsanierung geht die rechtsrheinische Strecke zwischen Troisdorf und Wiesbaden stufenweise in Betrieb — Güterzüge ab dem Abend des 11. Dezember, Regionalzüge ab dem Fahrplanwechsel am 13. Dezember.",
+          "fakten": "Die DB InfraGO hat ein gestuftes Inbetriebnahmekonzept vorgelegt und dabei aus den Pannen früherer Korridore gelernt. Ab dem 13. Dezember fahren RE 8 und RB 27 zwischen Mönchengladbach und Koblenz wieder planmäßig, dazu die Rheingau-Linie RB 10 bis Wiesbaden. Neu ist die S-Bahn-Verbindung von Bonn-Beuel nach Köln. Der zusätzliche Rheingau-Loreley-Express (RE 19) startet erst am 20. Dezember, weil die bestellten Neufahrzeuge zu spät kommen; die VIAS setzt übergangsweise Ersatzfahrzeuge ein. Vor der Freigabe stehen noch Sicherheitsprüfungen und Abnahmen aus, ein eigenes Inbetriebnahme-Team begleitet die ersten Betriebstage.",
+          "einordnung": "Für Pendler aus Troisdorf und Siegburg nach Bonn und Koblenz normalisiert sich der Alltag ab Mitte Dezember. Die Ersatzbusse fahren zunächst parallel weiter — vor Fahrtantritt lohnt der Blick in den DB Navigator.",
           "quellen": [
-            {"name": "VRS, Linie RE 9: Großbaustelle 13.12.2026–09.07.2027", "url": "https://www.vrs.de/lis/linie/de:nrw:re9:"},
-            {"name": "Zuginfo NRW, Meldung 141105", "url": "https://www.zuginfo.nrw/?msg=141105"},
-            {"name": "DB InfraGO via AusBadHonnef, 02.12.2026", "url": "https://ausbadhonnef.de/2026/12/02/korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten"}
+            {"name": "AusBadHonnef.de / DB InfraGO, 02.12.2026", "url": "https://ausbadhonnef.de/2026/12/02/korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten/"},
+            {"name": "WDR, Generalsanierung rechte Rheinseite", "url": "https://www1.wdr.de/nrw/rheinland/generalsanierung-bahn-rechte-rheinseite-100.html"}
           ]
         },
         {
-          "titel": "Troisdorf streicht Streetwork trotz wachsender Crack-Szene",
-          "aufmacher": "225.000 Euro weniger für die Suchthilfe: Ab Januar soll es in Troisdorf keine Streetworker mehr geben.",
-          "fakten": "Gestrichen werden zwei halbe Streetwork-Stellen und das Projekt „Rhein-Sieg-Kreis-Feger“ mit zwei weiteren halben Stellen. Träger ist die Diakonie im Rhein-Sieg-Kreis, die im Café Koko nach eigenen Angaben gut 20 Menschen am Morgen betreut; die Kürzungen kommen von Kreis und Stadt. Die Leitung der Suchthilfe warnt, ohne aufsuchende Arbeit falle der Zugang zu Beratung, Gesundheitsversorgung und Entlastung der Innenstadt weg.",
-          "einordnung": "Ein Standortthema mit Immobilienbezug: Wenn Suchtdruck und Müll in die Troisdorfer Innenstadt wandern, sinkt die Vermietbarkeit einfacher Wohnlagen — bei Objekten in Laufweite des Zentrums ein Faktor für die Objektauswahl.",
+          "titel": "Niederkassel: Betrüger holen ganzen Tresor ab",
+          "aufmacher": "Ein 67-Jähriger aus Niederkassel hat Telefonbetrügern seinen kompletten Tresor mit Bargeld und Gold übergeben.",
+          "fakten": "Nach Angaben der Polizei gab sich eine Anruferin als Mitarbeiterin der Bundesbank aus und behauptete, in seinem Namen sei ein Kredit aufgenommen worden, der sofort beglichen werden müsse. Der Mann erklärte, einen fünfstelligen Bargeldbetrag in einem Tresor zu Hause zu haben, den er selbst nicht öffnen könne. Kurz darauf rief ein angeblicher Polizist an und vereinbarte die Übergabe für den späten Abend des 1. Dezember. Im Tresor lag neben dem Geld auch Gold. Aufgefallen ist der Fall erst am Mittwoch, als der Mann seiner Frau davon erzählte. Die Täter sprachen laut Opfer ausschließlich Russisch, die Polizei sucht Zeugen.",
+          "einordnung": "Die Masche kombiniert falsche Bankmitarbeiter mit falschen Polizisten. Für Vermieter mit Bargeld im Haus ein Anlass, Beträge am Telefon grundsätzlich nicht zu benennen und Bankthemen nur über die offizielle Nummer zu klären.",
           "quellen": [
-            {"name": "WDR, 27.11.2026", "url": "https://www1.wdr.de/nrw/rheinland/rhein-sieg-kreis/kein-geld-fuer-streetworker-troisdorf-100.html"}
+            {"name": "Polizei Rhein-Sieg-Kreis (POL-SU), 03.12.2026", "url": "https://www.presseportal.de/blaulicht/pm/65853/6403051"},
+            {"name": "dpa / Süddeutsche Zeitung, 03.12.2026", "url": "https://www.sueddeutsche.de/panorama/enkeltrick-telefonbetrueger-nehmen-mann-im-rheinland-ganzen-tresor-ab-dpa.urn-newsml-dpa-com-20090101-261203-930-90586"}
           ]
         }
       ]
@@ -54,14 +54,24 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen bleiben über vier Prozent — der Aufschlag liegt bei der Beleihung",
-          "aufmacher": "Zehnjährige Baufinanzierungen werden derzeit bei rund 4,26 Prozent gehandelt; wer wenig Eigenkapital mitbringt, zahlt noch mehr.",
-          "fakten": "Interhyp meldet für Kredite mit zehn Jahren Zinsbindung zuletzt 4,26 Prozent, wie die WirtschaftsWoche berichtet. Im breiten Markt liegen die Sollzinsen laut Dr. Klein je nach Beleihung zwischen 4,07 und 4,60 Prozent. Wüstenrot bestätigt für den 1. Dezember eine Spanne von 4,0 bis 4,5 Prozent und begründet den Anstieg seit dem Sommer mit der wieder strafferen Geldpolitik. Für 80 Prozent Beleihung werden weiterhin einzelne Angebote knapp unter vier Prozent Sollzins notiert.",
-          "einordnung": "Für Zukäufe zählt die obere Zeile: Bei gut vier Prozent Zins trägt sich ein MFH nur mit Faktor deutlich unter 25 und sauberer Mietsteigerung — die Kaufpreisverhandlung wird wichtiger als die Zinsfrage. Wer 2016 zu unter zwei Prozent finanziert hat, sollte die Anschlussfinanzierung jetzt mit Forward-Darlehen durchrechnen, statt auf fallende Zinsen zu warten.",
+          "titel": "Gebäudetyp E: Kabinett beschließt einfacheres Bauen",
+          "aufmacher": "Die Bundesregierung hat am 2. Dezember den Gesetzentwurf für den Gebäudetyp E beschlossen — Wohnungen dürfen künftig nach einem gesetzlichen Basisstandard entstehen statt nach dem üblichen Komfortniveau.",
+          "fakten": "Der Entwurf zum Gesetz zur zivilrechtlichen Erleichterung des Gebäudebaus erlaubt Abweichungen von Standards, die die Baukosten getrieben haben: Tiefgaragenstellplätze, erhöhter Trittschallschutz, hochwertigere Materialien. Bei Sicherheit und Gesundheit bleibt es bei den Pflichten — Brandschutz, Statik, Belüftung und Belichtung sind ausdrücklich ausgenommen. Bauministerin Verena Hubertz (SPD) will damit jeden Euro, der nicht in überflüssige Standards fließt, in bezahlbaren Wohnraum lenken. Der Entwurf geht jetzt in Bundestag und Bundesrat.",
+          "einordnung": "Für Neubau und Aufstockung ist das der erste echte Kostenhebel seit Jahren: weniger Komfortvorgaben pro Quadratmeter bei gleicher Miete verbessert den Cashflow. Es greift aber erst für Projekte, die nach dem Inkrafttreten genehmigt werden — Planungen für 2027 nicht auf den alten Standard zuschneiden.",
           "quellen": [
-            {"name": "WirtschaftsWoche, 02.12.2026", "url": "https://www.wiwo.de/finanzen/immobilien/immobilienfinanzierung-droht-ein-crash-durch-hoehere-bauzinsen/100274069.html"},
-            {"name": "Dr. Klein, aktuelle Bauzinsen", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"},
-            {"name": "Wüstenrot, Zinsentwicklung (Stand 01.12.2026)", "url": "https://www.wuestenrot.de/baufinanzierung/zinsentwicklung"}
+            {"name": "tagesschau.de, 02.12.2026", "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html"},
+            {"name": "Bundesregierung, Regierungspressekonferenz 02.12.2026", "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-2-dezember-2026-2463572"}
+          ]
+        },
+        {
+          "titel": "EH55-Plus-Förderung ist ausgelaufen",
+          "aufmacher": "Die KfW-Förderung für Effizienzhaus-55-Plus-Neubauten ist zum 1. Dezember ausgelaufen — neue Anträge sind nicht mehr möglich, eine Fortsetzung ist nicht geplant.",
+          "fakten": "Seit dem Start im Dezember 2025 wurden rund 65.000 Wohneinheiten mit einem Kreditvolumen von rund sechs Milliarden Euro gefördert. Pro Wohnung waren bis zu 100.000 Euro Kredit möglich, bei maximal 35 Jahren Laufzeit und zehn Jahren Zinsbindung. Voraussetzung waren 55 Prozent des Regelverbrauchs und eine Wärmeversorgung zu 100 Prozent aus erneuerbaren Energien — Öl- und Gasheizungen waren ausgeschlossen. Zugesagte Darlehen bleiben gültig und abrufbar, laufende Anträge werden noch entschieden.",
+          "einordnung": "Wer 2027 Neubau rechnet, kalkuliert jetzt ohne verbilligten Förderzins. Bei 4,26 Prozent für zehnjährige Zinsbindung (Interhyp, Stand Anfang Dezember) verschiebt der Wegfall die Schwelle, ab der sich ein Projekt trägt, um einen fünfstelligen Betrag je Wohneinheit.",
+          "quellen": [
+            {"name": "Haufe Immobilien, 03.12.2026", "url": "https://www.haufe.de/immobilien/wirtschaft-politik/neubaustandard-eh40_84342_605890.html"},
+            {"name": "bau.bi / Baumagazin, 02.12.2026", "url": "https://bau.bi/baumagazin/wirtschaft-politik/kfw-foerderung-eh-55-plus-programm-ist-ab-sofort-gestoppt-b22817"},
+            {"name": "aktien.news, 02.12.2026 (Interhyp 4,26 %)", "url": "https://www.aktien.news/bauzinsen-uber-vier-prozent-anschlussfinanzierung-wird-deutlich-teurer"}
           ]
         }
       ]
@@ -70,14 +80,13 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB steuert am 17. Dezember auf die dritte Zinserhöhung des Jahres",
-          "aufmacher": "Euro-Inflation 3,7 Prozent, Deutschland 2,6 Prozent — und trotzdem dürfte der Leitzins am 17. Dezember von 2,50 auf 2,75 Prozent steigen.",
-          "fakten": "Die Teuerung im Euroraum fiel im November von 4,0 auf 3,7 Prozent, erwartet worden war nur ein Rückgang auf 3,9 Prozent; Energie verteuert sich weiterhin um 18,1 Prozent im Jahresvergleich. In Deutschland sank die Rate auf 2,6 Prozent, gestützt auf den Tankrabatt von bis zu 17 Cent je Liter, der zum Jahresende ausläuft. Nach Juni und September wäre Dezember die dritte Erhöhung 2026; die Commerzbank rechnet zusätzlich im März mit einem weiteren Viertelprozentpunkt.",
-          "einordnung": "Steigende Kurzfristzinsen stützen Geldmarktanlagen, belasten aber lange Anleihen und refinanzierungsnahe Immobilienwerte. Für das Depot bleibt die kurze Duration sinnvoll, für Immobilien gilt: nicht auf sinkende Zinsen kalkulieren.",
+          "titel": "DAX bleibt unter 26.000 — gute Konjunktur wird zum Zinsrisiko",
+          "aufmacher": "Der DAX hat am Donnerstag knapp unter der Marke von 26.000 Punkten geschlossen; starke US-Daten liefern den Notenbanken Argumente für höhere Zinsen.",
+          "fakten": "Der Leitindex beendete den Handel bei 25.864 Punkten, ein Plus von 0,1 Prozent. Die wöchentlichen US-Erstanträge auf Arbeitslosenhilfe lagen unter den Erwartungen, der Einkaufsmanagerindex für den US-Dienstleistungssektor fiel erneut besser aus als prognostiziert — konjunkturell erfreulich, für die Zinsfantasie belastend. Im Euroraum fiel die Inflation im November auf 3,7 Prozent (Oktober: 4,0), Preistreiber bleibt Energie mit plus 18,1 Prozent im Jahresvergleich. Für den 17. Dezember erwarten Ökonomen den dritten Zinsschritt des Jahres von 2,50 auf 2,75 Prozent, die Commerzbank zusätzlich einen weiteren im März.",
+          "einordnung": "Für das Depot bleibt es ein Markt ohne Rückenwind: Kurse steigen nur, solange die Energiepreise fallen. Für Immobilien zählt ohnehin der Kapitalmarktzins, nicht der Leitzins — und der liegt mit gut vier Prozent über der Schwelle, ab der Nachkäufe tragen.",
           "quellen": [
-            {"name": "tagesschau.de, 01.12.2026", "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"},
-            {"name": "Handelsblatt, 30.11.2026", "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html"},
-            {"name": "tagesschau.de, 30.11.2026 (Inflationsrate Deutschland)", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html"}
+            {"name": "wallstreetONLINE, Börse Frankfurt Schluss 03.12.2026", "url": "https://www.wallstreet-online.de/nachricht/21788210-aktien-frankfurt-schluss-dax-ausgebremst-boerse-konjunkturoptimismus-zinspessimismus"},
+            {"name": "tagesschau.de, 01.12.2026 (Inflation Euroraum)", "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"}
           ]
         }
       ]
@@ -86,12 +95,13 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Zwei Add-on-Updates, sonst ist der Hausstand aktuell",
-          "aufmacher": "Am Systemstand hat sich kaum etwas bewegt — nur zwei Add-ons warten auf einen Klick.",
-          "fakten": "Home Assistant Core, Supervisor, Betriebssystem, Zigbee2MQTT, Frigate und alle Shelly- und UniFi-Firmwarestände sind aktuell. Offen sind nur der Home Assistant MCP Server (Dev-Build) von 9.4.0.dev3873 auf dev3877 und Music Assistant von 2.10.14 auf 2.10.15. Der Update-Scan meldet „1 Container gestoppt“ — dabei handelt es sich um den einmaligen Datenbank-Init-Job von Firecrawl, der vor zwei Monaten mit Exit-Code 0 planmäßig beendet wurde.",
-          "einordnung": "Music Assistant 2.10.15 ist der letzte Patch der 2.10-Reihe: WiiM-Sprung beim Spulen behoben, WebDAV-Freigaben repariert, Smart Fades wird auf schwacher Hardware automatisch abgeschaltet. Am 16. Dezember folgt 2.11 — dafür vorher ein Backup ziehen, nicht mittendrin.",
+          "titel": "Drei Add-on-Updates — der „gestoppte Container“ ist harmlos",
+          "aufmacher": "HAGHS und der Alexa Media Player haben neue Versionen, dazu ein Dev-Build des MCP-Servers. Der vom Update-Scan gemeldete gestoppte Container ist ein einmaliger Firecrawl-Job.",
+          "fakten": "🤖 HAGHS 2.4.2 → 2.5.0 (03.12.): liest jetzt auch die HA-eigenen automatischen Backups, behandelt Kind-Geräte korrekt, führt Langzeitstatistiken zum Score und braucht Home Assistant 2026.6 oder neuer. 🤖 Alexa Media Player 5.23.0 → 5.24.0 (03.12.): holt Temperatur und Luftqualität der Echo-Geräte über GraphQL, bringt Services für Smart-Home-Gruppen und behebt Fehler bei Sprachaufzeichnungen und Entity-Samples. 🤖 HA MCP Server (Dev) dev3885 → dev3891: Entwicklungsbuild, aktualisiert sich selbst. Core, OS, Supervisor, Zigbee2MQTT, Frigate sowie alle Shelly- und UniFi-Firmwarestände sind aktuell.",
+          "einordnung": "Alle drei betreffen Zusatzfunktionen, nicht den Kern — kein Eingriff nötig, die Auto-Updates erledigen es. Der Container mit Status „exited“ ist der Postgres-Init-Job von Firecrawl, der vor zwei Monaten planmäßig mit Code 0 geendet hat.",
           "quellen": [
-            {"name": "Music Assistant, Release 2.10.15 (02.12.2026)", "url": "https://github.com/music-assistant/server/releases/tag/2.10.15"}
+            {"name": "GitHub: HAGHS v2.5.0 (03.12.2026)", "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/releases/tag/v2.5.0"},
+            {"name": "GitHub: Alexa Media Player v5.24.0 (03.12.2026)", "url": "https://github.com/alandtse/alexa_media_player/releases/tag/v5.24.0"}
           ]
         }
       ]
@@ -112,22 +122,23 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Mistral: Spracherkennung für 53 Sprachen und Wasserzeichen für alle Ausgaben",
-          "aufmacher": "Mistral hat binnen zwei Tagen zwei Produkte nachgeschoben: Voxtral Transcribe 3 für Sprache und ein Markierungssystem, das KI-Ausgaben unsichtbar kennzeichnet.",
-          "fakten": "Voxtral Transcribe 3 (1. Dezember) erkennt Sprache in 53 Sprachen, davon 22 EU-Amtssprachen, und führt bei Transkription und Sprechertrennung die offenen Vergleichstabellen; die kleine Variante verarbeitet Audio bis 60 Minuten für 0,003 Dollar je Minute. Am 2. Dezember folgte das Output-Marking: ein nicht wahrnehmbares Wasserzeichen plus C2PA-Metadaten mit Signatur und Zeitstempel, dazu eine Erkennungs-API und die Prüfseite mistral.ai/verify. In der Anwendung Vibe ist die Markierung dauerhaft an, Studio- und API-Kunden können sie abschalten; Mistral begründet den Schritt ausdrücklich mit dem EU AI Act.",
-          "einordnung": "Beides ist für Jarvis direkt brauchbar: Voxtral Realtime ist ein Kandidat für die Transkription des Sprachkanals, und die Prüfseite erlaubt es, selbst erzeugte Texte und Bilder nachvollziehbar zu kennzeichnen.",
+          "titel": "Mistral baut Crashtests im Sekundentakt",
+          "aufmacher": "Mistral hat mit Crashtral sein erstes Physik-Modell vorgestellt: Es sagt in Sekunden vorher, wie sich eine Fahrzeugstruktur bei einem Frontalaufprall verformt.",
+          "fakten": "Das Modell hat 1,5 Milliarden Parameter und wurde mit 40.000 vollständigen Fahrzeug-Crashsimulationen trainiert. Es gibt Knotenverschiebungen, von-Mises-Spannung und plastische Dehnung im 5-Millisekunden-Raster aus und überträgt die gelernte Physik auf andere Fahrzeugmodelle — laut Mistral mit Genauigkeit im Millimeterbereich. Das Modell läuft als Early Preview, die Gewichte sollen im Januar 2027 offen auf Hugging Face erscheinen, das Paper liegt als arXiv 2612.04257 vor. Stellantis testet es bereits an eigenen Crashdaten.",
+          "einordnung": "Bemerkenswert ist die Richtung: kein größeres Sprachmodell, sondern ein spezialisiertes Werkzeug für Ingenieursarbeit — genau das Segment, für das europäische Industrie eigene Infrastruktur bezahlt. Für Quixx24 ohne Belang, für die Bewertung der europäischen KI-Szene ein echter Schritt.",
           "quellen": [
-            {"name": "Mistral AI, 01.12.2026 (Voxtral Transcribe 3)", "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"},
-            {"name": "Mistral AI, 02.12.2026 (Output-Marking)", "url": "https://mistral.ai/news/content-authenticity"}
+            {"name": "Mistral AI, 03.12.2026", "url": "https://mistral.ai/news/mistral-crash-dynamics/"},
+            {"name": "Reuters, 03.12.2026", "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/"}
           ]
         },
         {
-          "titel": "Google: Gemini 4 Live antwortet nach 0,39 Sekunden",
-          "aufmacher": "Google hat mit Gemini 4 Live und Gemini 4 Live Translate zwei Echtzeit-Audiomodelle gestartet, die deutlich schneller reagieren als der Vorgänger.",
-          "fakten": "Die erste kurze Reaktion soll nach 0,39 Sekunden kommen — mehr als dreimal so schnell wie Gemini 3.8 Live; das Modell kann sich zudem selbst melden, wenn sich im Kamerabild oder auf dem Bildschirm etwas ändert. Im Kundenservice-Benchmark Tau-Voice 2.0 erreicht es 79,6 Prozent und liegt damit auf Platz 4 hinter Phonic 1.1 (87,1), LingX-Live-1 (80,7) und GPT-Live-1 Astra (80,4). Live Translate halbiert die Startzeit für Übersetzungen in über 70 Sprachen nahezu auf unter zwei Sekunden.",
-          "einordnung": "Der Wettlauf bei Sprachmodellen entscheidet, wie brauchbar ein Assistent im Raum wird: Unter einer Sekunde Reaktion fühlt sich wie ein Gespräch an, darüber wie Funkverkehr.",
+          "titel": "Black Forest Labs: FLUX 3.1 erzeugt Bilder in drei Sekunden",
+          "aufmacher": "Die Freiburger Black Forest Labs haben FLUX 3.1 Image veröffentlicht — nach eigener Darstellung das schnellste Frontier-Bildmodell am Markt.",
+          "fakten": "Ein Bild mit einem Megapixel entsteht in drei Sekunden, 16 Megapixel in unter 15 Sekunden. Enthalten sind Bearbeitung per Maske, mehrere Referenzbilder für konsistente Motive und gezielte Textänderungen. Zwei Modi: fast für 0,015 Dollar pro Bild, quality für 0,030 Dollar (je 1 MP, Eingabebild inklusive). In den Elo-Rankings von Artificial Analysis liegt FLUX 3.1 laut Ankündigung 14 Plätze vor FLUX 3 und über Nano Banana 2.1. Verfügbar ab sofort im Image Studio und über die BFL-API.",
+          "einordnung": "Für die Quixx24-Werbefotos der praktischste Fortschritt seit Monaten: Masken-Editing ändert einzelne Bildstellen, ohne die echte Kabine anzutasten — genau der Weg, um Branding und Farbe 1:1 zu halten und Motivteile separat zu ergänzen.",
           "quellen": [
-            {"name": "the-decoder.de, 02.12.2026", "url": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle"}
+            {"name": "Black Forest Labs, 03.12.2026", "url": "https://bfl.ai/blog/flux-3-1"},
+            {"name": "Unite.AI, 03.12.2026", "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/"}
           ]
         }
       ]
@@ -136,30 +147,28 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Milano Finanza, 02.12.2026",
-          "aufmacher": "Europas Militärausgaben haben sich in elf Jahren verdoppelt und erreichen 2025 rund 525 Milliarden Euro.",
-          "fakten": "Getrieben wird der Anstieg laut Milano Finanza von Deutschland und Polen; Italien fällt in der Rangliste der europäischen Investoren auf Platz sechs zurück, hinter Spanien und Polen. Für Deutschland heißt das: Berlin gibt den Ton bei der europäischen Aufrüstung vor — und bindet damit Haushaltsmittel, die anderswo fehlen.",
-          "einordnung": "",
+          "titel": "🇮🇹 Italien — Milano Finanza, 03.12.2026",
+          "aufmacher": "Acht europäische Technologiekonzerne haben eine gemeinsame KI-Allianz angekündigt, um die Abhängigkeit von USA und China zu verringern.",
+          "fakten": "ASML, Mistral AI, Airbus, BMW, Siemens, SAP, Nokia und Ericsson wollen zwischen 2030 und 2035 bis zu 150 Milliarden Euro Bruttoinlandsprodukt pro Jahr erzeugen, vor allem über Rechenkapazität, europäische Rechenzentren und Chips für physische KI; Spitzenchips sind ausgenommen. Verkündet wurde das Bündnis von Emmanuel Macron beim «Sommet Tech Creators», anwesend waren Kommissionspräsidentin Ursula von der Leyen und Bundeskanzler Friedrich Merz. Frankreich unterzeichnete zudem mit den Niederlanden, Finnland, Schweden und Deutschland eine Erklärung für besseren Kapitalzugang und einen gemeinsamen Prüf- und Zertifizierungsrahmen.",
+          "einordnung": "Deutschland ist über BMW, Siemens, SAP und die mitunterzeichnete Erklärung direkt beteiligt — erstmals stehen Datum und Zahl hinter der europäischen KI-Souveränität.",
           "quellen": [
-            {"name": "Milano Finanza, 02.12.2026 (Original: „Difesa, la spesa militare europea supera i 500 miliardi. Record di investimenti in Germania, Italia rallenta“)", "url": "https://www.milanofinanza.it/news/difesa-la-spesa-militare-europea-supera-i-500-miliardi-la-germania-guida-gli-investimenti-italia-202612021132049169"}
+            {"name": "Milano Finanza, 03.12.2026 (Original: «Europa accelera sull'AI: alleanza tra otto giganti tecnologici»)", "url": "https://www.milanofinanza.it/news/europa-accelera-sull-ai-alleanza-tra-otto-giganti-tecnologici-202612031956337713"}
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — NOS, 02.12.2026",
-          "aufmacher": "Bei schweren russischen Angriffen auf Kyiv sind nach NOS-Angaben zehn Menschen getötet worden; auch das Gebäude der deutschen Botschaft wurde getroffen.",
-          "fakten": "Die niederländische Berichterstattung führt den Treffer auf die deutsche Vertretung als eigenen Punkt. Für Deutschland bedeutet das eine Eskalation mit diplomatischer Dimension: Die Bundesregierung muss auf einen Angriff reagieren, der ihre eigene Infrastruktur in Kiew getroffen hat.",
+          "titel": "🇳🇱 Niederlande: nichts Neues.",
+          "aufmacher": "",
+          "fakten": "",
           "einordnung": "",
-          "quellen": [
-            {"name": "NOS, 02.12.2026 (Original: „Zware Russische aanvallen gaan door: tien doden in Kyiv en Duitse ambassade geraakt“)", "url": "https://nos.nl/artikel/2641994-zware-russische-aanvallen-gaan-door-tien-doden-in-kyiv-en-duitse-ambassade-geraakt"}
-          ]
+          "quellen": []
         },
         {
           "titel": "🇫🇷 Frankreich — Le Figaro, 02.12.2026",
-          "aufmacher": "Die Bundesregierung hat einen Preisdeckel für Benzin und Diesel beschlossen, der Anfang Januar in Kraft treten soll.",
-          "fakten": "Ab dem 5. Januar setzt das Bundeskartellamt täglich einen Höchstpreis fest; Raststätten an Autobahnen dürfen 35 Cent mehr verlangen, das Verfahren gilt zunächst drei Monate und ist bis zu einem Jahr verlängerbar. Wirtschaftsministerin Katherina Reiche warnte vor Versorgungsrisiken und bevorzugte Direktzahlungen, Finanzminister Lars Klingbeil setzte den Deckel durch; der Mineralölverband En2x spricht von Bürokratie ohne Wirkung auf die Ursachen.",
-          "einordnung": "",
+          "aufmacher": "Der Bundestag hat den Haushalt 2027 beschlossen, bei der Rentenreform zeichnet sich ein Kompromiss ab.",
+          "fakten": "Das Parlament billigte den Etat mit 316 zu 260 Stimmen; das Volumen liegt bei 555,94 Milliarden Euro nach 524,54 Milliarden im Jahr 2026, bis 2030 soll es auf 635,4 Milliarden steigen. CDU/CSU und SPD haben sich laut Le Figaro zudem auf den Hauptstreitpunkt der Rentenreform verständigt: die abschlagsfreie Rente nach 45 Beitragsjahren. Merz hatte vor dem Bundestag Defizite bei Verteidigung, Infrastruktur, Demografie und Wirtschaft eingeräumt.",
+          "einordnung": "Für die eigene Planung zählt der Rententeil: Bleibt es beim Kompromiss, sinkt die Chance auf eine schnellere Anhebung des Rentenalters — Beitrags- und Steuerlast der nächsten Jahre bleiben planbar.",
           "quellen": [
-            {"name": "Le Figaro, 02.12.2026 (Original: „L'Allemagne instaure un plafond sur les prix des carburants à partir de janvier“)", "url": "https://www.lefigaro.fr/conjoncture/l-allemagne-instaure-un-plafond-sur-les-prix-des-carburants-a-partir-de-janvier-20261202"}
+            {"name": "Le Figaro, 02.12.2026 (Original: «En Allemagne, la coalition fait adopter le budget… et progresse sur l'épineux sujet des retraites»)", "url": "https://www.lefigaro.fr/economie/en-allemagne-la-coalition-fait-adopter-le-budget-et-progresse-sur-l-epineux-sujet-des-retraites-20261202"}
           ]
         }
       ]
