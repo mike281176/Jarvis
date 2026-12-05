@@ -1,26 +1,14 @@
 {
-  "datum": "Freitag, 04.12.2026",
+  "datum": "Samstag, 05.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "6 °C · Regen 3 % · UV 0,75",
-          "aufmacher": "🌦️ Niesel, Tageshöchstwert 9,9 °C, Tiefstwert 2,9 °C.",
-          "fakten": "Nur noch schwache Schauerneigung (3 %), praktisch keine UV-Strahlung (0,75). Kühl und trüb, aber trocken genug für Arbeiten draußen.",
-          "einordnung": "",
-          "quellen": []
-        }
-      ]
-    },
-    {
-      "titel": "📅 Termine",
-      "artikel": [
-        {
-          "titel": "Keine Termine in den nächsten drei Tagen",
-          "aufmacher": "Der Google-Kalender ist bis einschließlich Sonntag, 06.12.2026, leer.",
-          "fakten": "",
-          "einordnung": "",
+          "titel": "6,1 °C · Regen 0 % · UV 1,3",
+          "aufmacher": "☁️ Bedeckt, Tageshöchstwert 7,6 °C, Tiefstwert 1,0 °C.",
+          "fakten": "Keine Niederschläge zu erwarten (0 % Regenwahrscheinlichkeit), UV-Index 1,3 — niedrig, aber nicht null. In der Nacht geht die Temperatur auf 1,0 °C zurück, also knapp über den Gefrierpunkt.",
+          "einordnung": "Gute Bedingungen für Arbeiten draußen; empfindliche Leitungen und die Pooltechnik sollten im Blick bleiben.",
           "quellen": []
         }
       ]
@@ -29,23 +17,35 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Troisdorf–Wiesbaden: Züge rollen ab 11. Dezember wieder",
-          "aufmacher": "Nach der Korridorsanierung geht die rechtsrheinische Strecke zwischen Troisdorf und Wiesbaden stufenweise in Betrieb — Güterzüge ab dem Abend des 11. Dezember, Regionalzüge ab dem Fahrplanwechsel am 13. Dezember.",
-          "fakten": "Die DB InfraGO hat ein gestuftes Inbetriebnahmekonzept vorgelegt und dabei aus den Pannen früherer Korridore gelernt. Ab dem 13. Dezember fahren RE 8 und RB 27 zwischen Mönchengladbach und Koblenz wieder planmäßig, dazu die Rheingau-Linie RB 10 bis Wiesbaden. Neu ist die S-Bahn-Verbindung von Bonn-Beuel nach Köln. Der zusätzliche Rheingau-Loreley-Express (RE 19) startet erst am 20. Dezember, weil die bestellten Neufahrzeuge zu spät kommen; die VIAS setzt übergangsweise Ersatzfahrzeuge ein. Vor der Freigabe stehen noch Sicherheitsprüfungen und Abnahmen aus, ein eigenes Inbetriebnahme-Team begleitet die ersten Betriebstage.",
-          "einordnung": "Für Pendler aus Troisdorf und Siegburg nach Bonn und Koblenz normalisiert sich der Alltag ab Mitte Dezember. Die Ersatzbusse fahren zunächst parallel weiter — vor Fahrtantritt lohnt der Blick in den DB Navigator.",
+          "titel": "Siegstrecke sieben Monate dicht: Troisdorf–Siegen ab 13. Dezember gesperrt",
+          "aufmacher": "Ab dem 13. Dezember 2026 fährt zwischen Troisdorf und Siegen sieben Monate lang kein Zug — die Bahn saniert die Strecke bis zum 9. Juli 2027 für mehr als 100 Millionen Euro.",
+          "fakten": "Die Vollsperrung läuft von Sonntag, 13.12.2026, 0 Uhr bis Freitag, 9.7.2027, 21 Uhr. Erneuert werden rund 24 Kilometer Gleise, dazu 40.000 Schwellen, 90.000 Tonnen Schotter und 16 Weichen. Drei Brücken werden ersetzt (Hanfbach in Hennef, Elmoresstraße in Schladern, Bogenstraße in Fürthen), der Bahnhof Eiserfeld wird erstmals barrierefrei. Insgesamt geht es um 80 Streckenkilometer. Ersatzbusse fahren, die Fahrpläne stehen im DB Navigator und unter zuginfo.nrw.",
+          "einordnung": "Betrifft jede Fahrt von Troisdorf Richtung Osten ins Siegerland. Wer dort Termine hat, plant den Umweg über Bonn oder Köln ein — sieben Monate sind lang.",
           "quellen": [
-            {"name": "AusBadHonnef.de / DB InfraGO, 02.12.2026", "url": "https://ausbadhonnef.de/2026/12/02/korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten/"},
-            {"name": "WDR, Generalsanierung rechte Rheinseite", "url": "https://www1.wdr.de/nrw/rheinland/generalsanierung-bahn-rechte-rheinseite-100.html"}
+            {
+              "name": "DB InfraGO — Modernisierung der Siegstrecke (26.11.2026)",
+              "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/db-infrago-beginnt-im-dezember-2026-mit-umfassender-modernisierung-der-siegstrecke.html"
+            },
+            {
+              "name": "Stadt Hennef — Sperrung der Siegtalstrecke",
+              "url": "https://www.hennef.de/sperrung-der-siegtalstrecke/"
+            }
           ]
         },
         {
-          "titel": "Niederkassel: Betrüger holen ganzen Tresor ab",
-          "aufmacher": "Ein 67-Jähriger aus Niederkassel hat Telefonbetrügern seinen kompletten Tresor mit Bargeld und Gold übergeben.",
-          "fakten": "Nach Angaben der Polizei gab sich eine Anruferin als Mitarbeiterin der Bundesbank aus und behauptete, in seinem Namen sei ein Kredit aufgenommen worden, der sofort beglichen werden müsse. Der Mann erklärte, einen fünfstelligen Bargeldbetrag in einem Tresor zu Hause zu haben, den er selbst nicht öffnen könne. Kurz darauf rief ein angeblicher Polizist an und vereinbarte die Übergabe für den späten Abend des 1. Dezember. Im Tresor lag neben dem Geld auch Gold. Aufgefallen ist der Fall erst am Mittwoch, als der Mann seiner Frau davon erzählte. Die Täter sprachen laut Opfer ausschließlich Russisch, die Polizei sucht Zeugen.",
-          "einordnung": "Die Masche kombiniert falsche Bankmitarbeiter mit falschen Polizisten. Für Vermieter mit Bargeld im Haus ein Anlass, Beträge am Telefon grundsätzlich nicht zu benennen und Bankthemen nur über die offizielle Nummer zu klären.",
+          "titel": "Troisdorf nimmt ab 2027 nur noch digitale Bauanträge an",
+          "aufmacher": "Ab dem 1. Januar 2027 sind Bauanträge in Troisdorf ausschließlich über das Bauportal.NRW möglich — Papieranträge werden zurückgeschickt.",
+          "fakten": "Grundlage ist der BauCode NRW, die novellierte Landesbauordnung, die am 1. September 2026 in Kraft getreten ist und die digitale Antragstellung zum Regelfall macht. Troisdorf setzt das zum Jahreswechsel um: Papieranträge werden ab 2027 nicht mehr bearbeitet, eine nachträgliche Digitalisierung ist ausgeschlossen. Die Anmeldung läuft über BundID oder das „Mein Unternehmenskonto“, fehlende Unterlagen können digital nachgereicht werden. Die Stadt bietet inzwischen rund 120 digitale Antragsverfahren an.",
+          "einordnung": "Betrifft jeden Umbau- und Neubauantrag in Troisdorf, auch bei Bestandsobjekten. Planungsbüros sollten Dateiformate und Zugänge jetzt prüfen, nicht im Januar.",
           "quellen": [
-            {"name": "Polizei Rhein-Sieg-Kreis (POL-SU), 03.12.2026", "url": "https://www.presseportal.de/blaulicht/pm/65853/6403051"},
-            {"name": "dpa / Süddeutsche Zeitung, 03.12.2026", "url": "https://www.sueddeutsche.de/panorama/enkeltrick-telefonbetrueger-nehmen-mann-im-rheinland-ganzen-tresor-ab-dpa.urn-newsml-dpa-com-20090101-261203-930-90586"}
+            {
+              "name": "Stadt Troisdorf — Bauanträge ab 2027 ausschließlich digital (04.12.2026)",
+              "url": "https://www.troisdorf.de/de/rathaus-service/aktuell/pressemeldungen/2026/dezember/bauantraege-in-troisdorf-ab-2027-ausschliesslich-digital-einreichen/"
+            },
+            {
+              "name": "Land NRW — BauCode NRW in Kraft seit 01.09.2026",
+              "url": "https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller"
+            }
           ]
         }
       ]
@@ -54,24 +54,31 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Gebäudetyp E: Kabinett beschließt einfacheres Bauen",
-          "aufmacher": "Die Bundesregierung hat am 2. Dezember den Gesetzentwurf für den Gebäudetyp E beschlossen — Wohnungen dürfen künftig nach einem gesetzlichen Basisstandard entstehen statt nach dem üblichen Komfortniveau.",
-          "fakten": "Der Entwurf zum Gesetz zur zivilrechtlichen Erleichterung des Gebäudebaus erlaubt Abweichungen von Standards, die die Baukosten getrieben haben: Tiefgaragenstellplätze, erhöhter Trittschallschutz, hochwertigere Materialien. Bei Sicherheit und Gesundheit bleibt es bei den Pflichten — Brandschutz, Statik, Belüftung und Belichtung sind ausdrücklich ausgenommen. Bauministerin Verena Hubertz (SPD) will damit jeden Euro, der nicht in überflüssige Standards fließt, in bezahlbaren Wohnraum lenken. Der Entwurf geht jetzt in Bundestag und Bundesrat.",
-          "einordnung": "Für Neubau und Aufstockung ist das der erste echte Kostenhebel seit Jahren: weniger Komfortvorgaben pro Quadratmeter bei gleicher Miete verbessert den Cashflow. Es greift aber erst für Projekte, die nach dem Inkrafttreten genehmigt werden — Planungen für 2027 nicht auf den alten Standard zuschneiden.",
+          "titel": "Bauzinsen kleben über 4 Prozent — höchstes Niveau seit 2011",
+          "aufmacher": "Ein Darlehen mit zehn Jahren Zinsbindung kostet am 5. Dezember 2026 effektiv ab 4,10 Prozent; vor einem Jahr waren es rund 3,6 Prozent.",
+          "fakten": "Die Topkonditionen von Dr. Klein (Stand 05.12.2026) liegen bei 4,17 Prozent effektiv für 5 Jahre, 4,10 Prozent für 10 Jahre, 4,25 Prozent für 15, 4,33 Prozent für 20 und 4,47 Prozent für 30 Jahre. Seit Juli sind die Zinsen um rund 0,8 Prozentpunkte gestiegen, im September markierten sie das Jahreshoch. Statista nennt für Anfang Dezember einen Durchschnitt von 4,26 Prozent bei zehnjähriger Bindung. Im repräsentativen Beispiel (350.000 Euro Darlehen, 2 Prozent Tilgung, 10 Jahre) ergibt das 1.750 Euro Monatsrate. Die Prognose der Dr.-Klein-Experten: 4,0 bis 4,5 Prozent bis zum Jahresende.",
+          "einordnung": "Auf ein 500.000-Euro-Darlehen bedeutet der Anstieg um 0,8 Punkte rund 4.000 Euro mehr Zins pro Jahr — etwa 333 Euro im Monat, die aus dem Cashflow verschwinden. Jeder Deal, der auf 3,5-Prozent-Zinsen gerechnet war, trägt so nicht mehr.",
           "quellen": [
-            {"name": "tagesschau.de, 02.12.2026", "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-gebaeudetyp-e-100.html"},
-            {"name": "Bundesregierung, Regierungspressekonferenz 02.12.2026", "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-2-dezember-2026-2463572"}
+            {
+              "name": "Dr. Klein — Bauzinsen aktuell (Stand 05.12.2026)",
+              "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
+            },
+            {
+              "name": "Statista — Monatliche Entwicklung der Bauzinsen bis 2026",
+              "url": "https://de.statista.com/statistik/daten/studie/1347565/umfrage/entwicklung-der-bauzinsen-in-deutschland/"
+            }
           ]
         },
         {
-          "titel": "EH55-Plus-Förderung ist ausgelaufen",
-          "aufmacher": "Die KfW-Förderung für Effizienzhaus-55-Plus-Neubauten ist zum 1. Dezember ausgelaufen — neue Anträge sind nicht mehr möglich, eine Fortsetzung ist nicht geplant.",
-          "fakten": "Seit dem Start im Dezember 2025 wurden rund 65.000 Wohneinheiten mit einem Kreditvolumen von rund sechs Milliarden Euro gefördert. Pro Wohnung waren bis zu 100.000 Euro Kredit möglich, bei maximal 35 Jahren Laufzeit und zehn Jahren Zinsbindung. Voraussetzung waren 55 Prozent des Regelverbrauchs und eine Wärmeversorgung zu 100 Prozent aus erneuerbaren Energien — Öl- und Gasheizungen waren ausgeschlossen. Zugesagte Darlehen bleiben gültig und abrufbar, laufende Anträge werden noch entschieden.",
-          "einordnung": "Wer 2027 Neubau rechnet, kalkuliert jetzt ohne verbilligten Förderzins. Bei 4,26 Prozent für zehnjährige Zinsbindung (Interhyp, Stand Anfang Dezember) verschiebt der Wegfall die Schwelle, ab der sich ein Projekt trägt, um einen fünfstelligen Betrag je Wohneinheit.",
+          "titel": "Jahressteuergesetz 2026: neue Formel für die Kaufpreisaufteilung",
+          "aufmacher": "Der Bundestag hat das Jahressteuergesetz 2026 beschlossen — für Vermieter ändert sich die Aufteilung zwischen Grundstück und Gebäude, also die Basis der AfA.",
+          "fakten": "Der neue § 6f EStG regelt erstmals gesetzlich, wie der Kaufpreis auf Grund und Boden und Gebäude verteilt wird: Vorrang hat die Aufteilung im Kaufvertrag, sofern sie wirtschaftlich nachvollziehbar ist. Fehlt sie, rechnet das Finanzamt mit einer gesetzlichen Formel; abweichende Werte brauchen ein Gutachten eines zertifizierten Sachverständigenbüros. Die Regel gilt für Verträge nach der Verkündung. Zusätzlich sinkt der Steuerbonus für energetische Sanierung im selbstgenutzten Zuhause ab 2027 von 20 Prozent (max. 40.000 Euro) auf 15 Prozent (max. 30.000 Euro), für Maßnahmen, die nach dem 31.12.2026 beginnen. Der Bundesrat soll am 18. Dezember zustimmen.",
+          "einordnung": "Wer 2026 noch eine Sanierung beginnt, behält den höheren Satz. Bei Zukäufen gehört die Aufteilung künftig ausdrücklich in den Kaufvertrag — sonst rechnet die Formel, und die fällt bei Altbestand meist ungünstiger aus.",
           "quellen": [
-            {"name": "Haufe Immobilien, 03.12.2026", "url": "https://www.haufe.de/immobilien/wirtschaft-politik/neubaustandard-eh40_84342_605890.html"},
-            {"name": "bau.bi / Baumagazin, 02.12.2026", "url": "https://bau.bi/baumagazin/wirtschaft-politik/kfw-foerderung-eh-55-plus-programm-ist-ab-sofort-gestoppt-b22817"},
-            {"name": "aktien.news, 02.12.2026 (Interhyp 4,26 %)", "url": "https://www.aktien.news/bauzinsen-uber-vier-prozent-anschlussfinanzierung-wird-deutlich-teurer"}
+            {
+              "name": "Interhyp — Jahressteuergesetz 2026: Änderungen bei Immobilien",
+              "url": "https://www.interhyp.de/ratgeber/news/jahressteuergesetz-2026/"
+            }
           ]
         }
       ]
@@ -80,13 +87,31 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "DAX bleibt unter 26.000 — gute Konjunktur wird zum Zinsrisiko",
-          "aufmacher": "Der DAX hat am Donnerstag knapp unter der Marke von 26.000 Punkten geschlossen; starke US-Daten liefern den Notenbanken Argumente für höhere Zinsen.",
-          "fakten": "Der Leitindex beendete den Handel bei 25.864 Punkten, ein Plus von 0,1 Prozent. Die wöchentlichen US-Erstanträge auf Arbeitslosenhilfe lagen unter den Erwartungen, der Einkaufsmanagerindex für den US-Dienstleistungssektor fiel erneut besser aus als prognostiziert — konjunkturell erfreulich, für die Zinsfantasie belastend. Im Euroraum fiel die Inflation im November auf 3,7 Prozent (Oktober: 4,0), Preistreiber bleibt Energie mit plus 18,1 Prozent im Jahresvergleich. Für den 17. Dezember erwarten Ökonomen den dritten Zinsschritt des Jahres von 2,50 auf 2,75 Prozent, die Commerzbank zusätzlich einen weiteren im März.",
-          "einordnung": "Für das Depot bleibt es ein Markt ohne Rückenwind: Kurse steigen nur, solange die Energiepreise fallen. Für Immobilien zählt ohnehin der Kapitalmarktzins, nicht der Leitzins — und der liegt mit gut vier Prozent über der Schwelle, ab der Nachkäufe tragen.",
+          "titel": "Inflation fällt auf 2,6 Prozent — Energie bleibt der Treiber",
+          "aufmacher": "Die Teuerung in Deutschland sinkt im November 2026 auf voraussichtlich 2,6 Prozent, nach 2,8 Prozent im Oktober.",
+          "fakten": "Nach vorläufigen Zahlen des Statistischen Bundesamts liegen die Verbraucherpreise 2,6 Prozent über dem Vorjahresmonat und 0,5 Prozent unter Oktober. Die Kerninflation ohne Nahrungsmittel und Energie beträgt 2,2 Prozent. Energie verteuert sich weiterhin um 9,6 Prozent, schwächt sich aber den dritten Monat in Folge ab (Oktober 12,7, September 15,1 Prozent). Nahrungsmittel liegen bei 0,8 Prozent, Dienstleistungen bei 2,6 Prozent. Die endgültigen Werte kommen am 10. Dezember.",
+          "einordnung": "Die Kernrate ist fast am Ziel, der Energieposten nicht — und genau der hält die Kapitalmarktzinsen und damit die Bauzinsen oben.",
           "quellen": [
-            {"name": "wallstreetONLINE, Börse Frankfurt Schluss 03.12.2026", "url": "https://www.wallstreet-online.de/nachricht/21788210-aktien-frankfurt-schluss-dax-ausgebremst-boerse-konjunkturoptimismus-zinspessimismus"},
-            {"name": "tagesschau.de, 01.12.2026 (Inflation Euroraum)", "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"}
+            {
+              "name": "Destatis — Inflationsrate im November 2026 voraussichtlich +2,6 %",
+              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
+            }
+          ]
+        },
+        {
+          "titel": "EZB hält bei 2,50 Prozent — Entscheid am 17. Dezember",
+          "aufmacher": "Der Einlagenzins liegt seit dem 16. September 2026 bei 2,50 Prozent; im Oktober hat der EZB-Rat nicht nachgelegt, am 17. Dezember entscheidet er erneut.",
+          "fakten": "Aktueller Stand der EZB-Leitzinsen: Einlagefazilität 2,50 Prozent, Hauptrefinanzierungsgeschäfte 2,65 Prozent, Spitzenrefinanzierungsfazilität 2,90 Prozent. Zuvor hatte der Rat im Juni und im September 2026 um jeweils 25 Basispunkte angehoben. Die nächste geldpolitische Sitzung ist am 16. und 17. Dezember, der Zinsbeschluss fällt am 17. Dezember um 14:15 Uhr.",
+          "einordnung": "Die Pause beim Leitzins heißt nicht, dass Kredite billiger werden: Die Bauzinsen folgen den zehnjährigen Bundesanleihen, und die sind trotz Zinspause gestiegen.",
+          "quellen": [
+            {
+              "name": "EZB — Key ECB interest rates",
+              "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.de.html"
+            },
+            {
+              "name": "Kagels Trading — EZB-Zinsentscheide 2026 (Termine)",
+              "url": "https://www.kagels-trading.de/ezb-zinsentscheid/"
+            }
           ]
         }
       ]
@@ -95,50 +120,31 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Drei Add-on-Updates — der „gestoppte Container“ ist harmlos",
-          "aufmacher": "HAGHS und der Alexa Media Player haben neue Versionen, dazu ein Dev-Build des MCP-Servers. Der vom Update-Scan gemeldete gestoppte Container ist ein einmaliger Firecrawl-Job.",
-          "fakten": "🤖 HAGHS 2.4.2 → 2.5.0 (03.12.): liest jetzt auch die HA-eigenen automatischen Backups, behandelt Kind-Geräte korrekt, führt Langzeitstatistiken zum Score und braucht Home Assistant 2026.6 oder neuer. 🤖 Alexa Media Player 5.23.0 → 5.24.0 (03.12.): holt Temperatur und Luftqualität der Echo-Geräte über GraphQL, bringt Services für Smart-Home-Gruppen und behebt Fehler bei Sprachaufzeichnungen und Entity-Samples. 🤖 HA MCP Server (Dev) dev3885 → dev3891: Entwicklungsbuild, aktualisiert sich selbst. Core, OS, Supervisor, Zigbee2MQTT, Frigate sowie alle Shelly- und UniFi-Firmwarestände sind aktuell.",
-          "einordnung": "Alle drei betreffen Zusatzfunktionen, nicht den Kern — kein Eingriff nötig, die Auto-Updates erledigen es. Der Container mit Status „exited“ ist der Postgres-Init-Job von Firecrawl, der vor zwei Monaten planmäßig mit Code 0 geendet hat.",
+          "titel": "Chrome entzieht ECDSA-Zertifikaten ab 15. März 2027 das Vertrauen",
+          "aufmacher": "Ab dem 15. März 2027 vertraut Chrome keiner Zertifikatskette mehr, in der ein Zwischen- oder Wurzelzertifikat einen ECDSA-P-256-Schlüssel nutzt — betroffene Seiten bekommen eine Warnseite statt Inhalt.",
+          "fakten": "Das Chrome Security Team begründet den Schritt mit dem Umstieg auf Post-Quanten-Kryptografie; zuvor hatten NSA, CISA und das BSI zur schnellen Migration geraten, Cloudflare zieht seine Umstellung von 2029 auf 2027 vor. Betroffen ist nicht das Website-Zertifikat selbst, sondern jedes Zertifikat darüber in der Kette: Steht dort als Schlüsseltyp „EC“ und als Kurve „prime256v1“, „secp256r1“ oder „P-256“, wird die Kette ab März abgelehnt. Prüfen lässt sich das über die Zertifikatsdetails im Browser oder über den SSL-Server-Test von Qualys. Geprüft für quixx24.de: Leaf, Zwischenzertifikat (Let's Encrypt YR2) und Wurzel (ISRG Root YR) sind durchgehend RSA — diese Seite ist nicht betroffen.",
+          "einordnung": "Betrifft selbst betriebene Dienste hinter eigenem Reverse Proxy, nicht die großen Hoster. Die eigenen Domains sind sauber, aber neue Zertifikate von CAs mit ECDSA-Kette sollten ab jetzt gemieden werden.",
           "quellen": [
-            {"name": "GitHub: HAGHS v2.5.0 (03.12.2026)", "url": "https://github.com/HA-Pulse/home-assistant-global-health-score/releases/tag/v2.5.0"},
-            {"name": "GitHub: Alexa Media Player v5.24.0 (03.12.2026)", "url": "https://github.com/alandtse/alexa_media_player/releases/tag/v5.24.0"}
-          ]
-        }
-      ]
-    },
-    {
-      "titel": "Haushaltsroboter",
-      "artikel": [
-        {
-          "titel": "Haushaltsroboter: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        }
-      ]
-    },
-    {
-      "titel": "Deutsche / europäische KI",
-      "artikel": [
-        {
-          "titel": "Mistral baut Crashtests im Sekundentakt",
-          "aufmacher": "Mistral hat mit Crashtral sein erstes Physik-Modell vorgestellt: Es sagt in Sekunden vorher, wie sich eine Fahrzeugstruktur bei einem Frontalaufprall verformt.",
-          "fakten": "Das Modell hat 1,5 Milliarden Parameter und wurde mit 40.000 vollständigen Fahrzeug-Crashsimulationen trainiert. Es gibt Knotenverschiebungen, von-Mises-Spannung und plastische Dehnung im 5-Millisekunden-Raster aus und überträgt die gelernte Physik auf andere Fahrzeugmodelle — laut Mistral mit Genauigkeit im Millimeterbereich. Das Modell läuft als Early Preview, die Gewichte sollen im Januar 2027 offen auf Hugging Face erscheinen, das Paper liegt als arXiv 2612.04257 vor. Stellantis testet es bereits an eigenen Crashdaten.",
-          "einordnung": "Bemerkenswert ist die Richtung: kein größeres Sprachmodell, sondern ein spezialisiertes Werkzeug für Ingenieursarbeit — genau das Segment, für das europäische Industrie eigene Infrastruktur bezahlt. Für Quixx24 ohne Belang, für die Bewertung der europäischen KI-Szene ein echter Schritt.",
-          "quellen": [
-            {"name": "Mistral AI, 03.12.2026", "url": "https://mistral.ai/news/mistral-crash-dynamics/"},
-            {"name": "Reuters, 03.12.2026", "url": "https://www.reuters.com/technology/mistral-unveils-new-ai-model-car-crash-simulation-2026-12-03/"}
+            {
+              "name": "the-decoder — Chrome-Frist für ECDSA-Zertifikate (04.12.2026)",
+              "url": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/"
+            },
+            {
+              "name": "Google Security Blog — Keeping HTTPS connections safe in Chrome",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+            }
           ]
         },
         {
-          "titel": "Black Forest Labs: FLUX 3.1 erzeugt Bilder in drei Sekunden",
-          "aufmacher": "Die Freiburger Black Forest Labs haben FLUX 3.1 Image veröffentlicht — nach eigener Darstellung das schnellste Frontier-Bildmodell am Markt.",
-          "fakten": "Ein Bild mit einem Megapixel entsteht in drei Sekunden, 16 Megapixel in unter 15 Sekunden. Enthalten sind Bearbeitung per Maske, mehrere Referenzbilder für konsistente Motive und gezielte Textänderungen. Zwei Modi: fast für 0,015 Dollar pro Bild, quality für 0,030 Dollar (je 1 MP, Eingabebild inklusive). In den Elo-Rankings von Artificial Analysis liegt FLUX 3.1 laut Ankündigung 14 Plätze vor FLUX 3 und über Nano Banana 2.1. Verfügbar ab sofort im Image Studio und über die BFL-API.",
-          "einordnung": "Für die Quixx24-Werbefotos der praktischste Fortschritt seit Monaten: Masken-Editing ändert einzelne Bildstellen, ohne die echte Kabine anzutasten — genau der Weg, um Branding und Farbe 1:1 zu halten und Motivteile separat zu ergänzen.",
+          "titel": "ConnectLife 1.2.0 → 1.3.0: Spülmaschinen-Start lässt sich verzögern",
+          "aufmacher": "Die ConnectLife-Integration für Home Assistant ist am 4. Dezember in Version 1.3.0 erschienen — relevant für alles, was über die ConnectLife-App im Haus läuft.",
+          "fakten": "Neu sind ein verzögerter Start für Spülmaschinen („Delay start set time“, 0 bis 24 Stunden, vor dem Start zu setzen), ein Mapping-Feld command.extra für Geräte, die Werte nur im Verbund annehmen, drei zusätzliche Kühl- und Gefriergeräte-Modelle (Hisense RQ5P470SAFE, FT5K310GSFC, RQ23G4FSEI) samt MyFreshChoice-Korrekturen und benannte Fehlercodes für Waschmaschinen und Trockner. Daneben wartet der Home-Assistant-MCP-Server auf einen Sprung von 9.5.0.dev3899 auf dev3910 — Entwicklungsbuilds ohne Release Notes, Auto-Update ist aktiv.",
+          "einordnung": "Für die Wohnzimmer-Klima bringt 1.3.0 keine neuen Funktionen; der Nutzen liegt bei Hisense-Kühlgeräten und den Fehlercodes. Der Rest des Systems ist auf Stand: Core, OS, Supervisor, Zigbee2MQTT, Frigate sowie alle Shelly- und UniFi-Firmware sind aktuell.",
           "quellen": [
-            {"name": "Black Forest Labs, 03.12.2026", "url": "https://bfl.ai/blog/flux-3-1"},
-            {"name": "Unite.AI, 03.12.2026", "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/"}
+            {
+              "name": "GitHub — connectlife-ha v1.3.0 Release Notes (04.12.2026)",
+              "url": "https://github.com/oyvindwe/connectlife-ha/releases/tag/v1.3.0"
+            }
           ]
         }
       ]
@@ -147,28 +153,27 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Milano Finanza, 03.12.2026",
-          "aufmacher": "Acht europäische Technologiekonzerne haben eine gemeinsame KI-Allianz angekündigt, um die Abhängigkeit von USA und China zu verringern.",
-          "fakten": "ASML, Mistral AI, Airbus, BMW, Siemens, SAP, Nokia und Ericsson wollen zwischen 2030 und 2035 bis zu 150 Milliarden Euro Bruttoinlandsprodukt pro Jahr erzeugen, vor allem über Rechenkapazität, europäische Rechenzentren und Chips für physische KI; Spitzenchips sind ausgenommen. Verkündet wurde das Bündnis von Emmanuel Macron beim «Sommet Tech Creators», anwesend waren Kommissionspräsidentin Ursula von der Leyen und Bundeskanzler Friedrich Merz. Frankreich unterzeichnete zudem mit den Niederlanden, Finnland, Schweden und Deutschland eine Erklärung für besseren Kapitalzugang und einen gemeinsamen Prüf- und Zertifizierungsrahmen.",
-          "einordnung": "Deutschland ist über BMW, Siemens, SAP und die mitunterzeichnete Erklärung direkt beteiligt — erstmals stehen Datum und Zahl hinter der europäischen KI-Souveränität.",
+          "titel": "🇮🇹 Italien — ANSA, 03.12.2026: Deutschland übernimmt 5.000 Überstellungen",
+          "aufmacher": "Berlin und Paris wollen 2027 insgesamt 10.000 Migranten im EU-Verteilverfahren übernehmen — Deutschland 5.000, Frankreich 4.753.",
+          "fakten": "Der für Migration zuständige EU-Kommissar O'Callaghan sprach von „fair geteilter Verantwortung“. Für Deutschland heißt das rund 5.000 Überstellungen im Jahr 2027, also etwa die Hälfte des angekündigten Gesamtvolumens.",
+          "einordnung": "Relevant, weil die Quote auf die Kommunen durchschlägt — Unterbringung und Kosten liegen bei den Städten, nicht beim Bund. (Original: „Ue, da Berlino e Parigi 10mila compensazioni sui migranti nel 2027“)",
           "quellen": [
-            {"name": "Milano Finanza, 03.12.2026 (Original: «Europa accelera sull'AI: alleanza tra otto giganti tecnologici»)", "url": "https://www.milanofinanza.it/news/europa-accelera-sull-ai-alleanza-tra-otto-giganti-tecnologici-202612031956337713"}
+            {
+              "name": "ANSA Europa, 03.12.2026",
+              "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/03/ue-berlino-e-parigi-ricollocheranno-10mila-migranti-nel-2027_eba47a7d-e89a-4b7a-8c8b-38e68fa6d926.html"
+            }
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande: nichts Neues.",
-          "aufmacher": "",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "🇫🇷 Frankreich — Le Figaro, 02.12.2026",
-          "aufmacher": "Der Bundestag hat den Haushalt 2027 beschlossen, bei der Rentenreform zeichnet sich ein Kompromiss ab.",
-          "fakten": "Das Parlament billigte den Etat mit 316 zu 260 Stimmen; das Volumen liegt bei 555,94 Milliarden Euro nach 524,54 Milliarden im Jahr 2026, bis 2030 soll es auf 635,4 Milliarden steigen. CDU/CSU und SPD haben sich laut Le Figaro zudem auf den Hauptstreitpunkt der Rentenreform verständigt: die abschlagsfreie Rente nach 45 Beitragsjahren. Merz hatte vor dem Bundestag Defizite bei Verteidigung, Infrastruktur, Demografie und Wirtschaft eingeräumt.",
-          "einordnung": "Für die eigene Planung zählt der Rententeil: Bleibt es beim Kompromiss, sinkt die Chance auf eine schnellere Anhebung des Rentenalters — Beitrags- und Steuerlast der nächsten Jahre bleiben planbar.",
+          "titel": "🇫🇷 Frankreich — Les Echos/Reuters, 03.12.2026: Deutschlands Dienstleister auf Drei-Jahres-Hoch",
+          "aufmacher": "Der deutsche Service-PMI von S&P Global springt im November von 52,5 auf 55,1 Punkte — die stärkste Wachstumsrate seit über drei Jahren.",
+          "fakten": "Der Wert liegt über der ersten Schätzung von 54,0 und deutlich über der Wachstumsschwelle von 50. Der Composite-Index aus Dienstleistungen und Industrie steigt auf 55,9 Punkte, den höchsten Stand seit über fünf Jahren (Vormonat 55,0). Gleichzeitig bauten die Dienstleister den zweiten Monat in Folge Stellen ab, und der Ausblick sank auf den tiefsten Stand seit April.",
+          "einordnung": "Frankreich blickt auf die deutsche Konjunktur als Zugpferd der Eurozone — das Wachstum kommt derzeit ohne zusätzliche Beschäftigung, was für den Arbeitsmarkt nichts Gutes verheißt. (Original: „Allemagne/PMI-Le secteur des services à un pic de plus de trois ans“)",
           "quellen": [
-            {"name": "Le Figaro, 02.12.2026 (Original: «En Allemagne, la coalition fait adopter le budget… et progresse sur l'épineux sujet des retraites»)", "url": "https://www.lefigaro.fr/economie/en-allemagne-la-coalition-fait-adopter-le-budget-et-progresse-sur-l-epineux-sujet-des-retraites-20261202"}
+            {
+              "name": "Boursorama/Reuters, 03.12.2026",
+              "url": "https://www.boursorama.com/actualite-economique/actualites/allemagne-pmi-le-secteur-des-services-a-un-pic-de-plus-de-trois-ans-fd4a839fa7a94ce56a9da3ce6489f562"
+            }
           ]
         }
       ]
