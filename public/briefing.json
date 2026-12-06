@@ -1,14 +1,33 @@
 {
-  "datum": "Samstag, 05.12.2026",
+  "datum": "Sonntag, 06.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "6,1 °C · Regen 0 % · UV 1,3",
-          "aufmacher": "☁️ Bedeckt, Tageshöchstwert 7,6 °C, Tiefstwert 1,0 °C.",
-          "fakten": "Keine Niederschläge zu erwarten (0 % Regenwahrscheinlichkeit), UV-Index 1,3 — niedrig, aber nicht null. In der Nacht geht die Temperatur auf 1,0 °C zurück, also knapp über den Gefrierpunkt.",
-          "einordnung": "Gute Bedingungen für Arbeiten draußen; empfindliche Leitungen und die Pooltechnik sollten im Blick bleiben.",
+          "titel": "1,2 °C · Regen 0 % · UV 1,3",
+          "aufmacher": "☁️ Bedeckt, Tageshöchstwert 2,8 °C, Tiefstwert −0,8 °C.",
+          "fakten": "Keine Niederschläge zu erwarten (0 % Regenwahrscheinlichkeit), UV-Index 1,3 — niedrig. In der Nacht geht die Temperatur unter den Gefrierpunkt, also Glättegefahr auf Wegen und an Außenwasserleitungen.",
+          "einordnung": "Arbeiten draußen nur mit Frostschutz; Zirkulation und Außenhähne im Blick behalten.",
+          "quellen": []
+        }
+      ]
+    },
+    {
+      "titel": "📅 Termine",
+      "artikel": [
+        {
+          "titel": "09.12.2026 09:00 · Quixx-Meeting (Mittwoch)",
+          "aufmacher": "Quixx-Meeting am Mittwoch um 9 Uhr.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "10.12.2026 00:00 · Patrick Salman hat Geburtstag (Donnerstag)",
+          "aufmacher": "Ganztägiger Termin am Donnerstag.",
+          "fakten": "",
+          "einordnung": "",
           "quellen": []
         }
       ]
@@ -17,34 +36,38 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Siegstrecke sieben Monate dicht: Troisdorf–Siegen ab 13. Dezember gesperrt",
-          "aufmacher": "Ab dem 13. Dezember 2026 fährt zwischen Troisdorf und Siegen sieben Monate lang kein Zug — die Bahn saniert die Strecke bis zum 9. Juli 2027 für mehr als 100 Millionen Euro.",
-          "fakten": "Die Vollsperrung läuft von Sonntag, 13.12.2026, 0 Uhr bis Freitag, 9.7.2027, 21 Uhr. Erneuert werden rund 24 Kilometer Gleise, dazu 40.000 Schwellen, 90.000 Tonnen Schotter und 16 Weichen. Drei Brücken werden ersetzt (Hanfbach in Hennef, Elmoresstraße in Schladern, Bogenstraße in Fürthen), der Bahnhof Eiserfeld wird erstmals barrierefrei. Insgesamt geht es um 80 Streckenkilometer. Ersatzbusse fahren, die Fahrpläne stehen im DB Navigator und unter zuginfo.nrw.",
-          "einordnung": "Betrifft jede Fahrt von Troisdorf Richtung Osten ins Siegerland. Wer dort Termine hat, plant den Umweg über Bonn oder Köln ein — sieben Monate sind lang.",
+          "titel": "Rechter Rhein: Ab 11. Dezember rollen wieder Züge zwischen Troisdorf und Wiesbaden",
+          "aufmacher": "Nach fünf Monaten Korridorsperrung startet die Strecke Troisdorf–Wiesbaden ab dem 11. Dezember schrittweise wieder.",
+          "fakten": "Erste Güterzüge fahren am Abend des 11.12., der Regionalverkehr ab dem Fahrplanwechsel am 13.12.: RE 8 und RB 27 (Mönchengladbach–Koblenz) wieder planmäßig, dazu ein neues Betriebskonzept Troisdorf–Bonn-Beuel mit Inbetriebnahme der S-Bahn Bonn-Beuel–Köln. Die RB 10 (Neuwied–Frankfurt) bedient wieder alle Halte inklusive Wiesbaden. Der neue Rheingau-Loreley-Express (RE 19) folgt erst am 20.12., weil die Neufahrzeuge fehlen. Gebaut wurde vom 10. Juli bis 12. Dezember 2026; ein eigenes DB-InfraGO-Team begleitet den Anlauf, Ersatzbusse fahren zunächst parallel.",
+          "einordnung": "Für Troisdorf der wichtigste Fahrplanwechsel seit Jahren: Pendlerwege nach Süden und Lieferwege Richtung Rheingau/Frankfurt normalisieren sich — einzelne Anpassungen sind bis zum 20.12. noch möglich.",
           "quellen": [
             {
-              "name": "DB InfraGO — Modernisierung der Siegstrecke (26.11.2026)",
-              "url": "https://bahnbau-nrw.deutschebahn.com/projekte/gebuendelte-baumassnahmen-2027-die-siegstrecke/aktuelles/db-infrago-beginnt-im-dezember-2026-mit-umfassender-modernisierung-der-siegstrecke.html"
+              "name": "DB InfraGO (Pressemitteilung, AusBadHonnef.de)",
+              "url": "https://ausbadhonnef.de/2026/12/02/korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten/"
             },
             {
-              "name": "Stadt Hennef — Sperrung der Siegtalstrecke",
-              "url": "https://www.hennef.de/sperrung-der-siegtalstrecke/"
+              "name": "Verbandsgemeinde Linz",
+              "url": "https://www.vg-linz.de/verwaltung-politik/verwaltung/aktuelles/2026/streckensanierung-troisdorf-wiesbaden-der-bahnverkehr-laeuft-ab-dem-11-dezember-wieder-an/"
+            },
+            {
+              "name": "DB Projektseite Korridorsanierung Rechter Rhein",
+              "url": "https://rechter-rhein.deutschebahn.com/"
             }
           ]
         },
         {
-          "titel": "Troisdorf nimmt ab 2027 nur noch digitale Bauanträge an",
-          "aufmacher": "Ab dem 1. Januar 2027 sind Bauanträge in Troisdorf ausschließlich über das Bauportal.NRW möglich — Papieranträge werden zurückgeschickt.",
-          "fakten": "Grundlage ist der BauCode NRW, die novellierte Landesbauordnung, die am 1. September 2026 in Kraft getreten ist und die digitale Antragstellung zum Regelfall macht. Troisdorf setzt das zum Jahreswechsel um: Papieranträge werden ab 2027 nicht mehr bearbeitet, eine nachträgliche Digitalisierung ist ausgeschlossen. Die Anmeldung läuft über BundID oder das „Mein Unternehmenskonto“, fehlende Unterlagen können digital nachgereicht werden. Die Stadt bietet inzwischen rund 120 digitale Antragsverfahren an.",
-          "einordnung": "Betrifft jeden Umbau- und Neubauantrag in Troisdorf, auch bei Bestandsobjekten. Planungsbüros sollten Dateiformate und Zugänge jetzt prüfen, nicht im Januar.",
+          "titel": "Sachsen-Anhalt: AfD-Kandidat Siegmund fehlen drei Stimmen",
+          "aufmacher": "Am Dienstag wählt der Landtag in Magdeburg einen neuen Ministerpräsidenten — AfD-Kandidat Ulrich Siegmund braucht dafür drei Stimmen außerhalb seiner Fraktion.",
+          "fakten": "Die AfD hat Siegmund nominiert; für die Mehrheit fehlen ihm nach eigener Darstellung drei Stimmen, die aus CDU oder BSW kommen müssten. Gewählt wird am 8. Dezember im Landtag von Sachsen-Anhalt. Ein Erfolg wäre der erste AfD-Regierungschef in Deutschland. Der Politikwissenschaftler Benjamin Höhne (TU Chemnitz) hält sowohl einen Sieg als auch Überläufer für möglich und sieht keine stabile Konstellation.",
+          "einordnung": "Setzt sich die AfD durch, werden Förder-, Vergabe- und Genehmigungsroutinen in Sachsen-Anhalt schwerer kalkulierbar — Unsicherheit, die auf Bau- und Gewerbeimmobilienfinanzierungen ausstrahlt.",
           "quellen": [
             {
-              "name": "Stadt Troisdorf — Bauanträge ab 2027 ausschließlich digital (04.12.2026)",
-              "url": "https://www.troisdorf.de/de/rathaus-service/aktuell/pressemeldungen/2026/dezember/bauantraege-in-troisdorf-ab-2027-ausschliesslich-digital-einreichen/"
+              "name": "MDR Sachsen-Anhalt",
+              "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/live-berichterstattung-landtag,ministerpraesidentenwahl-akt-100.html"
             },
             {
-              "name": "Land NRW — BauCode NRW in Kraft seit 01.09.2026",
-              "url": "https://www.land.nrw/pressemitteilung/baucode-nrw-drittes-update-zur-landesbauordnung-macht-bauen-einfacher-schneller"
+              "name": "tagesschau.de",
+              "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/landtag-tagesordnung-regeln-verfassung-stimmen-patt,mp-wahl-faq-akt-100.html"
             }
           ]
         }
@@ -54,30 +77,34 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen kleben über 4 Prozent — höchstes Niveau seit 2011",
-          "aufmacher": "Ein Darlehen mit zehn Jahren Zinsbindung kostet am 5. Dezember 2026 effektiv ab 4,10 Prozent; vor einem Jahr waren es rund 3,6 Prozent.",
-          "fakten": "Die Topkonditionen von Dr. Klein (Stand 05.12.2026) liegen bei 4,17 Prozent effektiv für 5 Jahre, 4,10 Prozent für 10 Jahre, 4,25 Prozent für 15, 4,33 Prozent für 20 und 4,47 Prozent für 30 Jahre. Seit Juli sind die Zinsen um rund 0,8 Prozentpunkte gestiegen, im September markierten sie das Jahreshoch. Statista nennt für Anfang Dezember einen Durchschnitt von 4,26 Prozent bei zehnjähriger Bindung. Im repräsentativen Beispiel (350.000 Euro Darlehen, 2 Prozent Tilgung, 10 Jahre) ergibt das 1.750 Euro Monatsrate. Die Prognose der Dr.-Klein-Experten: 4,0 bis 4,5 Prozent bis zum Jahresende.",
-          "einordnung": "Auf ein 500.000-Euro-Darlehen bedeutet der Anstieg um 0,8 Punkte rund 4.000 Euro mehr Zins pro Jahr — etwa 333 Euro im Monat, die aus dem Cashflow verschwinden. Jeder Deal, der auf 3,5-Prozent-Zinsen gerechnet war, trägt so nicht mehr.",
+          "titel": "Wohnungsbau soll bundesweit Vorrang bekommen — Entscheidung am 18. Dezember",
+          "aufmacher": "Union und SPD haben sich auf eine Baugesetzbuch-Novelle verständigt, die Wohnungsbau zum „überragenden öffentlichen Interesse“ macht.",
+          "fakten": "Der Vorrang soll bei der Abwägung auch gegenüber Natur- und Denkmalschutz greifen — in angespannten Märkten dauerhaft, in allen anderen Regionen bis Ende 2033. Bebauungspläne sollen als Standard binnen 24 Monaten und vollständig digital aufgestellt werden, die Bürgerbeteiligung einstufig laufen. In Milieuschutzgebieten kehrt das kommunale Vorkaufsrecht zurück, selbstnutzende Eigentümer erhalten einen Rechtsanspruch auf energetische Modernisierung; gegen Schrottimmobilien sollen Instandsetzungsgebote leichter durchsetzbar sein. Der Bundestag berät in der kommenden Woche, der Bundesrat soll am 18.12. zustimmen, Inkrafttreten ist für den 1. Januar vorgesehen. Der Entwurf ist noch kein Gesetz.",
+          "einordnung": "Für den MFH-Bestand zählt die Beschleunigung: Aufstockung und Nachverdichtung werden planungsrechtlich leichter, Grundstücke mit Verdichtungspotenzial gewinnen. In Milieuschutzgebieten steigen dagegen Vorkaufsrechts- und Modernisierungsrisiken — beim Ankauf dort einpreisen.",
           "quellen": [
             {
-              "name": "Dr. Klein — Bauzinsen aktuell (Stand 05.12.2026)",
-              "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
+              "name": "immobilien.com",
+              "url": "https://immobilien.com/baugesetzbuch-wohnungsbau-soll-bundesweit-vorrang-haben/"
             },
             {
-              "name": "Statista — Monatliche Entwicklung der Bauzinsen bis 2026",
-              "url": "https://de.statista.com/statistik/daten/studie/1347565/umfrage/entwicklung-der-bauzinsen-in-deutschland/"
+              "name": "SmartLandlord (unter Berufung auf Handelsblatt)",
+              "url": "https://www.smartlandlord.de/news/union-und-spd-einigen-sich-wohnungsbau-bekommt-bundesweit-vorrang/"
             }
           ]
         },
         {
-          "titel": "Jahressteuergesetz 2026: neue Formel für die Kaufpreisaufteilung",
-          "aufmacher": "Der Bundestag hat das Jahressteuergesetz 2026 beschlossen — für Vermieter ändert sich die Aufteilung zwischen Grundstück und Gebäude, also die Basis der AfA.",
-          "fakten": "Der neue § 6f EStG regelt erstmals gesetzlich, wie der Kaufpreis auf Grund und Boden und Gebäude verteilt wird: Vorrang hat die Aufteilung im Kaufvertrag, sofern sie wirtschaftlich nachvollziehbar ist. Fehlt sie, rechnet das Finanzamt mit einer gesetzlichen Formel; abweichende Werte brauchen ein Gutachten eines zertifizierten Sachverständigenbüros. Die Regel gilt für Verträge nach der Verkündung. Zusätzlich sinkt der Steuerbonus für energetische Sanierung im selbstgenutzten Zuhause ab 2027 von 20 Prozent (max. 40.000 Euro) auf 15 Prozent (max. 30.000 Euro), für Maßnahmen, die nach dem 31.12.2026 beginnen. Der Bundesrat soll am 18. Dezember zustimmen.",
-          "einordnung": "Wer 2026 noch eine Sanierung beginnt, behält den höheren Satz. Bei Zukäufen gehört die Aufteilung künftig ausdrücklich in den Kaufvertrag — sonst rechnet die Formel, und die fällt bei Altbestand meist ungünstiger aus.",
+          "titel": "Anschlussfinanzierung: 4,26 Prozent treffen Altkredite unter 2 Prozent",
+          "aufmacher": "Die Niedrigzins-Finanzierungen von 2015 bis 2017 laufen aus — prolongiert wird jetzt zu Konditionen um 4,26 Prozent.",
+          "fakten": "Interhyp nennt zum 1. Dezember 4,26 Prozent für zehnjährige Darlehen; die Kurve ist flach (5 Jahre 4,29, 15 Jahre 4,42, 20 Jahre 4,41 Prozent). Dr. Klein weist heute als besten Sollzins 4,00 Prozent aus (effektiv 4,10) und erwartet bis Jahresende 4,0 bis 4,5 Prozent; Baufi24 rechnet 2027 mit 4,0 bis 4,3 Prozent. Der Sprung von 1,8 auf 4,26 Prozent kostet bei 300.000 Euro Restschuld rund 7.380 Euro zusätzliche Zinsen im Jahr, etwa 615 Euro pro Monat. Nach § 489 BGB ist ein Darlehen zehn Jahre nach Vollauszahlung mit sechs Monaten Frist kündbar.",
+          "einordnung": "Genau die Finanzierungen, auf denen die Max-Hebel-Strategie aufsetzt. Wer in den nächsten ein bis zwei Jahren prolongiert, sollte Forward-Darlehen jetzt vergleichen und den Cashflow mit 4,5 bis 5 Prozent rechnen — nicht mit dem alten Zins.",
           "quellen": [
             {
-              "name": "Interhyp — Jahressteuergesetz 2026: Änderungen bei Immobilien",
-              "url": "https://www.interhyp.de/ratgeber/news/jahressteuergesetz-2026/"
+              "name": "SmartLandlord (Daten: Interhyp)",
+              "url": "https://www.smartlandlord.de/news/bauzinsen-bei-4-26-altkredite-unter-2-laufen-aus/"
+            },
+            {
+              "name": "Dr. Klein — Bauzinsen aktuell (06.12.2026)",
+              "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
             }
           ]
         }
@@ -87,30 +114,18 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "Inflation fällt auf 2,6 Prozent — Energie bleibt der Treiber",
-          "aufmacher": "Die Teuerung in Deutschland sinkt im November 2026 auf voraussichtlich 2,6 Prozent, nach 2,8 Prozent im Oktober.",
-          "fakten": "Nach vorläufigen Zahlen des Statistischen Bundesamts liegen die Verbraucherpreise 2,6 Prozent über dem Vorjahresmonat und 0,5 Prozent unter Oktober. Die Kerninflation ohne Nahrungsmittel und Energie beträgt 2,2 Prozent. Energie verteuert sich weiterhin um 9,6 Prozent, schwächt sich aber den dritten Monat in Folge ab (Oktober 12,7, September 15,1 Prozent). Nahrungsmittel liegen bei 0,8 Prozent, Dienstleistungen bei 2,6 Prozent. Die endgültigen Werte kommen am 10. Dezember.",
-          "einordnung": "Die Kernrate ist fast am Ziel, der Energieposten nicht — und genau der hält die Kapitalmarktzinsen und damit die Bauzinsen oben.",
+          "titel": "EZB steuert am 17. Dezember auf 2,75 Prozent zu",
+          "aufmacher": "Trotz fallender Inflation rechnen Ökonomen mit der dritten Zinserhöhung der EZB in diesem Jahr — von 2,50 auf 2,75 Prozent.",
+          "fakten": "Die Teuerung im Euroraum fiel im November auf 3,7 Prozent (Oktober: 4,0), erwartet war ein Rückgang auf 3,9. Energie bleibt der Treiber mit plus 18,1 Prozent binnen Jahresfrist. In Deutschland liegt die Rate bei 2,6 Prozent — gedrückt durch den Tankrabatt, der zum Jahresende ausläuft. Der Einlagesatz liegt seit dem 16. September bei 2,50 Prozent; Commerzbank-Chefvolkswirt Jörg Krämer erwartet zusätzlich eine Erhöhung im März.",
+          "einordnung": "Steigende Leitzinsen halten die Bauzinsen oben. Für Anschlussfinanzierungen und neue MFH-Käufe heißt das: Konditionen jetzt sichern statt auf Entspannung zu warten.",
           "quellen": [
             {
-              "name": "Destatis — Inflationsrate im November 2026 voraussichtlich +2,6 %",
-              "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"
-            }
-          ]
-        },
-        {
-          "titel": "EZB hält bei 2,50 Prozent — Entscheid am 17. Dezember",
-          "aufmacher": "Der Einlagenzins liegt seit dem 16. September 2026 bei 2,50 Prozent; im Oktober hat der EZB-Rat nicht nachgelegt, am 17. Dezember entscheidet er erneut.",
-          "fakten": "Aktueller Stand der EZB-Leitzinsen: Einlagefazilität 2,50 Prozent, Hauptrefinanzierungsgeschäfte 2,65 Prozent, Spitzenrefinanzierungsfazilität 2,90 Prozent. Zuvor hatte der Rat im Juni und im September 2026 um jeweils 25 Basispunkte angehoben. Die nächste geldpolitische Sitzung ist am 16. und 17. Dezember, der Zinsbeschluss fällt am 17. Dezember um 14:15 Uhr.",
-          "einordnung": "Die Pause beim Leitzins heißt nicht, dass Kredite billiger werden: Die Bauzinsen folgen den zehnjährigen Bundesanleihen, und die sind trotz Zinspause gestiegen.",
-          "quellen": [
-            {
-              "name": "EZB — Key ECB interest rates",
-              "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.de.html"
+              "name": "tagesschau.de",
+              "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
             },
             {
-              "name": "Kagels Trading — EZB-Zinsentscheide 2026 (Termine)",
-              "url": "https://www.kagels-trading.de/ezb-zinsentscheid/"
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html"
             }
           ]
         }
@@ -120,30 +135,43 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Chrome entzieht ECDSA-Zertifikaten ab 15. März 2027 das Vertrauen",
-          "aufmacher": "Ab dem 15. März 2027 vertraut Chrome keiner Zertifikatskette mehr, in der ein Zwischen- oder Wurzelzertifikat einen ECDSA-P-256-Schlüssel nutzt — betroffene Seiten bekommen eine Warnseite statt Inhalt.",
-          "fakten": "Das Chrome Security Team begründet den Schritt mit dem Umstieg auf Post-Quanten-Kryptografie; zuvor hatten NSA, CISA und das BSI zur schnellen Migration geraten, Cloudflare zieht seine Umstellung von 2029 auf 2027 vor. Betroffen ist nicht das Website-Zertifikat selbst, sondern jedes Zertifikat darüber in der Kette: Steht dort als Schlüsseltyp „EC“ und als Kurve „prime256v1“, „secp256r1“ oder „P-256“, wird die Kette ab März abgelehnt. Prüfen lässt sich das über die Zertifikatsdetails im Browser oder über den SSL-Server-Test von Qualys. Geprüft für quixx24.de: Leaf, Zwischenzertifikat (Let's Encrypt YR2) und Wurzel (ISRG Root YR) sind durchgehend RSA — diese Seite ist nicht betroffen.",
-          "einordnung": "Betrifft selbst betriebene Dienste hinter eigenem Reverse Proxy, nicht die großen Hoster. Die eigenen Domains sind sauber, aber neue Zertifikate von CAs mit ECDSA-Kette sollten ab jetzt gemieden werden.",
+          "titel": "OpenAI und Anthropic bestätigen Krypto-Funde — Umstellung auf Post-Quanten bis Mitte 2027",
+          "aufmacher": "Beide Unternehmen bestätigen offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung gefunden haben.",
+          "fakten": "In einer gemeinsamen Erklärung nennen OpenAI und Anthropic kein betroffenes Verfahren, ziehen aber die Umstellung eigener Systeme auf NIST-Post-Quanten-Standards auf die erste Hälfte 2027 vor, kritische Systeme früher. Die US-Behörden ONCD, NSA und CISA hatten am 2. Dezember erklärt, es bestehe keine unmittelbare, weitreichende Gefahr, ein zügiger Wechsel sei aber nötig. Welche Algorithmen betroffen sind, bleibt weiter offen.",
+          "einordnung": "Kein Grund zur Panik, aber ein Punkt für die Upgrade-Liste 2027: Proxmox, Home Assistant, Paperless und Hermes hängen an denselben TLS-Bibliotheken. PQC-fähige Versionen (OpenSSL 3.5+, aktuelle Distributionen) einplanen, bevor Zertifikatsketten zwangsmigriert werden müssen. Update-Lage heute unauffällig: nur ein Dev-Build des HA-MCP-Servers, der gestoppte Container auf dem NAS ist ein abgeschlossener Firecrawl-Init-Container (Exit 0).",
           "quellen": [
             {
-              "name": "the-decoder — Chrome-Frist für ECDSA-Zertifikate (04.12.2026)",
-              "url": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/"
+              "name": "The Decoder",
+              "url": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
             },
             {
-              "name": "Google Security Blog — Keeping HTTPS connections safe in Chrome",
-              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+              "name": "OpenAI — Joint Statement",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "name": "The White House — Joint Statement (02.12.2026)",
+              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "titel": "Deutsche / europäische KI",
+      "artikel": [
         {
-          "titel": "ConnectLife 1.2.0 → 1.3.0: Spülmaschinen-Start lässt sich verzögern",
-          "aufmacher": "Die ConnectLife-Integration für Home Assistant ist am 4. Dezember in Version 1.3.0 erschienen — relevant für alles, was über die ConnectLife-App im Haus läuft.",
-          "fakten": "Neu sind ein verzögerter Start für Spülmaschinen („Delay start set time“, 0 bis 24 Stunden, vor dem Start zu setzen), ein Mapping-Feld command.extra für Geräte, die Werte nur im Verbund annehmen, drei zusätzliche Kühl- und Gefriergeräte-Modelle (Hisense RQ5P470SAFE, FT5K310GSFC, RQ23G4FSEI) samt MyFreshChoice-Korrekturen und benannte Fehlercodes für Waschmaschinen und Trockner. Daneben wartet der Home-Assistant-MCP-Server auf einen Sprung von 9.5.0.dev3899 auf dev3910 — Entwicklungsbuilds ohne Release Notes, Auto-Update ist aktiv.",
-          "einordnung": "Für die Wohnzimmer-Klima bringt 1.3.0 keine neuen Funktionen; der Nutzen liegt bei Hisense-Kühlgeräten und den Fehlercodes. Der Rest des Systems ist auf Stand: Core, OS, Supervisor, Zigbee2MQTT, Frigate sowie alle Shelly- und UniFi-Firmware sind aktuell.",
+          "titel": "Mistral veröffentlicht Physik-Modell „Crashtral“ für Crash-Simulationen",
+          "aufmacher": "Mistral AI bringt mit Mistral Crash Dynamics sein erstes Physik-Foundation-Modell — es sagt in Sekunden voraus, wie sich eine Fahrzeugstruktur beim Frontalaufprall verformt.",
+          "fakten": "Das Modell aus der „Forged“-Reihe wurde mit 40.000 Vollfahrzeug-Crashsimulationen über acht Fahrzeuge vortrainiert, hat 1,5 Milliarden Parameter und trifft Verformungen im Millimeterbereich; für neue Fahrzeuge oder feinere Netze braucht es bis zu 18-mal weniger Simulationsdaten. Es ist zunächst als Early Preview verfügbar, die Gewichte sollen im Januar 2027 auf Hugging Face folgen (Paper: arXiv 2612.04257). Mistral nennt für 2026 zehn Industriekunden aus Automotive, Luftfahrt, Halbleitern und Fertigung, darunter fünf der zehn größten europäischen Industrieunternehmen.",
+          "einordnung": "Macht die Strategie des Hauses sichtbar: keine Chatbot-Konkurrenz, sondern souveräne Industriemodelle mit Kontrolle über Daten und IP. Europäische KI fasst damit außerhalb von Sprache und Nische Fuß.",
           "quellen": [
             {
-              "name": "GitHub — connectlife-ha v1.3.0 Release Notes (04.12.2026)",
-              "url": "https://github.com/oyvindwe/connectlife-ha/releases/tag/v1.3.0"
+              "name": "Mistral AI — Mistral Crash Dynamics",
+              "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+            },
+            {
+              "name": "arXiv 2612.04257",
+              "url": "https://arxiv.org/abs/2612.04257"
             }
           ]
         }
@@ -153,26 +181,30 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — ANSA, 03.12.2026: Deutschland übernimmt 5.000 Überstellungen",
-          "aufmacher": "Berlin und Paris wollen 2027 insgesamt 10.000 Migranten im EU-Verteilverfahren übernehmen — Deutschland 5.000, Frankreich 4.753.",
-          "fakten": "Der für Migration zuständige EU-Kommissar O'Callaghan sprach von „fair geteilter Verantwortung“. Für Deutschland heißt das rund 5.000 Überstellungen im Jahr 2027, also etwa die Hälfte des angekündigten Gesamtvolumens.",
-          "einordnung": "Relevant, weil die Quote auf die Kommunen durchschlägt — Unterbringung und Kosten liegen bei den Städten, nicht beim Bund. (Original: „Ue, da Berlino e Parigi 10mila compensazioni sui migranti nel 2027“)",
+          "titel": "🇮🇹 Italien — Milano Finanza, 04.12.2026: Rheinmetall rüstet die Bundeswehr mit 30-mm-Munition aus",
+          "aufmacher": "Rheinmetall hat einen neuen Rahmenvertrag über 30-Millimeter-Munition für die Bundeswehr abgeschlossen — Wert „mehrere Dutzend Millionen Euro“, Lieferungen zwischen 2026 und 2028.",
+          "fakten": "Geliefert wird Dm58-Trainingsmunition im Kaliber 30 × 173 Millimeter in sechsstelliger Stückzahl, ein Teil ist bereits abgerufen. Verwendet wird sie für die Ausbildung der Besatzungen von Puma und Jackal, beide mit dem Rheinmetall-Maschinengewehr Mk30-2/Abm bestückt. Die exakte Vertragssumme nannte das Unternehmen nicht.",
+          "einordnung": "Beleg für das Tempo der deutschen Aufrüstung — und dafür, dass italienische Wirtschaftsmedien die deutsche Defence-Industrie als Leitindikator für europäische Rüstungsausgaben lesen. (Original: „La Germania prepara i suoi mezzi corazzati, accordo con Rheinmetall per le munizioni dei carri Puma e i Jackal“)",
           "quellen": [
             {
-              "name": "ANSA Europa, 03.12.2026",
-              "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/03/ue-berlino-e-parigi-ricollocheranno-10mila-migranti-nel-2027_eba47a7d-e89a-4b7a-8c8b-38e68fa6d926.html"
+              "name": "Milano Finanza, 04.12.2026",
+              "url": "https://www.milanofinanza.it/news/la-germania-prepara-i-suoi-mezzi-corazzati-accordo-con-rheinmetall-per-le-munizioni-dei-carri-puma-e-202612041126254779"
             }
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — Les Echos/Reuters, 03.12.2026: Deutschlands Dienstleister auf Drei-Jahres-Hoch",
-          "aufmacher": "Der deutsche Service-PMI von S&P Global springt im November von 52,5 auf 55,1 Punkte — die stärkste Wachstumsrate seit über drei Jahren.",
-          "fakten": "Der Wert liegt über der ersten Schätzung von 54,0 und deutlich über der Wachstumsschwelle von 50. Der Composite-Index aus Dienstleistungen und Industrie steigt auf 55,9 Punkte, den höchsten Stand seit über fünf Jahren (Vormonat 55,0). Gleichzeitig bauten die Dienstleister den zweiten Monat in Folge Stellen ab, und der Ausblick sank auf den tiefsten Stand seit April.",
-          "einordnung": "Frankreich blickt auf die deutsche Konjunktur als Zugpferd der Eurozone — das Wachstum kommt derzeit ohne zusätzliche Beschäftigung, was für den Arbeitsmarkt nichts Gutes verheißt. (Original: „Allemagne/PMI-Le secteur des services à un pic de plus de trois ans“)",
+          "titel": "🇫🇷 Frankreich — Boursorama/Reuters, 05.12.2026: Mercedes und IG Metall schließen Standortpakt",
+          "aufmacher": "Mercedes-Benz und die Gewerkschaften haben sich darauf verständigt, alle deutschen Produktionsstandorte zu erhalten — im Gegenzug arbeiten die Beschäftigten 2,5 Stunden pro Woche mehr.",
+          "fakten": "Der Pakt sieht Investitionen von über 7 Milliarden Euro vor; die 35-Stunden-Woche wird befristet abgeschafft. Die Einigung beendet wochenlange Verhandlungen und Warnstreiks und folgt dem Tarifabschluss der Metall- und Elektroindustrie, der betriebliche Zugeständnisse gegen Investitions- und Beschäftigungszusagen erlaubt.",
+          "einordnung": "Das ist die Referenz für die deutsche Standortdebatte: Arbeitszeit gegen Investition. Französische Medien verfolgen den Fall eng, weil er die Messlatte für die eigene Industrie setzt. (Original: „Allemagne-Accord entre Mercedes et les syndicats pour préserver des sites“)",
           "quellen": [
             {
-              "name": "Boursorama/Reuters, 03.12.2026",
-              "url": "https://www.boursorama.com/actualite-economique/actualites/allemagne-pmi-le-secteur-des-services-a-un-pic-de-plus-de-trois-ans-fd4a839fa7a94ce56a9da3ce6489f562"
+              "name": "Boursorama/Reuters, 05.12.2026",
+              "url": "https://www.boursorama.com/bourse/actualites/allemagne-accord-entre-mercedes-et-les-syndicats-pour-preserver-des-sites-2137c79a6169991f5b2b90cf05869013"
+            },
+            {
+              "name": "Handelsblatt",
+              "url": "https://www.handelsblatt.com/politik/deutschland/stuttgarter-autobauer-einigung-zu-arbeitskosten-mercedes-benz-will-werke-erhalten/100275347.html"
             }
           ]
         }
