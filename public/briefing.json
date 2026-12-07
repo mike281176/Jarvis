@@ -1,14 +1,14 @@
 {
-  "datum": "Sonntag, 06.12.2026",
+  "datum": "Montag, 07.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "1,2 °C · Regen 0 % · UV 1,3",
-          "aufmacher": "☁️ Bedeckt, Tageshöchstwert 2,8 °C, Tiefstwert −0,8 °C.",
-          "fakten": "Keine Niederschläge zu erwarten (0 % Regenwahrscheinlichkeit), UV-Index 1,3 — niedrig. In der Nacht geht die Temperatur unter den Gefrierpunkt, also Glättegefahr auf Wegen und an Außenwasserleitungen.",
-          "einordnung": "Arbeiten draußen nur mit Frostschutz; Zirkulation und Außenhähne im Blick behalten.",
+          "titel": "-1,0 °C · Regen 0 % · UV 1,2",
+          "aufmacher": "☁️ bedeckt, trocken und frostig — tagsüber bis 3,4 °C.",
+          "fakten": "Tiefstwert -1,6 °C, Höchstwert 3,4 °C. Kein Niederschlag zu erwarten, UV-Index 1,2 (niedrig).",
+          "einordnung": "Glatte Stellen am Morgen einplanen — Einfahrt und Gehweg an der Moselstr. 46 bleiben bei diesen Temperaturen bis Mittag rutschig.",
           "quellen": []
         }
       ]
@@ -18,7 +18,7 @@
       "artikel": [
         {
           "titel": "09.12.2026 09:00 · Quixx-Meeting (Mittwoch)",
-          "aufmacher": "Quixx-Meeting am Mittwoch um 9 Uhr.",
+          "aufmacher": "Quixx-Meeting am Mittwochvormittag.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -29,6 +29,13 @@
           "fakten": "",
           "einordnung": "",
           "quellen": []
+        },
+        {
+          "titel": "10.12.2026 14:00 · Shelly + Home Assistant Live-Webinar (Donnerstag)",
+          "aufmacher": "Webinar am Donnerstagnachmittag.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
         }
       ]
     },
@@ -36,39 +43,24 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Rechter Rhein: Ab 11. Dezember rollen wieder Züge zwischen Troisdorf und Wiesbaden",
-          "aufmacher": "Nach fünf Monaten Korridorsperrung startet die Strecke Troisdorf–Wiesbaden ab dem 11. Dezember schrittweise wieder.",
-          "fakten": "Erste Güterzüge fahren am Abend des 11.12., der Regionalverkehr ab dem Fahrplanwechsel am 13.12.: RE 8 und RB 27 (Mönchengladbach–Koblenz) wieder planmäßig, dazu ein neues Betriebskonzept Troisdorf–Bonn-Beuel mit Inbetriebnahme der S-Bahn Bonn-Beuel–Köln. Die RB 10 (Neuwied–Frankfurt) bedient wieder alle Halte inklusive Wiesbaden. Der neue Rheingau-Loreley-Express (RE 19) folgt erst am 20.12., weil die Neufahrzeuge fehlen. Gebaut wurde vom 10. Juli bis 12. Dezember 2026; ein eigenes DB-InfraGO-Team begleitet den Anlauf, Ersatzbusse fahren zunächst parallel.",
-          "einordnung": "Für Troisdorf der wichtigste Fahrplanwechsel seit Jahren: Pendlerwege nach Süden und Lieferwege Richtung Rheingau/Frankfurt normalisieren sich — einzelne Anpassungen sind bis zum 20.12. noch möglich.",
+          "titel": "Troisdorf nimmt Bauanträge ab 2027 nur noch digital an",
+          "aufmacher": "Wer in Troisdorf ab dem 1. Januar 2027 bauen oder umbauen will, reicht keine Papierakten mehr ein — die Stadt stellt die Bauanträge vollständig auf digital um.",
+          "fakten": "Grundlage ist der neue „BauCode NRW“, der am 1. September 2026 in Kraft getreten ist und den digitalen Antrag zum Regelfall macht. Das gilt auch für Vorbescheide und Bauvorlagen. Das Land verspricht sich davon kürzere Verfahren, rund 90 Prozent der bisherigen DIN-Vorgaben fallen weg, und für einfache Vorhaben greift eine Genehmigungsfiktion.",
+          "einordnung": "Für den Ausbau an der Moselstr. 46 (PV, Wallbox, Wärmepumpe) heißt das: Unterlagen künftig vorab als PDF sauber ablegen und im Portal einreichen — die Nachweispflicht bleibt beim Bauherrn, nur der Weg dorthin ändert sich.",
           "quellen": [
-            {
-              "name": "DB InfraGO (Pressemitteilung, AusBadHonnef.de)",
-              "url": "https://ausbadhonnef.de/2026/12/02/korridorsanierung-troisdorf-wiesbaden-zugverkehr-soll-schrittweise-starten/"
-            },
-            {
-              "name": "Verbandsgemeinde Linz",
-              "url": "https://www.vg-linz.de/verwaltung-politik/verwaltung/aktuelles/2026/streckensanierung-troisdorf-wiesbaden-der-bahnverkehr-laeuft-ab-dem-11-dezember-wieder-an/"
-            },
-            {
-              "name": "DB Projektseite Korridorsanierung Rechter Rhein",
-              "url": "https://rechter-rhein.deutschebahn.com/"
-            }
+            {"name": "Stadt Troisdorf, Pressemeldung 04.12.2026", "url": "https://www.troisdorf.de/de/rathaus-service/aktuell/pressemeldungen/2026/dezember/bauantraege-in-troisdorf-ab-2027-ausschliesslich-digital-einreichen/"},
+            {"name": "MHKBG NRW — Bauordnung", "url": "https://www.mhkbd.nrw/themenportal/bauordnung"},
+            {"name": "Haufe Immobilien, 01.09.2026", "url": "https://www.haufe.de/immobilien/wirtschaft-politik/nrw-reform-der-bauordnung_84342_531940.html"}
           ]
         },
         {
-          "titel": "Sachsen-Anhalt: AfD-Kandidat Siegmund fehlen drei Stimmen",
-          "aufmacher": "Am Dienstag wählt der Landtag in Magdeburg einen neuen Ministerpräsidenten — AfD-Kandidat Ulrich Siegmund braucht dafür drei Stimmen außerhalb seiner Fraktion.",
-          "fakten": "Die AfD hat Siegmund nominiert; für die Mehrheit fehlen ihm nach eigener Darstellung drei Stimmen, die aus CDU oder BSW kommen müssten. Gewählt wird am 8. Dezember im Landtag von Sachsen-Anhalt. Ein Erfolg wäre der erste AfD-Regierungschef in Deutschland. Der Politikwissenschaftler Benjamin Höhne (TU Chemnitz) hält sowohl einen Sieg als auch Überläufer für möglich und sieht keine stabile Konstellation.",
-          "einordnung": "Setzt sich die AfD durch, werden Förder-, Vergabe- und Genehmigungsroutinen in Sachsen-Anhalt schwerer kalkulierbar — Unsicherheit, die auf Bau- und Gewerbeimmobilienfinanzierungen ausstrahlt.",
+          "titel": "Siegstrecke ab Sonntag sieben Monate gesperrt",
+          "aufmacher": "Am 13. Dezember um 0 Uhr sperrt die Bahn die Strecke zwischen Hennef und Siegen — erst am 9. Juli 2027 um 21 Uhr soll sie wieder durchgehend befahrbar sein.",
+          "fakten": "In den ersten Tagen kommen Ausfälle westlich von Hennef hinzu: Von Sonntag 20 Uhr bis Montag 2 Uhr fällt die S 12 auf dem gesamten Linienweg aus, die S 19 fährt nicht zwischen Siegburg/Bonn und Hennef; am Montag entfällt die S 12 dort zusätzlich von 5 bis 12 Uhr. Vom 18. Dezember 22 Uhr bis 21. Dezember 4 Uhr reicht die Vollsperrung bis Siegburg/Bonn, S 12 und S 19 fallen bis Au (Sieg) aus, der RE 9 teils schon ab Köln. Ersatzbusse fahren, die Abfahrtstellen ändern sich.",
+          "einordnung": "Troisdorf selbst liegt nicht im gesperrten Abschnitt, aber der Umstieg in Siegburg/Bonn ins Siegtal ist sieben Monate lang der wunde Punkt — Termine Richtung Hennef/Eitorf mit Puffer planen.",
           "quellen": [
-            {
-              "name": "MDR Sachsen-Anhalt",
-              "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/live-berichterstattung-landtag,ministerpraesidentenwahl-akt-100.html"
-            },
-            {
-              "name": "tagesschau.de",
-              "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/landtag-tagesordnung-regeln-verfassung-stimmen-patt,mp-wahl-faq-akt-100.html"
-            }
+            {"name": "ANTENNE NRW, 30.11.2026", "url": "https://antenne.nrw/nrw/siegstrecke-ab-dezember-dicht-das-bedeutet-die-mega-baustelle-fuer-pendler-in-nrw/"},
+            {"name": "Porz-Langel, 05.12.2026 (Fahrplan-Details)", "url": "https://porz-langel.koeln/siegstrecke-zusaetzliche-zugausfaelle-siegburg-dezember-2026"}
           ]
         }
       ]
@@ -77,35 +69,13 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Wohnungsbau soll bundesweit Vorrang bekommen — Entscheidung am 18. Dezember",
-          "aufmacher": "Union und SPD haben sich auf eine Baugesetzbuch-Novelle verständigt, die Wohnungsbau zum „überragenden öffentlichen Interesse“ macht.",
-          "fakten": "Der Vorrang soll bei der Abwägung auch gegenüber Natur- und Denkmalschutz greifen — in angespannten Märkten dauerhaft, in allen anderen Regionen bis Ende 2033. Bebauungspläne sollen als Standard binnen 24 Monaten und vollständig digital aufgestellt werden, die Bürgerbeteiligung einstufig laufen. In Milieuschutzgebieten kehrt das kommunale Vorkaufsrecht zurück, selbstnutzende Eigentümer erhalten einen Rechtsanspruch auf energetische Modernisierung; gegen Schrottimmobilien sollen Instandsetzungsgebote leichter durchsetzbar sein. Der Bundestag berät in der kommenden Woche, der Bundesrat soll am 18.12. zustimmen, Inkrafttreten ist für den 1. Januar vorgesehen. Der Entwurf ist noch kein Gesetz.",
-          "einordnung": "Für den MFH-Bestand zählt die Beschleunigung: Aufstockung und Nachverdichtung werden planungsrechtlich leichter, Grundstücke mit Verdichtungspotenzial gewinnen. In Milieuschutzgebieten steigen dagegen Vorkaufsrechts- und Modernisierungsrisiken — beim Ankauf dort einpreisen.",
+          "titel": "Rhein-Sieg-Kreis droht bis 2050 ein Minus von über 70.000 Einwohnern",
+          "aufmacher": "Der Region um Bonn steht nach der natürlichen Bevölkerungsentwicklung bis 2050 ein Rückgang von mehr als 70.000 Menschen bevor — und damit die Frage, ob der Kreis noch genug Wohnraum schafft.",
+          "fakten": "Der frühere Wirtschaftsförderer Hermann Tengler fordert in einer am 6. Dezember veröffentlichten Analyse eine engere Zusammenarbeit von Bonn und Rhein-Sieg-Kreis. Die Landesstatistik stützt die Richtung: In ihrer Haushaltsmodellrechnung bis 2050 erwartet sie für Bonn keine Veränderung, für die übrigen 51 Kreise und kreisfreien Städte in NRW dagegen Rückgänge.",
+          "einordnung": "Für MFH heißt das nicht „Preise fallen“, sondern „Lage entscheidet härter“: Wohnungen mit Bonn-/Siegburg-Anbindung und Bahnnähe halten Nachfrage, Randlagen mit Auto-Abhängigkeit werden zur Wette. Beim Ankauf den Anteil der über 65-Jährigen im Quartier mitprüfen — der bestimmt, wann Wohnungen frei werden.",
           "quellen": [
-            {
-              "name": "immobilien.com",
-              "url": "https://immobilien.com/baugesetzbuch-wohnungsbau-soll-bundesweit-vorrang-haben/"
-            },
-            {
-              "name": "SmartLandlord (unter Berufung auf Handelsblatt)",
-              "url": "https://www.smartlandlord.de/news/union-und-spd-einigen-sich-wohnungsbau-bekommt-bundesweit-vorrang/"
-            }
-          ]
-        },
-        {
-          "titel": "Anschlussfinanzierung: 4,26 Prozent treffen Altkredite unter 2 Prozent",
-          "aufmacher": "Die Niedrigzins-Finanzierungen von 2015 bis 2017 laufen aus — prolongiert wird jetzt zu Konditionen um 4,26 Prozent.",
-          "fakten": "Interhyp nennt zum 1. Dezember 4,26 Prozent für zehnjährige Darlehen; die Kurve ist flach (5 Jahre 4,29, 15 Jahre 4,42, 20 Jahre 4,41 Prozent). Dr. Klein weist heute als besten Sollzins 4,00 Prozent aus (effektiv 4,10) und erwartet bis Jahresende 4,0 bis 4,5 Prozent; Baufi24 rechnet 2027 mit 4,0 bis 4,3 Prozent. Der Sprung von 1,8 auf 4,26 Prozent kostet bei 300.000 Euro Restschuld rund 7.380 Euro zusätzliche Zinsen im Jahr, etwa 615 Euro pro Monat. Nach § 489 BGB ist ein Darlehen zehn Jahre nach Vollauszahlung mit sechs Monaten Frist kündbar.",
-          "einordnung": "Genau die Finanzierungen, auf denen die Max-Hebel-Strategie aufsetzt. Wer in den nächsten ein bis zwei Jahren prolongiert, sollte Forward-Darlehen jetzt vergleichen und den Cashflow mit 4,5 bis 5 Prozent rechnen — nicht mit dem alten Zins.",
-          "quellen": [
-            {
-              "name": "SmartLandlord (Daten: Interhyp)",
-              "url": "https://www.smartlandlord.de/news/bauzinsen-bei-4-26-altkredite-unter-2-laufen-aus/"
-            },
-            {
-              "name": "Dr. Klein — Bauzinsen aktuell (06.12.2026)",
-              "url": "https://www.drklein.de/aktuelle-bauzinsen.html"
-            }
+            {"name": "General-Anzeiger Bonn, 06.12.2026", "url": "https://ga.de/bonn/stadt-bonn/mutter-aller-loesungen-bonn-und-der-kreis-muessen-enger-zusammenarbeiten_aid-159370275"},
+            {"name": "Statistik.NRW — Haushaltsmodellrechnung 2024–2050/70", "url": "https://statistik.nrw/service/veroeffentlichungen/statistik-kompakt/haushaltsmodellrechnung-fuer-nrw-2025-bis-2050-2070"}
           ]
         }
       ]
@@ -114,19 +84,13 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB steuert am 17. Dezember auf 2,75 Prozent zu",
-          "aufmacher": "Trotz fallender Inflation rechnen Ökonomen mit der dritten Zinserhöhung der EZB in diesem Jahr — von 2,50 auf 2,75 Prozent.",
-          "fakten": "Die Teuerung im Euroraum fiel im November auf 3,7 Prozent (Oktober: 4,0), erwartet war ein Rückgang auf 3,9. Energie bleibt der Treiber mit plus 18,1 Prozent binnen Jahresfrist. In Deutschland liegt die Rate bei 2,6 Prozent — gedrückt durch den Tankrabatt, der zum Jahresende ausläuft. Der Einlagesatz liegt seit dem 16. September bei 2,50 Prozent; Commerzbank-Chefvolkswirt Jörg Krämer erwartet zusätzlich eine Erhöhung im März.",
-          "einordnung": "Steigende Leitzinsen halten die Bauzinsen oben. Für Anschlussfinanzierungen und neue MFH-Käufe heißt das: Konditionen jetzt sichern statt auf Entspannung zu warten.",
+          "titel": "DAX startet schwächer — Fed-Sitzung und US-Inflation bestimmen die Woche",
+          "aufmacher": "Der DAX geht mit rund 25.750 Punkten und damit etwa 0,7 Prozent im Minus in die neue Woche, weil die US-Börsen nach dem Frankfurter Handel weiter nachgaben.",
+          "fakten": "Am Freitag schloss der Leitindex bei 25.917,05 Punkten (+0,4 Prozent), auf Wochensicht ein Plus von 1,87 Prozent — die zweite Gewinnwoche in Folge. Zum Rekordschluss vom 12. November bei 26.771,88 Punkten fehlen 3,2 Prozent. Diese Woche stehen der deutsche Auftragseingang (Montag), der Zinsentscheid der US-Notenbank (Mittwoch) und die US-Verbraucherpreise (Donnerstag) an.",
+          "einordnung": "Für die Anschlussfinanzierung zählt nicht die Börse, sondern der 17. Dezember (EZB); die Bauzinsen für zehn Jahre bleiben bei rund 4,1 bis 4,3 Prozent. Ein DAX nahe Rekord hebt das Depot, nicht den Cashflow.",
           "quellen": [
-            {
-              "name": "tagesschau.de",
-              "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html"
-            }
+            {"name": "AktienCheck, 07.12.2026", "url": "https://aktiencheck.de/artikel/dax-ausblick-wochenstart-wall-street-fed-auftragseingang-rekord"},
+            {"name": "dpa-AFX via Yahoo Finance, 04.12.2026", "url": "https://de.finance.yahoo.com/nachrichten/aktien-frankfurt-schluss-dax-trotzt-164602538.html"}
           ]
         }
       ]
@@ -135,23 +99,22 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "OpenAI und Anthropic bestätigen Krypto-Funde — Umstellung auf Post-Quanten bis Mitte 2027",
-          "aufmacher": "Beide Unternehmen bestätigen offiziell, dass ihre unveröffentlichten Modelle Schwachstellen in Teilen der Internet-Verschlüsselung gefunden haben.",
-          "fakten": "In einer gemeinsamen Erklärung nennen OpenAI und Anthropic kein betroffenes Verfahren, ziehen aber die Umstellung eigener Systeme auf NIST-Post-Quanten-Standards auf die erste Hälfte 2027 vor, kritische Systeme früher. Die US-Behörden ONCD, NSA und CISA hatten am 2. Dezember erklärt, es bestehe keine unmittelbare, weitreichende Gefahr, ein zügiger Wechsel sei aber nötig. Welche Algorithmen betroffen sind, bleibt weiter offen.",
-          "einordnung": "Kein Grund zur Panik, aber ein Punkt für die Upgrade-Liste 2027: Proxmox, Home Assistant, Paperless und Hermes hängen an denselben TLS-Bibliotheken. PQC-fähige Versionen (OpenSSL 3.5+, aktuelle Distributionen) einplanen, bevor Zertifikatsketten zwangsmigriert werden müssen. Update-Lage heute unauffällig: nur ein Dev-Build des HA-MCP-Servers, der gestoppte Container auf dem NAS ist ein abgeschlossener Firecrawl-Init-Container (Exit 0).",
+          "titel": "Home Assistant 2026.12 ist installiert — Tor-Dialog, Mehrfachdruck auf Tasten, neue Stimme",
+          "aufmacher": "Die Dezember-Version läuft seit Samstagabend auf dem Server; sie ist das letzte Release des Jahres und bringt vor allem bessere Bedienung.",
+          "fakten": "Neu ist ein Cover-Dialog, der Tor oder Rollladen zeichnet und sich direkt an der Grafik ziehen lässt. Tasten unterscheiden jetzt Doppelklick, Dreifachdruck und Halten — die Grundlage für mehr Funktionen pro Fernbedienung. Dazu kommen ein einheitlicher Kamera-Player, gemessene statt geschätzte Batteriewerte, ein Sprach-Assistent der nächsten Generation (in Labs) und 15 neue Integrationen. Der Cloud-Dienst heißt ab sofort „Home Assistant Link“, am Dienst selbst ändert sich nichts.",
+          "einordnung": "Der neue Cover-Dialog betrifft direkt Schiebetor und Rollläden im Dashboard; die Mehrfachdruck-Tasten sind die Basis, um BFT-Fernbedienungen später doppelt zu belegen. Nächstes Release erst im Januar.",
           "quellen": [
-            {
-              "name": "The Decoder",
-              "url": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
-            },
-            {
-              "name": "OpenAI — Joint Statement",
-              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
-            },
-            {
-              "name": "The White House — Joint Statement (02.12.2026)",
-              "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-recent-advances-in-cryptographic-and-cybersecurity-capabilities/"
-            }
+            {"name": "Home Assistant Blog, Release 2026.12 (02.12.2026)", "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"}
+          ]
+        },
+        {
+          "titel": "Zwei HACS-Updates warten: Kiosk Mode und NextFloor",
+          "aufmacher": "Der Update-Scan meldet zwei offene Aktualisierungen — beide unkritisch, eine davon nützlich für die Grundrissplanung.",
+          "fakten": "Kiosk Mode v16.0.0 → v16.1.0 ist reine Wartung (Abhängigkeiten, Renovate-Schutz). NextFloor v0.36.0.4 → v0.36.1 bringt einrastende Möbel an Wänden und Nachbarteilen, exakte Ecken für Außenbereiche per X/Y-Eingabe, Suche und Filter in der Objektliste eines Raums sowie offene Seiten für Galerie-Ebenen. Home Assistant Core, Supervisor, OS und alle Add-ons sind aktuell.",
+          "einordnung": "NextFloor wird damit brauchbar für vermaßte Grundrisse — relevant, wenn die Moselstr. 46 als Planungsstand ins System soll. Kiosk Mode betrifft nur das Wandtablet.",
+          "quellen": [
+            {"name": "NextFloor v0.36.1 Release Notes", "url": "https://github.com/therealMRBK/NextFloor/releases/tag/v0.36.1"},
+            {"name": "Kiosk Mode v16.1.0 Release Notes", "url": "https://github.com/NemesisRE/kiosk-mode/releases/tag/v16.1.0"}
           ]
         }
       ]
@@ -160,52 +123,13 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Mistral veröffentlicht Physik-Modell „Crashtral“ für Crash-Simulationen",
-          "aufmacher": "Mistral AI bringt mit Mistral Crash Dynamics sein erstes Physik-Foundation-Modell — es sagt in Sekunden voraus, wie sich eine Fahrzeugstruktur beim Frontalaufprall verformt.",
-          "fakten": "Das Modell aus der „Forged“-Reihe wurde mit 40.000 Vollfahrzeug-Crashsimulationen über acht Fahrzeuge vortrainiert, hat 1,5 Milliarden Parameter und trifft Verformungen im Millimeterbereich; für neue Fahrzeuge oder feinere Netze braucht es bis zu 18-mal weniger Simulationsdaten. Es ist zunächst als Early Preview verfügbar, die Gewichte sollen im Januar 2027 auf Hugging Face folgen (Paper: arXiv 2612.04257). Mistral nennt für 2026 zehn Industriekunden aus Automotive, Luftfahrt, Halbleitern und Fertigung, darunter fünf der zehn größten europäischen Industrieunternehmen.",
-          "einordnung": "Macht die Strategie des Hauses sichtbar: keine Chatbot-Konkurrenz, sondern souveräne Industriemodelle mit Kontrolle über Daten und IP. Europäische KI fasst damit außerhalb von Sprache und Nische Fuß.",
+          "titel": "Black Forest Labs bringt FLUX 3.1 — ein Megapixel in drei Sekunden",
+          "aufmacher": "Die Freiburger haben am 3. Dezember FLUX 3.1 Image veröffentlicht und nennen es das schnellste Bildmodell am Markt: ein Megapixel in drei Sekunden.",
+          "fakten": "Bis 16 Megapixel braucht das Modell unter 15 Sekunden, die Bildbearbeitung liegt bei 4,0 Sekunden (Fast) bzw. 4,5 Sekunden (Quality). In den Elo-Rankings von Artificial Analysis springt es 14 Plätze nach oben und liegt vor Nano Banana 2.1. Preis pro Bearbeitung: 0,015 US-Dollar im Fast-Modus, 0,030 US-Dollar im Quality-Modus. Verfügbar ist es im Image Studio und über die API, mit Masken-Edits, Mehrfach-Referenzen und 4K-Detail.",
+          "einordnung": "Für die Quixx24-Werbebilder ist das der passende Weg: Kabine 1:1 per Maske ändern, ohne den Rest des Bildes anzufassen — schneller und deutlich billiger als die bisherigen FLUX-Läufe.",
           "quellen": [
-            {
-              "name": "Mistral AI — Mistral Crash Dynamics",
-              "url": "https://mistral.ai/news/mistral-crash-dynamics/"
-            },
-            {
-              "name": "arXiv 2612.04257",
-              "url": "https://arxiv.org/abs/2612.04257"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "titel": "Ausland über Deutschland",
-      "artikel": [
-        {
-          "titel": "🇮🇹 Italien — Milano Finanza, 04.12.2026: Rheinmetall rüstet die Bundeswehr mit 30-mm-Munition aus",
-          "aufmacher": "Rheinmetall hat einen neuen Rahmenvertrag über 30-Millimeter-Munition für die Bundeswehr abgeschlossen — Wert „mehrere Dutzend Millionen Euro“, Lieferungen zwischen 2026 und 2028.",
-          "fakten": "Geliefert wird Dm58-Trainingsmunition im Kaliber 30 × 173 Millimeter in sechsstelliger Stückzahl, ein Teil ist bereits abgerufen. Verwendet wird sie für die Ausbildung der Besatzungen von Puma und Jackal, beide mit dem Rheinmetall-Maschinengewehr Mk30-2/Abm bestückt. Die exakte Vertragssumme nannte das Unternehmen nicht.",
-          "einordnung": "Beleg für das Tempo der deutschen Aufrüstung — und dafür, dass italienische Wirtschaftsmedien die deutsche Defence-Industrie als Leitindikator für europäische Rüstungsausgaben lesen. (Original: „La Germania prepara i suoi mezzi corazzati, accordo con Rheinmetall per le munizioni dei carri Puma e i Jackal“)",
-          "quellen": [
-            {
-              "name": "Milano Finanza, 04.12.2026",
-              "url": "https://www.milanofinanza.it/news/la-germania-prepara-i-suoi-mezzi-corazzati-accordo-con-rheinmetall-per-le-munizioni-dei-carri-puma-e-202612041126254779"
-            }
-          ]
-        },
-        {
-          "titel": "🇫🇷 Frankreich — Boursorama/Reuters, 05.12.2026: Mercedes und IG Metall schließen Standortpakt",
-          "aufmacher": "Mercedes-Benz und die Gewerkschaften haben sich darauf verständigt, alle deutschen Produktionsstandorte zu erhalten — im Gegenzug arbeiten die Beschäftigten 2,5 Stunden pro Woche mehr.",
-          "fakten": "Der Pakt sieht Investitionen von über 7 Milliarden Euro vor; die 35-Stunden-Woche wird befristet abgeschafft. Die Einigung beendet wochenlange Verhandlungen und Warnstreiks und folgt dem Tarifabschluss der Metall- und Elektroindustrie, der betriebliche Zugeständnisse gegen Investitions- und Beschäftigungszusagen erlaubt.",
-          "einordnung": "Das ist die Referenz für die deutsche Standortdebatte: Arbeitszeit gegen Investition. Französische Medien verfolgen den Fall eng, weil er die Messlatte für die eigene Industrie setzt. (Original: „Allemagne-Accord entre Mercedes et les syndicats pour préserver des sites“)",
-          "quellen": [
-            {
-              "name": "Boursorama/Reuters, 05.12.2026",
-              "url": "https://www.boursorama.com/bourse/actualites/allemagne-accord-entre-mercedes-et-les-syndicats-pour-preserver-des-sites-2137c79a6169991f5b2b90cf05869013"
-            },
-            {
-              "name": "Handelsblatt",
-              "url": "https://www.handelsblatt.com/politik/deutschland/stuttgarter-autobauer-einigung-zu-arbeitskosten-mercedes-benz-will-werke-erhalten/100275347.html"
-            }
+            {"name": "Black Forest Labs, 03.12.2026", "url": "https://bfl.ai/blog/flux-3-1"},
+            {"name": "Unite.AI, 04.12.2026", "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/"}
           ]
         }
       ]
