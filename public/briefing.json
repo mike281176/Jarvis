@@ -1,15 +1,17 @@
 {
-  "datum": "Montag, 07.12.2026",
+  "datum": "Dienstag, 08.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "-1,0 °C · Regen 0 % · UV 1,2",
-          "aufmacher": "☁️ bedeckt, trocken und frostig — tagsüber bis 3,4 °C.",
-          "fakten": "Tiefstwert -1,6 °C, Höchstwert 3,4 °C. Kein Niederschlag zu erwarten, UV-Index 1,2 (niedrig).",
-          "einordnung": "Glatte Stellen am Morgen einplanen — Einfahrt und Gehweg an der Moselstr. 46 bleiben bei diesen Temperaturen bis Mittag rutschig.",
-          "quellen": []
+          "titel": "2,8 °C · Regen 39 % · UV 0,4",
+          "aufmacher": "☁️ bedeckt und kaum Sonne — Höchstwert nur 2,9 °C, Tiefstwert 1,5 °C.",
+          "fakten": "Tageshöchstwert 2,9 °C, Tiefstwert 1,5 °C. Regenwahrscheinlichkeit 39 Prozent, also Schauer möglich, aber keine durchgehende Nässe. UV-Index 0,4 — kein Sonnenschutz nötig.",
+          "einordnung": "Kein nennenswerter Solarertrag; bei 1,5 °C in der Nacht laufen Heizung und Zirkulation länger — braune Sicherung (Server/Zirkulation) im Blick behalten.",
+          "quellen": [
+            {"name": "Open-Meteo, Troisdorf (50.816/7.15)", "url": "https://open-meteo.com/"}
+          ]
         }
       ]
     },
@@ -18,7 +20,14 @@
       "artikel": [
         {
           "titel": "09.12.2026 09:00 · Quixx-Meeting (Mittwoch)",
-          "aufmacher": "Quixx-Meeting am Mittwochvormittag.",
+          "aufmacher": "Mittwochvormittag, 9 Uhr.",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "09.12.2026 19:00 · immocation-Webinar: Welche Immobilienstrategie passt zu dir? (Mittwoch)",
+          "aufmacher": "Mittwochabend, 19 Uhr.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -43,24 +52,13 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Troisdorf nimmt Bauanträge ab 2027 nur noch digital an",
-          "aufmacher": "Wer in Troisdorf ab dem 1. Januar 2027 bauen oder umbauen will, reicht keine Papierakten mehr ein — die Stadt stellt die Bauanträge vollständig auf digital um.",
-          "fakten": "Grundlage ist der neue „BauCode NRW“, der am 1. September 2026 in Kraft getreten ist und den digitalen Antrag zum Regelfall macht. Das gilt auch für Vorbescheide und Bauvorlagen. Das Land verspricht sich davon kürzere Verfahren, rund 90 Prozent der bisherigen DIN-Vorgaben fallen weg, und für einfache Vorhaben greift eine Genehmigungsfiktion.",
-          "einordnung": "Für den Ausbau an der Moselstr. 46 (PV, Wallbox, Wärmepumpe) heißt das: Unterlagen künftig vorab als PDF sauber ablegen und im Portal einreichen — die Nachweispflicht bleibt beim Bauherrn, nur der Weg dorthin ändert sich.",
+          "titel": "Zwei Wohnwagen aus Niederkassel gestohlen — GPS-Tracker ortet sie in Frankreich",
+          "aufmacher": "Von einem umzäunten Parkplatz an der Gottlieb-Daimler-Straße in Niederkassel-Mondorf sind ein Wohnwagen und ein Wohnanhänger verschwunden — beide wurden per GPS in Frankreich geortet.",
+          "fakten": "Der weiße Fendt-Caravan mit dem Kennzeichen SU-JR2115 stand zuletzt am 24. November am Abstellort; sein Besitzer lokalisierte den rund 36.000 Euro teuren Anhänger über einen verbauten GPS-Tracker in Frankreich. Beim zweiten Fahrzeug desselben Herstellers meldete eine App am Sonntag gegen 02:00 Uhr Bewegung, obwohl es mit drei Schlössern gesichert war — auch hier führte die Ortung nach Frankreich. Ebenfalls am Wochenende überwältigten die Bewohner eines Einfamilienhauses in Neunkirchen-Seelscheid zwei mutmaßliche Einbrecher im Esszimmer: Der Ehemann drückte einen 25-Jährigen zu Boden und hielt ihn fest, der Komplize entkam durch die aufgebrochene Terrassentür. Der Festgenommene sitzt in Untersuchungshaft.",
+          "einordnung": "Für die Moselstr. 46 ist der zweite Fall der lehrreiche: Eingestiegen wurde über die Terrassentür. Bewegungsmelder plus Kamera am rückwärtigen Zugang kosten weniger als ein Einbruchschaden — und die GPS-Fälle zeigen, dass Tracker bei Diebstahl tatsächlich verwertbare Spuren liefern.",
           "quellen": [
-            {"name": "Stadt Troisdorf, Pressemeldung 04.12.2026", "url": "https://www.troisdorf.de/de/rathaus-service/aktuell/pressemeldungen/2026/dezember/bauantraege-in-troisdorf-ab-2027-ausschliesslich-digital-einreichen/"},
-            {"name": "MHKBG NRW — Bauordnung", "url": "https://www.mhkbd.nrw/themenportal/bauordnung"},
-            {"name": "Haufe Immobilien, 01.09.2026", "url": "https://www.haufe.de/immobilien/wirtschaft-politik/nrw-reform-der-bauordnung_84342_531940.html"}
-          ]
-        },
-        {
-          "titel": "Siegstrecke ab Sonntag sieben Monate gesperrt",
-          "aufmacher": "Am 13. Dezember um 0 Uhr sperrt die Bahn die Strecke zwischen Hennef und Siegen — erst am 9. Juli 2027 um 21 Uhr soll sie wieder durchgehend befahrbar sein.",
-          "fakten": "In den ersten Tagen kommen Ausfälle westlich von Hennef hinzu: Von Sonntag 20 Uhr bis Montag 2 Uhr fällt die S 12 auf dem gesamten Linienweg aus, die S 19 fährt nicht zwischen Siegburg/Bonn und Hennef; am Montag entfällt die S 12 dort zusätzlich von 5 bis 12 Uhr. Vom 18. Dezember 22 Uhr bis 21. Dezember 4 Uhr reicht die Vollsperrung bis Siegburg/Bonn, S 12 und S 19 fallen bis Au (Sieg) aus, der RE 9 teils schon ab Köln. Ersatzbusse fahren, die Abfahrtstellen ändern sich.",
-          "einordnung": "Troisdorf selbst liegt nicht im gesperrten Abschnitt, aber der Umstieg in Siegburg/Bonn ins Siegtal ist sieben Monate lang der wunde Punkt — Termine Richtung Hennef/Eitorf mit Puffer planen.",
-          "quellen": [
-            {"name": "ANTENNE NRW, 30.11.2026", "url": "https://antenne.nrw/nrw/siegstrecke-ab-dezember-dicht-das-bedeutet-die-mega-baustelle-fuer-pendler-in-nrw/"},
-            {"name": "Porz-Langel, 05.12.2026 (Fahrplan-Details)", "url": "https://porz-langel.koeln/siegstrecke-zusaetzliche-zugausfaelle-siegburg-dezember-2026"}
+            {"name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 07.12.2026 — Wohnwagen-Diebstahl", "url": "https://www.presseportal.de/blaulicht/pm/65853/6405233"},
+            {"name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 07.12.2026 — Einbrecher überwältigt", "url": "https://www.presseportal.de/blaulicht/pm/65853/6405204"}
           ]
         }
       ]
@@ -69,13 +67,13 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Rhein-Sieg-Kreis droht bis 2050 ein Minus von über 70.000 Einwohnern",
-          "aufmacher": "Der Region um Bonn steht nach der natürlichen Bevölkerungsentwicklung bis 2050 ein Rückgang von mehr als 70.000 Menschen bevor — und damit die Frage, ob der Kreis noch genug Wohnraum schafft.",
-          "fakten": "Der frühere Wirtschaftsförderer Hermann Tengler fordert in einer am 6. Dezember veröffentlichten Analyse eine engere Zusammenarbeit von Bonn und Rhein-Sieg-Kreis. Die Landesstatistik stützt die Richtung: In ihrer Haushaltsmodellrechnung bis 2050 erwartet sie für Bonn keine Veränderung, für die übrigen 51 Kreise und kreisfreien Städte in NRW dagegen Rückgänge.",
-          "einordnung": "Für MFH heißt das nicht „Preise fallen“, sondern „Lage entscheidet härter“: Wohnungen mit Bonn-/Siegburg-Anbindung und Bahnnähe halten Nachfrage, Randlagen mit Auto-Abhängigkeit werden zur Wette. Beim Ankauf den Anteil der über 65-Jährigen im Quartier mitprüfen — der bestimmt, wann Wohnungen frei werden.",
+          "titel": "Bauzinsen bei rund 4 Prozent — Niveau wie zuletzt im Frühjahr 2011",
+          "aufmacher": "Zehnjährige Baufinanzierungen kosten am 8. Dezember wieder etwa 4,0 bis 4,1 Prozent — so teuer war Geld zuletzt vor fünfzehn Jahren.",
+          "fakten": "Dr. Klein nennt Top-Konditionen von 4,06 Prozent effektivem Jahreszins bei zehn Jahren Sollzinsbindung (3,96 Prozent fester Sollzins), die Spanne reicht bis 4,48 Prozent je nach Bindung; für 350.000 Euro Darlehen ergibt das 1.738 Euro Monatsrate bei zwei Prozent Tilgung. Baufi24 notiert für zehn Jahre und 90 Prozent Beleihungsauslauf 4,08 Prozent nominal — nach 4,15 Prozent Mitte November und 3,62 Prozent vor einem Jahr. Am 17. Dezember entscheidet die EZB; die Anleihemärkte preisen bis dahin eine Fortsetzung des Straffungskurses ein.",
+          "einordnung": "Bei vier Prozent Zins trägt sich ein MFH nur noch bei einem Faktor unter etwa 22 aus dem Cashflow. Die 600k liquiden Mittel sollten deshalb weiter nur die Kaufnebenkosten abdecken und der Rest über Bankdarlehen laufen — mit langer Zinsbindung, damit die Refinanzierung in ein anderes Zinsumfeld fällt.",
           "quellen": [
-            {"name": "General-Anzeiger Bonn, 06.12.2026", "url": "https://ga.de/bonn/stadt-bonn/mutter-aller-loesungen-bonn-und-der-kreis-muessen-enger-zusammenarbeiten_aid-159370275"},
-            {"name": "Statistik.NRW — Haushaltsmodellrechnung 2024–2050/70", "url": "https://statistik.nrw/service/veroeffentlichungen/statistik-kompakt/haushaltsmodellrechnung-fuer-nrw-2025-bis-2050-2070"}
+            {"name": "Dr. Klein, Stand 08.12.2026", "url": "https://www.drklein.de/bauzinsen.html"},
+            {"name": "Baufi24, Zinshistorie 10 Jahre / 90 % LTV", "url": "https://www.baufi24.de/bauzinsen/"}
           ]
         }
       ]
@@ -84,13 +82,13 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "DAX startet schwächer — Fed-Sitzung und US-Inflation bestimmen die Woche",
-          "aufmacher": "Der DAX geht mit rund 25.750 Punkten und damit etwa 0,7 Prozent im Minus in die neue Woche, weil die US-Börsen nach dem Frankfurter Handel weiter nachgaben.",
-          "fakten": "Am Freitag schloss der Leitindex bei 25.917,05 Punkten (+0,4 Prozent), auf Wochensicht ein Plus von 1,87 Prozent — die zweite Gewinnwoche in Folge. Zum Rekordschluss vom 12. November bei 26.771,88 Punkten fehlen 3,2 Prozent. Diese Woche stehen der deutsche Auftragseingang (Montag), der Zinsentscheid der US-Notenbank (Mittwoch) und die US-Verbraucherpreise (Donnerstag) an.",
-          "einordnung": "Für die Anschlussfinanzierung zählt nicht die Börse, sondern der 17. Dezember (EZB); die Bauzinsen für zehn Jahre bleiben bei rund 4,1 bis 4,3 Prozent. Ein DAX nahe Rekord hebt das Depot, nicht den Cashflow.",
+          "titel": "EZB-Entscheid am 17. Dezember: Einlagesatz 2,50 Prozent, Inflation 3,7 Prozent",
+          "aufmacher": "Neun Tage vor der letzten EZB-Sitzung des Jahres liegt der Einlagesatz bei 2,50 Prozent, während die Teuerung im Euroraum mit 3,7 Prozent weiter deutlich über dem Ziel von zwei Prozent steht.",
+          "fakten": "Der Einlagesatz wurde zuletzt am 16. September 2026 um 25 Basispunkte auf 2,50 Prozent angehoben; Hauptrefinanzierungssatz 2,65 Prozent, Spitzenrefinanzierung 2,90 Prozent, €STR 2,45 Prozent. Die HVPI-Inflation im Euroraum betrug im November 3,7 Prozent nach 4,0 Prozent im Oktober, getrieben vor allem von Energie. Die Anleihemärkte preisen für zwölf Monate rund 3,11 Prozent ein, also weitere Erhöhungen. Beim DAX beendeten Nvidia-Sorgen am Montag die Rally: Der Leitindex schloss 0,45 Prozent schwächer bei 25.799 Punkten, nach vier Gewinntagen und fast zwei Prozent Plus auf Wochensicht.",
+          "einordnung": "Steigende Zinsen stützen Tagesgeld, verteuern aber jede Anschlussfinanzierung. Wer demnächst eine Zinsbindung verlängert, sollte die Konditionen vor dem 17. Dezember sichern statt danach.",
           "quellen": [
-            {"name": "AktienCheck, 07.12.2026", "url": "https://aktiencheck.de/artikel/dax-ausblick-wochenstart-wall-street-fed-auftragseingang-rekord"},
-            {"name": "dpa-AFX via Yahoo Finance, 04.12.2026", "url": "https://de.finance.yahoo.com/nachrichten/aktien-frankfurt-schluss-dax-trotzt-164602538.html"}
+            {"name": "Euroflation / EZB-Datenportal, Stand 04.12.2026", "url": "https://euroflation.com/de/ezb/zinsentscheidung"},
+            {"name": "tagesschau.de Marktbericht, 07.12.2026", "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"}
           ]
         }
       ]
@@ -99,22 +97,12 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Home Assistant 2026.12 ist installiert — Tor-Dialog, Mehrfachdruck auf Tasten, neue Stimme",
-          "aufmacher": "Die Dezember-Version läuft seit Samstagabend auf dem Server; sie ist das letzte Release des Jahres und bringt vor allem bessere Bedienung.",
-          "fakten": "Neu ist ein Cover-Dialog, der Tor oder Rollladen zeichnet und sich direkt an der Grafik ziehen lässt. Tasten unterscheiden jetzt Doppelklick, Dreifachdruck und Halten — die Grundlage für mehr Funktionen pro Fernbedienung. Dazu kommen ein einheitlicher Kamera-Player, gemessene statt geschätzte Batteriewerte, ein Sprach-Assistent der nächsten Generation (in Labs) und 15 neue Integrationen. Der Cloud-Dienst heißt ab sofort „Home Assistant Link“, am Dienst selbst ändert sich nichts.",
-          "einordnung": "Der neue Cover-Dialog betrifft direkt Schiebetor und Rollläden im Dashboard; die Mehrfachdruck-Tasten sind die Basis, um BFT-Fernbedienungen später doppelt zu belegen. Nächstes Release erst im Januar.",
+          "titel": "Angriffswelle auf Großunternehmen: Munich Re trennt alle Internetsysteme ab",
+          "aufmacher": "Nach einem Cyberangriff hat der Rückversicherer Munich Re sämtliche über das Internet erreichbaren Systeme vom Netz genommen — auch bei Ergo und MEAG.",
+          "fakten": "Munich Re plant einen kontrollierten Neustart, die Dienste werden schrittweise wieder in Betrieb genommen; ein Zeitrahmen wird nicht genannt. Auch Nestlé prüft Hinweise auf eine Attacke. In derselben Woche legte ein Angriff die weltweite Batterieproduktion von LG Energy Solution lahm, Roche leitete nach einem möglichen Angriff Notfallmaßnahmen ein. Eigener Stand: Home Assistant und Add-ons sind aktuell, nur der HA MCP Server (Dev) meldet 9.5.0.dev3942 gegen 9.5.0.dev3949 — ein Dev-Build ohne Release-Notes, Auto-Update aktiv. Der eine gestoppte Container auf dem NAS ist der einmalige Init-Container von firecrawl (Exited 0, vor zwei Monaten) — kein Handlungsbedarf.",
+          "einordnung": "Die Fälle zeigen, wo es wirklich weh tut: nicht der Erstzugang, sondern die Reichweite im Netz. Für das Heimnetz bleibt Segmentierung das Mittel der Wahl — IoT und Kameras getrennt von NAS und Servern, kein Verwaltungszugang direkt aus dem Internet.",
           "quellen": [
-            {"name": "Home Assistant Blog, Release 2026.12 (02.12.2026)", "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"}
-          ]
-        },
-        {
-          "titel": "Zwei HACS-Updates warten: Kiosk Mode und NextFloor",
-          "aufmacher": "Der Update-Scan meldet zwei offene Aktualisierungen — beide unkritisch, eine davon nützlich für die Grundrissplanung.",
-          "fakten": "Kiosk Mode v16.0.0 → v16.1.0 ist reine Wartung (Abhängigkeiten, Renovate-Schutz). NextFloor v0.36.0.4 → v0.36.1 bringt einrastende Möbel an Wänden und Nachbarteilen, exakte Ecken für Außenbereiche per X/Y-Eingabe, Suche und Filter in der Objektliste eines Raums sowie offene Seiten für Galerie-Ebenen. Home Assistant Core, Supervisor, OS und alle Add-ons sind aktuell.",
-          "einordnung": "NextFloor wird damit brauchbar für vermaßte Grundrisse — relevant, wenn die Moselstr. 46 als Planungsstand ins System soll. Kiosk Mode betrifft nur das Wandtablet.",
-          "quellen": [
-            {"name": "NextFloor v0.36.1 Release Notes", "url": "https://github.com/therealMRBK/NextFloor/releases/tag/v0.36.1"},
-            {"name": "Kiosk Mode v16.1.0 Release Notes", "url": "https://github.com/NemesisRE/kiosk-mode/releases/tag/v16.1.0"}
+            {"name": "tagesschau.de, 08.12.2026", "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"}
           ]
         }
       ]
@@ -123,13 +111,45 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Black Forest Labs bringt FLUX 3.1 — ein Megapixel in drei Sekunden",
-          "aufmacher": "Die Freiburger haben am 3. Dezember FLUX 3.1 Image veröffentlicht und nennen es das schnellste Bildmodell am Markt: ein Megapixel in drei Sekunden.",
-          "fakten": "Bis 16 Megapixel braucht das Modell unter 15 Sekunden, die Bildbearbeitung liegt bei 4,0 Sekunden (Fast) bzw. 4,5 Sekunden (Quality). In den Elo-Rankings von Artificial Analysis springt es 14 Plätze nach oben und liegt vor Nano Banana 2.1. Preis pro Bearbeitung: 0,015 US-Dollar im Fast-Modus, 0,030 US-Dollar im Quality-Modus. Verfügbar ist es im Image Studio und über die API, mit Masken-Edits, Mehrfach-Referenzen und 4K-Detail.",
-          "einordnung": "Für die Quixx24-Werbebilder ist das der passende Weg: Kabine 1:1 per Maske ändern, ohne den Rest des Bildes anzufassen — schneller und deutlich billiger als die bisherigen FLUX-Läufe.",
+          "titel": "Mistral baut Physikmodelle: „Crashtral“ sagt Crashverhalten in Sekunden voraus",
+          "aufmacher": "Mistral AI hat am 3. Dezember mit „Mistral Crash Dynamics“ sein erstes Physik-Foundation-Modell vorgestellt — es berechnet in Sekunden, wie sich eine Fahrzeugstruktur beim Frontalaufprall verformt.",
+          "fakten": "Das Modell, intern „Crashtral“, gehört zur Familie „Forged models“ neben Timestral und Clipstral und ist zunächst als Early Preview verfügbar; die Gewichte sollen im Januar 2027 offen auf Hugging Face erscheinen, das Paper liegt als arXiv 2612.04257 vor. Es liefert Knotenverschiebung sowie von-Mises-Spannung und plastische Dehnung je deformierbarem Schalenelement im 5-Millisekunden-Raster und soll die Crashphysik über verschiedene Fahrzeuge hinweg generalisieren. Mistral nennt für 2026 zehn Industriekunden aus Automobil-, Luftfahrt-, Halbleiter- und Fertigungsbau, darunter fünf der zehn größten europäischen Industrieunternehmen.",
+          "einordnung": "Bemerkenswert ist die Richtung: Mistral verkauft keine Chat-Abos, sondern rechnet Ingenieursprobleme. Das ist der Teil der europäischen KI-Strategie, der gegen die US-Anbieter verteidigbar ist — und der einzige, für den Industriekunden wirklich zahlen.",
           "quellen": [
-            {"name": "Black Forest Labs, 03.12.2026", "url": "https://bfl.ai/blog/flux-3-1"},
-            {"name": "Unite.AI, 04.12.2026", "url": "https://www.unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing/"}
+            {"name": "Mistral AI, 03.12.2026", "url": "https://mistral.ai/news/mistral-crash-dynamics/"},
+            {"name": "Paper: arXiv 2612.04257", "url": "https://arxiv.org/abs/2612.04257"}
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Ausland über Deutschland",
+      "artikel": [
+        {
+          "titel": "🇮🇹 Italien — Mercedes kauft Ruhe mit sieben Milliarden, die Belegschaft zahlt mit Zeit",
+          "aufmacher": "Mercedes-Benz und IG Metall haben sich geeinigt: 2,5 unbezahlte Zusatzstunden pro Woche, dafür über sieben Milliarden Euro Investition in die deutschen Werke.",
+          "fakten": "Die Wochenarbeitszeit steigt von 35 auf 37,5 Stunden ohne Lohnausgleich, die Regelung gilt bis 31. Dezember 2031. Vorstandsmitglied Britta Seeger sprach von einem wichtigen Schritt zur Sicherung der Arbeitsplätze in Deutschland. Die Einigung gilt als mögliches Modell für Volkswagen, wo laut Berichten bis zu 100.000 Stellen und Werksschließungen zur Debatte stehen.",
+          "einordnung": "Für Quixx24 ein Kostensignal: Deutsche Industriearbeit wird über Arbeitszeit statt über Lohn flexibilisiert — derselbe Mechanismus, der im Mittelstand als Nächstes auf beiden Seiten der Tarifrunde landet.",
+          "quellen": [
+            {"name": "Milano Finanza, 07.12.2026 (Original: „Mercedes, 7 miliardi per salvare le fabbriche tedesche…“)", "url": "https://www.milanofinanza.it/news/mercedes-7-miliardi-per-salvare-le-fabbriche-tedesche-i-dipendenti-rinunciano-a-2-5-ore-di-stipendio-202612071552511458"}
+          ]
+        },
+        {
+          "titel": "🇳🇱 Niederlande — NOS: Steht Deutschland vor dem ersten AfD-Ministerpräsidenten?",
+          "aufmacher": "In Sachsen-Anhalt entscheidet heute der Landtag, ob AfD-Kandidat Ulrich Siegmund Ministerpräsident wird — für die Niederlande die Frage, ob erstmals seit 1945 eine als rechtsextrem eingestufte Partei ein Bundesland führt.",
+          "fakten": "Die AfD hatte im September einen Erdrutschsieg geholt, liegt mit 39 von 83 Sitzen aber drei Mandate unter der Mehrheit. Siegmund setzt auf Stimmen aus CDU oder BSW und plant eine Alleinregierung mit Duldung. Aus dem ganzen Land fahren Busse mit Gegendemonstranten an, SPD, Grüne und Linke schicken ihre vollständigen Bundestagsfraktionen aus Berlin.",
+          "einordnung": "Unabhängig vom Ausgang bindet die Abstimmung die Bundespolitik — und macht die Förderkulisse für Bau- und Infrastrukturprojekte in Sachsen-Anhalt schwerer kalkulierbar.",
+          "quellen": [
+            {"name": "NOS, 08.12.2026 (Original: „Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?“)", "url": "https://nos.nl/artikel/2642802-stemming-in-saksen-anhalt-krijgt-duitsland-vandaag-eerste-afd-deelstaatpremier"}
+          ]
+        },
+        {
+          "titel": "🇫🇷 Frankreich — Le Figaro: Industrieaufträge brechen überraschend um 3,1 Prozent ein",
+          "aufmacher": "Die deutschen Industrieaufträge sind im Oktober um 3,1 Prozent gegenüber dem Vormonat gefallen, während Analysten ein Plus von 0,6 Prozent erwartet hatten.",
+          "fakten": "Nach Angaben des Statistischen Bundesamts gingen die Bestellungen im Automobilbau um 7,9 und im Maschinenbau um 8,6 Prozent zurück; ohne Großaufträge lag das Minus bei 5,9 Prozent, die Inlandsorders fielen um 10,5 Prozent, Auslandsaufträge stiegen um 2,1 Prozent. Das Bundeswirtschaftsministerium sieht bestenfalls eine moderate Erholung im vierten Quartal 2026.",
+          "einordnung": "Schwache Industrieproduktion dämpft Gewerbemieten an NRW-Standorten und stärkt zugleich die Argumentation für Wohnnutzung im Bestand — für die Mietrendite bleibt das der robustere Teil des Marktes.",
+          "quellen": [
+            {"name": "Le Figaro, 07.12.2026 (Original: „Allemagne : baisse surprise de 3,1 % des commandes industrielles en octobre“)", "url": "https://www.lefigaro.fr/flash-eco/allemagne-baisse-surprise-de-3-1-des-commandes-industrielles-en-octobre-20261207"}
           ]
         }
       ]
