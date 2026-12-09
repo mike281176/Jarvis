@@ -1,14 +1,14 @@
 {
-  "datum": "Dienstag, 08.12.2026",
+  "datum": "Mittwoch, 09.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "2,8 °C · Regen 39 % · UV 0,4",
-          "aufmacher": "☁️ bedeckt und kaum Sonne — Höchstwert nur 2,9 °C, Tiefstwert 1,5 °C.",
-          "fakten": "Tageshöchstwert 2,9 °C, Tiefstwert 1,5 °C. Regenwahrscheinlichkeit 39 Prozent, also Schauer möglich, aber keine durchgehende Nässe. UV-Index 0,4 — kein Sonnenschutz nötig.",
-          "einordnung": "Kein nennenswerter Solarertrag; bei 1,5 °C in der Nacht laufen Heizung und Zirkulation länger — braune Sicherung (Server/Zirkulation) im Blick behalten.",
+          "titel": "3,2 °C · Regen 100 % · UV 0,4",
+          "aufmacher": "🌧️ Dauerregen den ganzen Tag — Höchstwert 8,3 °C, Tiefstwert 2,9 °C.",
+          "fakten": "Aktuell 3,2 °C, Tageshöchstwert 8,3 °C, Tiefstwert 2,9 °C. Regenwahrscheinlichkeit 100 Prozent, UV-Index 0,35 — kein Sonnenschutz nötig.",
+          "einordnung": "Kein Solarertrag zu erwarten, abends kühlt es wieder auf knapp 3 °C ab. Bei Nässe plus Kälte laufen Heizung und Zirkulation länger — die braune Sicherung (Server und Zirkulation) im Auge behalten.",
           "quellen": [
             {"name": "Open-Meteo, Troisdorf (50.816/7.15)", "url": "https://open-meteo.com/"}
           ]
@@ -20,14 +20,14 @@
       "artikel": [
         {
           "titel": "09.12.2026 09:00 · Quixx-Meeting (Mittwoch)",
-          "aufmacher": "Mittwochvormittag, 9 Uhr.",
+          "aufmacher": "Heute Vormittag, 9 Uhr.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
         },
         {
           "titel": "09.12.2026 19:00 · immocation-Webinar: Welche Immobilienstrategie passt zu dir? (Mittwoch)",
-          "aufmacher": "Mittwochabend, 19 Uhr.",
+          "aufmacher": "Heute Abend, 19 Uhr.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -41,7 +41,7 @@
         },
         {
           "titel": "10.12.2026 14:00 · Shelly + Home Assistant Live-Webinar (Donnerstag)",
-          "aufmacher": "Webinar am Donnerstagnachmittag.",
+          "aufmacher": "Donnerstagnachmittag, 14 Uhr.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -52,13 +52,13 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Zwei Wohnwagen aus Niederkassel gestohlen — GPS-Tracker ortet sie in Frankreich",
-          "aufmacher": "Von einem umzäunten Parkplatz an der Gottlieb-Daimler-Straße in Niederkassel-Mondorf sind ein Wohnwagen und ein Wohnanhänger verschwunden — beide wurden per GPS in Frankreich geortet.",
-          "fakten": "Der weiße Fendt-Caravan mit dem Kennzeichen SU-JR2115 stand zuletzt am 24. November am Abstellort; sein Besitzer lokalisierte den rund 36.000 Euro teuren Anhänger über einen verbauten GPS-Tracker in Frankreich. Beim zweiten Fahrzeug desselben Herstellers meldete eine App am Sonntag gegen 02:00 Uhr Bewegung, obwohl es mit drei Schlössern gesichert war — auch hier führte die Ortung nach Frankreich. Ebenfalls am Wochenende überwältigten die Bewohner eines Einfamilienhauses in Neunkirchen-Seelscheid zwei mutmaßliche Einbrecher im Esszimmer: Der Ehemann drückte einen 25-Jährigen zu Boden und hielt ihn fest, der Komplize entkam durch die aufgebrochene Terrassentür. Der Festgenommene sitzt in Untersuchungshaft.",
-          "einordnung": "Für die Moselstr. 46 ist der zweite Fall der lehrreiche: Eingestiegen wurde über die Terrassentür. Bewegungsmelder plus Kamera am rückwärtigen Zugang kosten weniger als ein Einbruchschaden — und die GPS-Fälle zeigen, dass Tracker bei Diebstahl tatsächlich verwertbare Spuren liefern.",
+          "titel": "Rhein-Sieg-Kreis gewinnt in Münster: Land muss Teilhabekosten neu regeln",
+          "aufmacher": "Der Verfassungsgerichtshof NRW hat der Kommunalverfassungsbeschwerde des Rhein-Sieg-Kreises gegen das Landesausführungsgesetz zum Bundesteilhabegesetz stattgegeben — das Land muss bis 30. Juni 2028 eine verfassungsgemäße Finanzgrundlage schaffen.",
+          "fakten": "Geklagt hatten 2019 der Kreis gemeinsam mit den Landschaftsverbänden Rheinland und Westfalen-Lippe, dem Ennepe-Ruhr-Kreis, Dortmund und Essen: Das Land habe Aufgaben übertragen, ohne die Kostenfolgen zu beziffern — ein Verstoß gegen das Konnexitätsprinzip („Wer bestellt, bezahlt\"). Die Mehrbelastung aus dem Gesetz beziffert der Kreis für 2020 bis 2026 auf rund 35,6 Millionen Euro; die Landschaftsumlage stieg 2019 bis 2026 um über 72 Millionen Euro. Landrat Sebastian Schuster spricht von einem „wichtigen und klaren Signal an das Land\", warnt aber: kurzfristig helfe das Urteil finanziell nicht.",
+          "einordnung": "Die Kosten laufen über die Kreisumlage in die Haushalte der kreisangehörigen Städte — auch Troisdorf, das für 2026/2027 bereits eine Haushaltssperre verhängt hat. Ein Belastungsausgleich des Landes würde den kommunalen Etat spürbar entlasten.",
           "quellen": [
-            {"name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 07.12.2026 — Wohnwagen-Diebstahl", "url": "https://www.presseportal.de/blaulicht/pm/65853/6405233"},
-            {"name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 07.12.2026 — Einbrecher überwältigt", "url": "https://www.presseportal.de/blaulicht/pm/65853/6405204"}
+            {"name": "Rhein-Sieg-Kreis / treffpunkt-troisdorf, 08.12.2026", "url": "https://treffpunkt-troisdorf.de/bundesteilhabegesetzes/"},
+            {"name": "AusBadHonnef, 08.12.2026", "url": "https://ausbadhonnef.de/2026/12/08/finanzierung-des-bundesteilhabegesetzes-kommunalverfassungsbeschwerde-des-rhein-sieg-kreises-zeigt-erfolg/"}
           ]
         }
       ]
@@ -67,13 +67,14 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen bei rund 4 Prozent — Niveau wie zuletzt im Frühjahr 2011",
-          "aufmacher": "Zehnjährige Baufinanzierungen kosten am 8. Dezember wieder etwa 4,0 bis 4,1 Prozent — so teuer war Geld zuletzt vor fünfzehn Jahren.",
-          "fakten": "Dr. Klein nennt Top-Konditionen von 4,06 Prozent effektivem Jahreszins bei zehn Jahren Sollzinsbindung (3,96 Prozent fester Sollzins), die Spanne reicht bis 4,48 Prozent je nach Bindung; für 350.000 Euro Darlehen ergibt das 1.738 Euro Monatsrate bei zwei Prozent Tilgung. Baufi24 notiert für zehn Jahre und 90 Prozent Beleihungsauslauf 4,08 Prozent nominal — nach 4,15 Prozent Mitte November und 3,62 Prozent vor einem Jahr. Am 17. Dezember entscheidet die EZB; die Anleihemärkte preisen bis dahin eine Fortsetzung des Straffungskurses ein.",
-          "einordnung": "Bei vier Prozent Zins trägt sich ein MFH nur noch bei einem Faktor unter etwa 22 aus dem Cashflow. Die 600k liquiden Mittel sollten deshalb weiter nur die Kaufnebenkosten abdecken und der Rest über Bankdarlehen laufen — mit langer Zinsbindung, damit die Refinanzierung in ein anderes Zinsumfeld fällt.",
+          "titel": "Bauwirtschaft glaubt nicht an den Bau-Turbo: nur 8,8 Prozent erwarten 2027 Besserung",
+          "aufmacher": "33,1 Prozent der Baufirmen rechnen für 2027 mit einer schlechteren Lage, nur 8,8 Prozent mit einer besseren — die versprochene Beschleunigung kommt am Markt bislang nicht an.",
+          "fakten": "Laut Ifo-Umfrage (veröffentlicht 08.12.) erwarten im Bauhauptgewerbe 58,2 Prozent keine Veränderung. Ifo-Experte Klaus Wohlrabe: „Die konjunkturelle Erholung hat bislang keine breite Aufbruchstimmung ausgelöst\", und die angekündigte Beschleunigung der Bautätigkeit spiegele sich „bisher kaum in den Erwartungen der Bauunternehmen\". Parallel bleiben die Finanzierungskosten hoch: Interhyp nennt 4,22 Prozent für zehnjährige Darlehen (Stand 07.12.), Dr. Klein 4,05 bis 4,56 Prozent je nach Zinsbindung.",
+          "einordnung": "Für MFH-Käufe heißt das: Bestand mit vorhandener Finanzierung bleibt klar attraktiver als Neubau — bei über 4 Prozent Zins muss der Faktor stimmen, sonst frisst die Annuität den Cashflow. Refinanzierung nach Sanierung bleibt der Hebel, nicht die Marge beim Einkauf.",
           "quellen": [
-            {"name": "Dr. Klein, Stand 08.12.2026", "url": "https://www.drklein.de/bauzinsen.html"},
-            {"name": "Baufi24, Zinshistorie 10 Jahre / 90 % LTV", "url": "https://www.baufi24.de/bauzinsen/"}
+            {"name": "Baustoffmarkt, 08.12.2026", "url": "https://www.baustoffmarkt-online.de/bauunternehmen-blicken-verhalten-ins-neue-jahr-08122026"},
+            {"name": "Milano Finanza / MF Newswires (Ifo-Umfrage), 08.12.2026", "url": "https://www.milanofinanza.it/mfnewswires/germania-imprese-guardano-al-2027-con-scarsa-fiducia-ifo-202612080956010246"},
+            {"name": "Interhyp Bauzinsen, Stand 07.12.2026", "url": "https://www.interhyp.de/zinsen/"}
           ]
         }
       ]
@@ -82,13 +83,14 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB-Entscheid am 17. Dezember: Einlagesatz 2,50 Prozent, Inflation 3,7 Prozent",
-          "aufmacher": "Neun Tage vor der letzten EZB-Sitzung des Jahres liegt der Einlagesatz bei 2,50 Prozent, während die Teuerung im Euroraum mit 3,7 Prozent weiter deutlich über dem Ziel von zwei Prozent steht.",
-          "fakten": "Der Einlagesatz wurde zuletzt am 16. September 2026 um 25 Basispunkte auf 2,50 Prozent angehoben; Hauptrefinanzierungssatz 2,65 Prozent, Spitzenrefinanzierung 2,90 Prozent, €STR 2,45 Prozent. Die HVPI-Inflation im Euroraum betrug im November 3,7 Prozent nach 4,0 Prozent im Oktober, getrieben vor allem von Energie. Die Anleihemärkte preisen für zwölf Monate rund 3,11 Prozent ein, also weitere Erhöhungen. Beim DAX beendeten Nvidia-Sorgen am Montag die Rally: Der Leitindex schloss 0,45 Prozent schwächer bei 25.799 Punkten, nach vier Gewinntagen und fast zwei Prozent Plus auf Wochensicht.",
-          "einordnung": "Steigende Zinsen stützen Tagesgeld, verteuern aber jede Anschlussfinanzierung. Wer demnächst eine Zinsbindung verlängert, sollte die Konditionen vor dem 17. Dezember sichern statt danach.",
+          "titel": "EZB vor der dritten Erhöhung 2026: Ökonomen einstimmig bei 2,75 Prozent",
+          "aufmacher": "Am 17. Dezember dürfte der EZB-Rat den Einlagensatz um 0,25 Punkte auf 2,75 Prozent anheben — obwohl die Inflation in Deutschland auf 2,6 Prozent gefallen ist.",
+          "fakten": "In einer Reuters-Umfrage erwarten alle befragten Ökonomen den Schritt auf 2,75 Prozent. Der Einlagesatz liegt seit dem 16. September bei 2,50 Prozent, der Hauptrefinanzierungssatz bei 2,65 Prozent. Die deutsche Inflationsrate sank im November vorläufig auf 2,6 Prozent (Oktober: 2,8 Prozent), der HVPI liegt bei 2,7 Prozent; die Kernrate ohne Energie und Nahrung zieht dagegen an.",
+          "einordnung": "Steigende Zinsen stützen Tagesgeld, verteuern aber jede Anschlussfinanzierung — wer 2027 prolongiert, prüft das Fenster besser vor dem 17. Dezember als danach.",
           "quellen": [
-            {"name": "Euroflation / EZB-Datenportal, Stand 04.12.2026", "url": "https://euroflation.com/de/ezb/zinsentscheidung"},
-            {"name": "tagesschau.de Marktbericht, 07.12.2026", "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html"}
+            {"name": "cash-online (Reuters-Umfrage), 07.12.2026", "url": "https://www.cash-online.de/a/nach-der-zinspause-im-oktober-oekonomen-erwarten-hoehere-ezb-zinsen-732650/"},
+            {"name": "Destatis, Inflationsrate November 2026", "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"},
+            {"name": "Bundesbank, Harmonisierter Verbraucherpreisindex November 2026", "url": "https://www.bundesbank.de/en/statistics/economic-activity-and-prices/harmonised-consumer-prices/harmonised-index-of-consumer-prices-932146"}
           ]
         }
       ]
@@ -97,12 +99,36 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Angriffswelle auf Großunternehmen: Munich Re trennt alle Internetsysteme ab",
-          "aufmacher": "Nach einem Cyberangriff hat der Rückversicherer Munich Re sämtliche über das Internet erreichbaren Systeme vom Netz genommen — auch bei Ergo und MEAG.",
-          "fakten": "Munich Re plant einen kontrollierten Neustart, die Dienste werden schrittweise wieder in Betrieb genommen; ein Zeitrahmen wird nicht genannt. Auch Nestlé prüft Hinweise auf eine Attacke. In derselben Woche legte ein Angriff die weltweite Batterieproduktion von LG Energy Solution lahm, Roche leitete nach einem möglichen Angriff Notfallmaßnahmen ein. Eigener Stand: Home Assistant und Add-ons sind aktuell, nur der HA MCP Server (Dev) meldet 9.5.0.dev3942 gegen 9.5.0.dev3949 — ein Dev-Build ohne Release-Notes, Auto-Update aktiv. Der eine gestoppte Container auf dem NAS ist der einmalige Init-Container von firecrawl (Exited 0, vor zwei Monaten) — kein Handlungsbedarf.",
-          "einordnung": "Die Fälle zeigen, wo es wirklich weh tut: nicht der Erstzugang, sondern die Reichweite im Netz. Für das Heimnetz bleibt Segmentierung das Mittel der Wahl — IoT und Kameras getrennt von NAS und Servern, kein Verwaltungszugang direkt aus dem Internet.",
+          "titel": "Bosch-Integration v0.12.52: Thermostat-Wortwahl, Testbuttons, Batteriefix",
+          "aufmacher": "Die Bosch-Smart-Home-Integration springt von v0.12.50 auf v0.12.52 — die Heizkörperthermostate zeigen den Regelalgorithmus jetzt mit den Bezeichnungen aus der Bosch-App.",
+          "fakten": "Neu in v0.12.52 (veröffentlicht 08.12.2026): Die Auswahl heißt „Standard / Optimiert\" statt „Internal / Custom\" — die Optionswerte bleiben gleich, bestehende Automationen laufen weiter. Enthalten sind außerdem die Diagnose-Testbuttons, eine Korrektur der Batteriestandsanzeige und die Bibliothek boschshcpy 0.6.27. Auto-Update ist bei dieser Integration aus, die Installation muss also von Hand angestoßen werden.",
+          "einordnung": "Kosmetik plus zwei Fehlerbehebungen — unkritisch, betrifft nur die Thermostate im Wohnbereich.",
           "quellen": [
-            {"name": "tagesschau.de, 08.12.2026", "url": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html"}
+            {"name": "GitHub-Release tschamm/boschshc-hass v0.12.52", "url": "https://github.com/tschamm/boschshc-hass/releases/tag/v0.12.52"}
+          ]
+        },
+        {
+          "titel": "HA-MCP-Server: Dev-Kanal zieht von dev3958 auf dev3965",
+          "aufmacher": "Der Home-Assistant-MCP-Server hat im Dev-Kanal sieben Builds aufgeholt (9.5.0.dev3958 → 9.5.0.dev3965); Release-Notes gibt es für Dev-Builds nicht.",
+          "fakten": "Auto-Update ist für dieses Add-on aktiv, der Sprung läuft also ohne Zutun. Alles andere ist aktuell: Home Assistant Core, OS und Supervisor melden keinen Handlungsbedarf, ebenso Zigbee2MQTT, Music Assistant, Frigate, HACS sowie die Shelly- und UniFi-Firmware. Der eine gestoppte Container in Portainer ist der abgeschlossene Firecrawl-DB-Init-Job (Exit 0, seit zwei Monaten beendet) — kein Fehler.",
+          "einordnung": "Kein Eingriff nötig; der MCP-Server ist die Brücke, über die ich Home Assistant steuere — nach dem Auto-Update kurz prüfen, ob die HAOS-Tools noch antworten.",
+          "quellen": [
+            {"name": "Home Assistant Update-Entitäten (eigene Instanz, 09.12.2026)", "url": "http://192.168.1.91:8123"}
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Haushaltsroboter",
+      "artikel": [
+        {
+          "titel": "Memo faltet 1.860 Wäschestücke in 20 Haushalten — zu 99,8 Prozent ohne Fernsteuerung",
+          "aufmacher": "Sunday Robotics hat die ersten Felddaten seines Heimroboters Memo veröffentlicht: In 20 echten Wohnungen lief er 99,8 Prozent der Einsatzzeit ohne menschlichen Teleoperator.",
+          "fakten": "Über mehrere Wochen erledigte Memo 1.860 Kleidungsstücke in 121 Falt-Missionen — mit einem einzigen ACT-2-Modell, ohne Nachtraining pro Haushalt und ohne einen einzigen Hardware-Ausfall. Die 0,2 Prozent Fernsteuerung dauerten im Schnitt unter drei Minuten. Nach der Ankunft faltet der Roboter binnen 20 Minuten nach den Vorlieben der Familie, Verbesserungen kommen über OTA-Updates. Preis: nicht veröffentlicht — Memo ist weiterhin nicht käuflich, Bewerbungen für das Beta-Programm sind offen.",
+          "einordnung": "Erste belastbare Autonomie-Kennzahl aus echten Haushalten — und sie zeigt die realistische Reihenfolge: Einzelaufgaben wie Wäsche laufen autonom, der Alleskönner bleibt Zukunft. Ohne Verkaufspreis und Liefertermin ist Memo keine Kaufoption, sondern ein Datenpunkt.",
+          "quellen": [
+            {"name": "Sunday Robotics, 03.12.2026", "url": "https://www.sunday.ai/blog/beta"},
+            {"name": "Humanoids Daily, 08.12.2026", "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-sunday-memo-tesla-optimus-december-8"}
           ]
         }
       ]
@@ -111,13 +137,22 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Mistral baut Physikmodelle: „Crashtral“ sagt Crashverhalten in Sekunden voraus",
-          "aufmacher": "Mistral AI hat am 3. Dezember mit „Mistral Crash Dynamics“ sein erstes Physik-Foundation-Modell vorgestellt — es berechnet in Sekunden, wie sich eine Fahrzeugstruktur beim Frontalaufprall verformt.",
-          "fakten": "Das Modell, intern „Crashtral“, gehört zur Familie „Forged models“ neben Timestral und Clipstral und ist zunächst als Early Preview verfügbar; die Gewichte sollen im Januar 2027 offen auf Hugging Face erscheinen, das Paper liegt als arXiv 2612.04257 vor. Es liefert Knotenverschiebung sowie von-Mises-Spannung und plastische Dehnung je deformierbarem Schalenelement im 5-Millisekunden-Raster und soll die Crashphysik über verschiedene Fahrzeuge hinweg generalisieren. Mistral nennt für 2026 zehn Industriekunden aus Automobil-, Luftfahrt-, Halbleiter- und Fertigungsbau, darunter fünf der zehn größten europäischen Industrieunternehmen.",
-          "einordnung": "Bemerkenswert ist die Richtung: Mistral verkauft keine Chat-Abos, sondern rechnet Ingenieursprobleme. Das ist der Teil der europäischen KI-Strategie, der gegen die US-Anbieter verteidigbar ist — und der einzige, für den Industriekunden wirklich zahlen.",
+          "titel": "Black Forest Labs veröffentlicht FLUNG 8B — das erste Sprachmodell aus Freiburg",
+          "aufmacher": "Die FLUX-Entwickler aus Freiburg haben am 3./4. Dezember mit FLUNG 8B ihr erstes Sprachmodell veröffentlicht — Text wird darin wie ein Bild in Blöcken entrauscht, nicht Wort für Wort geschrieben.",
+          "fakten": "FLUNG 8B hat 7,9 Milliarden Parameter (9,0 Milliarden inklusive Embeddings), wurde auf rund einer Billion Tokens aus ausschließlich offenen Datensätzen trainiert und erzeugt 4,8 Token pro Vorwärtsschritt (bis 6,5 mit frühem Stopp) — das senkt die Zahl der Durchläufe gegenüber dem Lehrermodell um bis zu Faktor 13, und das Modell läuft auf einer GPU. Die Gewichte sind offen, aber unter CC BY-NC 4.0 und ausdrücklich als Forschungsobjekt deklariert, nicht für kommerziellen Betrieb. Auf Mathematik und Code liegt es auf Niveau offener Diffusions-Sprachmodelle, bleibt aber hinter autoregressiven Referenzen wie OLMo 3 7B zurück.",
+          "einordnung": "Damit besetzt ein deutsches Haus neben Bild auch Text — für lokale Modelle interessant, für Quixx24 aber gesperrt: Die NC-Lizenz schließt den geschäftlichen Einsatz aus.",
           "quellen": [
-            {"name": "Mistral AI, 03.12.2026", "url": "https://mistral.ai/news/mistral-crash-dynamics/"},
-            {"name": "Paper: arXiv 2612.04257", "url": "https://arxiv.org/abs/2612.04257"}
+            {"name": "Black Forest Labs, FLUNG-Forschung", "url": "https://bfl.ai/research/flung"},
+            {"name": "Hugging Face, black-forest-labs/flung-8b", "url": "https://huggingface.co/black-forest-labs/flung-8b"}
+          ]
+        },
+        {
+          "titel": "Zusatz (the-decoder): Googles Nano Banana 3 zerlegt Bilder in Ebenen",
+          "aufmacher": "Google hat am 8. Dezember Nano Banana 3 veröffentlicht — das Bildmodell gibt fertige Motive in bis zu sechs Ebenen und als bearbeitbare SVG-Datei aus.",
+          "fakten": "Dazu kommen native Transparenz und Auflösungen bis 8K. Das Modell startet weltweit in allen Google-Diensten sowie in Adobe Firefly, Figma Weave und weiteren Bild-Werkzeugen; die Preise bleiben unverändert. Kein europäisches Haus, aber für Bildarbeit derzeit das relevanteste Update.",
+          "einordnung": "Für die Quixx24-Motive ist die Ebenen-Trennung der eigentliche Gewinn: Kabine und Hintergrund lassen sich getrennt nachbearbeiten, statt ein Composite neu zu rendern.",
+          "quellen": [
+            {"name": "the-decoder, 08.12.2026", "url": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"}
           ]
         }
       ]
@@ -126,30 +161,30 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Mercedes kauft Ruhe mit sieben Milliarden, die Belegschaft zahlt mit Zeit",
-          "aufmacher": "Mercedes-Benz und IG Metall haben sich geeinigt: 2,5 unbezahlte Zusatzstunden pro Woche, dafür über sieben Milliarden Euro Investition in die deutschen Werke.",
-          "fakten": "Die Wochenarbeitszeit steigt von 35 auf 37,5 Stunden ohne Lohnausgleich, die Regelung gilt bis 31. Dezember 2031. Vorstandsmitglied Britta Seeger sprach von einem wichtigen Schritt zur Sicherung der Arbeitsplätze in Deutschland. Die Einigung gilt als mögliches Modell für Volkswagen, wo laut Berichten bis zu 100.000 Stellen und Werksschließungen zur Debatte stehen.",
-          "einordnung": "Für Quixx24 ein Kostensignal: Deutsche Industriearbeit wird über Arbeitszeit statt über Lohn flexibilisiert — derselbe Mechanismus, der im Mittelstand als Nächstes auf beiden Seiten der Tarifrunde landet.",
+          "titel": "🇮🇹 Italien — Milano Finanza, 08.12.2026: Dunkelflaute macht Deutschland zum teuersten Strommarkt",
+          "aufmacher": "Italiens Wirtschaftspresse rechnet vor, dass die deutsche Stromrechnung derzeit über der italienischen liegt — wegen Wind- und Sonnenflaute plus Gaskraftwerken.",
+          "fakten": "Am 3. Dezember sprang der deutsche Day-ahead-Preis auf 558,05 Euro je Megawattstunde, 135 Prozent über dem Vortag; Frankreich lag bei 368,28, Italien bei 319,89 Euro. Im Schnitt des 3. bis 7. Dezember zahlte Deutschland 387 Euro, Frankreich 318, Italien 273 Euro je MWh. Als Ursache nennt die Zeitung fehlenden Wind und Sonne, teure Gas- und Kohlekraft plus CO2-Kosten; in Frankreich zusätzlich Wassermangel. Enel-Chef Flavio Cattaneo fordert mehr Erneuerbare, schnellere Genehmigungen und Speicher.",
+          "einordnung": "Genau das Szenario, das deine Wärmepumpen- und PV-Planung adressiert: Bei Dunkelflaute zahlt man den Strom, den man selbst nicht speichern kann — Batterie plus steuerbare Lasten sind die Versicherung.",
           "quellen": [
-            {"name": "Milano Finanza, 07.12.2026 (Original: „Mercedes, 7 miliardi per salvare le fabbriche tedesche…“)", "url": "https://www.milanofinanza.it/news/mercedes-7-miliardi-per-salvare-le-fabbriche-tedesche-i-dipendenti-rinunciano-a-2-5-ore-di-stipendio-202612071552511458"}
+            {"name": "Milano Finanza, 08.12.2026 (Original: „Energia, cos'è il Dunkelflaute e perché fa diventare gli altri Paesi europei più cari dell'Italia\")", "url": "https://www.milanofinanza.it/news/energia-cos-e-il-dunkelflaute-e-perche-fa-diventare-gli-altri-paesi-europei-piu-cari-dell-italia-202612082136357819"}
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — NOS: Steht Deutschland vor dem ersten AfD-Ministerpräsidenten?",
-          "aufmacher": "In Sachsen-Anhalt entscheidet heute der Landtag, ob AfD-Kandidat Ulrich Siegmund Ministerpräsident wird — für die Niederlande die Frage, ob erstmals seit 1945 eine als rechtsextrem eingestufte Partei ein Bundesland führt.",
-          "fakten": "Die AfD hatte im September einen Erdrutschsieg geholt, liegt mit 39 von 83 Sitzen aber drei Mandate unter der Mehrheit. Siegmund setzt auf Stimmen aus CDU oder BSW und plant eine Alleinregierung mit Duldung. Aus dem ganzen Land fahren Busse mit Gegendemonstranten an, SPD, Grüne und Linke schicken ihre vollständigen Bundestagsfraktionen aus Berlin.",
-          "einordnung": "Unabhängig vom Ausgang bindet die Abstimmung die Bundespolitik — und macht die Förderkulisse für Bau- und Infrastrukturprojekte in Sachsen-Anhalt schwerer kalkulierbar.",
+          "titel": "🇳🇱 Niederlande — NOS, 08.12.2026: Merz nennt die Wahl einen „ingrijpend keerpunt\"",
+          "aufmacher": "Der niederländische Rundfunk sammelt die deutschen Reaktionen auf den ersten AfD-Ministerpräsidenten — Kanzler Merz spricht von einem tiefgreifenden Wendepunkt.",
+          "fakten": "Merz sagte, viele Menschen hätten Sorgen und Angst, „aber wir haben eine starke Demokratie — diese Demokratie ist nicht abgewählt\". Verteidigungsminister Pistorius nannte es „schrecklich, dass eine faschistoide Partei jetzt den Ministerpräsidenten stellen darf\"; CSU-Chef Markus Söder sprach von einem schwarzen Tag für Deutschland. NOS ordnet ein, dass die AfD in Sachsen-Anhalt wegen ihres völkischen Weltbilds als extremistisch gilt und im Programm unter anderem getrennten Unterricht für Kinder mit Behinderung vorsieht.",
+          "einordnung": "Der erste AfD-Regierungschef auf Landesebene ist Realität, und die Reaktionen fallen deutlich aus — die Außenwahrnehmung des Standorts Deutschland hat sich verschoben.",
           "quellen": [
-            {"name": "NOS, 08.12.2026 (Original: „Stemming in Saksen-Anhalt: krijgt Duitsland vandaag eerste AfD-deelstaatpremier?“)", "url": "https://nos.nl/artikel/2642802-stemming-in-saksen-anhalt-krijgt-duitsland-vandaag-eerste-afd-deelstaatpremier"}
+            {"name": "NOS, 08.12.2026 (Original: „Geschokte reacties in Duitsland met extreemrechts aan de macht in Saksen-Anhalt\")", "url": "https://nos.nl/artikel/2642934-geschokte-reacties-in-duitsland-met-extreemrechts-aan-de-macht-in-saksen-anhalt"}
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — Le Figaro: Industrieaufträge brechen überraschend um 3,1 Prozent ein",
-          "aufmacher": "Die deutschen Industrieaufträge sind im Oktober um 3,1 Prozent gegenüber dem Vormonat gefallen, während Analysten ein Plus von 0,6 Prozent erwartet hatten.",
-          "fakten": "Nach Angaben des Statistischen Bundesamts gingen die Bestellungen im Automobilbau um 7,9 und im Maschinenbau um 8,6 Prozent zurück; ohne Großaufträge lag das Minus bei 5,9 Prozent, die Inlandsorders fielen um 10,5 Prozent, Auslandsaufträge stiegen um 2,1 Prozent. Das Bundeswirtschaftsministerium sieht bestenfalls eine moderate Erholung im vierten Quartal 2026.",
-          "einordnung": "Schwache Industrieproduktion dämpft Gewerbemieten an NRW-Standorten und stärkt zugleich die Argumentation für Wohnnutzung im Bestand — für die Mietrendite bleibt das der robustere Teil des Marktes.",
+          "titel": "🇫🇷 Frankreich — Le Figaro, 08.12.2026: „Une rupture pour l'Allemagne\"",
+          "aufmacher": "Le Figaro wertet die Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als Bruch — die Korrespondentin berichtet aus Magdeburg.",
+          "fakten": "Der Artikel (erschienen 12:40 Uhr, aktualisiert 19:49 Uhr) betont, dass erstmals seit 1945 eine als rechtsextrem eingestufte Partei ein Bundesland regiert; in der Rubrik International steht das Thema oben. Für französische Leser ist vor allem die Frage zentral, was das für die Stabilität der Berliner Koalition und die deutsche Europapolitik bedeutet.",
+          "einordnung": "Frankreichs bürgerliche Presse liest den Vorgang als Zäsur, nicht als Regionalposse — bei deutsch-französischen Projekten läuft das Thema politisch mit.",
           "quellen": [
-            {"name": "Le Figaro, 07.12.2026 (Original: „Allemagne : baisse surprise de 3,1 % des commandes industrielles en octobre“)", "url": "https://www.lefigaro.fr/flash-eco/allemagne-baisse-surprise-de-3-1-des-commandes-industrielles-en-octobre-20261207"}
+            {"name": "Le Figaro, 08.12.2026 (Original: „«Une rupture pour l'Allemagne» : en Saxe-Anhalt, Ulrich Siegmund de l'AfD élu ministre-président\")", "url": "https://www.lefigaro.fr/international/une-rupture-pour-l-allemagne-en-saxe-anhalt-ulrich-siegmund-de-l-afd-elu-ministre-president-20261208"}
           ]
         }
       ]
