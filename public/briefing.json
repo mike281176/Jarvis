@@ -1,14 +1,14 @@
 {
-  "datum": "Mittwoch, 09.12.2026",
+  "datum": "Donnerstag, 10.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "3,2 °C · Regen 100 % · UV 0,4",
-          "aufmacher": "🌧️ Dauerregen den ganzen Tag — Höchstwert 8,3 °C, Tiefstwert 2,9 °C.",
-          "fakten": "Aktuell 3,2 °C, Tageshöchstwert 8,3 °C, Tiefstwert 2,9 °C. Regenwahrscheinlichkeit 100 Prozent, UV-Index 0,35 — kein Sonnenschutz nötig.",
-          "einordnung": "Kein Solarertrag zu erwarten, abends kühlt es wieder auf knapp 3 °C ab. Bei Nässe plus Kälte laufen Heizung und Zirkulation länger — die braune Sicherung (Server und Zirkulation) im Auge behalten.",
+          "titel": "8,7 °C · Regen 100 % · UV 0,2",
+          "aufmacher": "🌦️ Niesel den ganzen Tag — Höchstwert 10,9 °C, Tiefstwert 7,6 °C.",
+          "fakten": "Aktuell 8,7 °C, Tageshöchstwert 10,9 °C, Tiefstwert 7,6 °C. Regenwahrscheinlichkeit 100 Prozent, UV-Index 0,2 — kein Sonnenschutz nötig.",
+          "einordnung": "Kein nennenswerter Solarertrag zu erwarten. Bei Dauerfeuchte und 8 °C laufen Heizung und Zirkulation länger — die braune Sicherung (Server und Zirkulation) bleibt im Auge zu behalten.",
           "quellen": [
             {"name": "Open-Meteo, Troisdorf (50.816/7.15)", "url": "https://open-meteo.com/"}
           ]
@@ -19,29 +19,15 @@
       "titel": "📅 Termine",
       "artikel": [
         {
-          "titel": "09.12.2026 09:00 · Quixx-Meeting (Mittwoch)",
-          "aufmacher": "Heute Vormittag, 9 Uhr.",
+          "titel": "10.12.2026 · Patrick Salman hat Geburtstag",
+          "aufmacher": "Ganztägiger Termin heute.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
         },
         {
-          "titel": "09.12.2026 19:00 · immocation-Webinar: Welche Immobilienstrategie passt zu dir? (Mittwoch)",
-          "aufmacher": "Heute Abend, 19 Uhr.",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "10.12.2026 00:00 · Patrick Salman hat Geburtstag (Donnerstag)",
-          "aufmacher": "Ganztägiger Termin am Donnerstag.",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "10.12.2026 14:00 · Shelly + Home Assistant Live-Webinar (Donnerstag)",
-          "aufmacher": "Donnerstagnachmittag, 14 Uhr.",
+          "titel": "10.12.2026 14:00 · Shelly + Home Assistant Live-Webinar",
+          "aufmacher": "Heute Nachmittag, 14 Uhr.",
           "fakten": "",
           "einordnung": "",
           "quellen": []
@@ -52,13 +38,23 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Rhein-Sieg-Kreis gewinnt in Münster: Land muss Teilhabekosten neu regeln",
-          "aufmacher": "Der Verfassungsgerichtshof NRW hat der Kommunalverfassungsbeschwerde des Rhein-Sieg-Kreises gegen das Landesausführungsgesetz zum Bundesteilhabegesetz stattgegeben — das Land muss bis 30. Juni 2028 eine verfassungsgemäße Finanzgrundlage schaffen.",
-          "fakten": "Geklagt hatten 2019 der Kreis gemeinsam mit den Landschaftsverbänden Rheinland und Westfalen-Lippe, dem Ennepe-Ruhr-Kreis, Dortmund und Essen: Das Land habe Aufgaben übertragen, ohne die Kostenfolgen zu beziffern — ein Verstoß gegen das Konnexitätsprinzip („Wer bestellt, bezahlt\"). Die Mehrbelastung aus dem Gesetz beziffert der Kreis für 2020 bis 2026 auf rund 35,6 Millionen Euro; die Landschaftsumlage stieg 2019 bis 2026 um über 72 Millionen Euro. Landrat Sebastian Schuster spricht von einem „wichtigen und klaren Signal an das Land\", warnt aber: kurzfristig helfe das Urteil finanziell nicht.",
-          "einordnung": "Die Kosten laufen über die Kreisumlage in die Haushalte der kreisangehörigen Städte — auch Troisdorf, das für 2026/2027 bereits eine Haushaltssperre verhängt hat. Ein Belastungsausgleich des Landes würde den kommunalen Etat spürbar entlasten.",
+          "titel": "Troisdorfer Rat lehnt Alkoholverbot erneut ab — Bürgerbegehren läuft weiter",
+          "aufmacher": "Der Troisdorfer Stadtrat hat am Dienstagabend die geplante Alkoholverbots-Verordnung für die Innenstadt abgelehnt — zum zweiten Mal nach Mai 2026.",
+          "fakten": "Vorgesehen war ein zunächst auf 2027 befristetes Verbot, täglich 7 bis 20 Uhr in festgelegten Teilen der Innenstadt; Außengastronomie und genehmigte Veranstaltungen wären ausgenommen gewesen. Die Verwaltung hatte für Januar bis August 2026 insgesamt 92 Fälle dokumentiert, in denen Personen oder Gruppen mit Alkohol in der Innenstadt angetroffen wurden — in 7 Fällen wurde ein Gruppentrinkgelage aufgelöst, in 85 blieb es bei präventiven Gesprächen. Bürgermeister Biber verwies auf die Möglichkeit von Bußgeldern bis 1.000 Euro. Parallel sammelt ein Bürgerbegehren weiter: Der WDR nennt als Ziel 3.565 gültige Unterschriften, bis zur Sitzung waren nach seiner Berichterstattung knapp 2.300 zusammen. Wird die Zahl erreicht und lehnt der Rat im März 2027 ein drittes Mal ab, könnte ein Bürgerentscheid folgen.",
+          "einordnung": "Rechtlich bleibt alles beim Alten — Ordnungsamt und Polizei können weiter einschreiten, nur das pauschale Verbot fehlt. Politisch brisant ist der Zeitpunkt: Die Stadt steht unter Haushaltssperre, und ein Bürgerentscheid wäre eine zusätzliche Ausgabe. Für City-Lagen geht es um dieselbe Frage wie immer — Aufenthaltsqualität im öffentlichen Raum.",
           "quellen": [
-            {"name": "Rhein-Sieg-Kreis / treffpunkt-troisdorf, 08.12.2026", "url": "https://treffpunkt-troisdorf.de/bundesteilhabegesetzes/"},
-            {"name": "AusBadHonnef, 08.12.2026", "url": "https://ausbadhonnef.de/2026/12/08/finanzierung-des-bundesteilhabegesetzes-kommunalverfassungsbeschwerde-des-rhein-sieg-kreises-zeigt-erfolg/"}
+            {"name": "Troisdorf Lokal, 09.12.2026", "url": "https://troisdorf-lokal.de/alkoholverbot-troisdorf-rat-abgelehnt-dezember-2026/"},
+            {"name": "WDR, 08.12.2026", "url": "https://www1.wdr.de/nrw/rheinland/rhein-sieg-kreis/alkoholverbot-troisdorf-stadtrat-buergerbegehren-100.html"}
+          ]
+        },
+        {
+          "titel": "Bus-Kürzungen im Kreis: Entscheidung am 14. Dezember über die Linien 501 und 506",
+          "aufmacher": "Der Rhein-Sieg-Kreis will rund 535.000 Fahrplankilometer pro Jahr einsparen — zwei Troisdorfer Linien stehen ausdrücklich in der Beschlussvorlage, der Kreistag entscheidet am Montag.",
+          "fakten": "Die Vorlage V/4932/26/1 nennt eine mögliche Entlastung von etwa 2,1 bis 2,6 Millionen Euro jährlich; der Kreis räumt ein, dass eine belastbare Summe erst nach Umlauf- und Dienstplanung feststeht. Auf der Linie 501 sollen schwach ausgelastete Verstärkerfahrten entfallen, der reguläre Takt bleibt (morgens mindestens alle 10, nachmittags alle 20 Minuten). Auf der Linie 506 soll in Schulferien montags bis freitags durchgehend ein 20-Minuten-Takt gelten, an Schultagen wird der 10-Minuten-Takt stärker auf Spitzenzeiten und den Abschnitt Troisdorf–Sieglar begrenzt. Die Linie 508 wird im Bereich Sankt Augustin-Menden über die verlängerte Marktstraße geführt. Der Kreisausschuss berät heute, der Kreistag beschließt am 14. Dezember 2026 um 16 Uhr im Kreishaus Siegburg; Umsetzung frühestens 2027.",
+          "einordnung": "Betroffen sind zuerst Haushalte ohne Auto in Sieglar, Friedrich-Wilhelms-Hütte und Altenrath. Für die Vermietung im Bestand zählt die Anbindung als Lagefaktor — wer 2027 neu vermietet, sollte den dann gültigen Fahrplan kennen. Die regulären Änderungen zum 13. Dezember (Fahrplanwechsel, Baustelle Schmelzer Weg, Melanbogenbrücke) sind davon unabhängig und gelten bereits.",
+          "quellen": [
+            {"name": "Beschlussvorlage V/4932/26/1, Rhein-Sieg-Kreis", "url": "https://sessionnet.owl-it.de/rhein-sieg-kreis/BI/vo0050.asp?__kvonr=2004142003&smcspf=4"},
+            {"name": "Troisdorf Lokal, 08.12.2026", "url": "https://troisdorf-lokal.de/rsvg-kuerzungen-troisdorf-linien-501-506-2027/"}
           ]
         }
       ]
@@ -67,14 +63,21 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauwirtschaft glaubt nicht an den Bau-Turbo: nur 8,8 Prozent erwarten 2027 Besserung",
-          "aufmacher": "33,1 Prozent der Baufirmen rechnen für 2027 mit einer schlechteren Lage, nur 8,8 Prozent mit einer besseren — die versprochene Beschleunigung kommt am Markt bislang nicht an.",
-          "fakten": "Laut Ifo-Umfrage (veröffentlicht 08.12.) erwarten im Bauhauptgewerbe 58,2 Prozent keine Veränderung. Ifo-Experte Klaus Wohlrabe: „Die konjunkturelle Erholung hat bislang keine breite Aufbruchstimmung ausgelöst\", und die angekündigte Beschleunigung der Bautätigkeit spiegele sich „bisher kaum in den Erwartungen der Bauunternehmen\". Parallel bleiben die Finanzierungskosten hoch: Interhyp nennt 4,22 Prozent für zehnjährige Darlehen (Stand 07.12.), Dr. Klein 4,05 bis 4,56 Prozent je nach Zinsbindung.",
-          "einordnung": "Für MFH-Käufe heißt das: Bestand mit vorhandener Finanzierung bleibt klar attraktiver als Neubau — bei über 4 Prozent Zins muss der Faktor stimmen, sonst frisst die Annuität den Cashflow. Refinanzierung nach Sanierung bleibt der Hebel, nicht die Marge beim Einkauf.",
+          "titel": "Fremdkapital kostet 4,9 Prozent, Spitzenrendite liegt bei 5,3 — der Hebel trägt kaum noch",
+          "aufmacher": "AEW rechnet trotzdem für über 95 Prozent der europäischen Märkte 2027 mit positiven Gesamtrenditen — aber der Kredithebel ist von 3,9 auf 4,9 Prozent verteuert und frisst den Vorteil.",
+          "fakten": "Die gesamten Fremdkapitalkosten lagen im Oktober 2026 bei 4,9 Prozent pro Jahr, vier Quartale zuvor bei 3,9 Prozent; die Spitzenrenditen in der Kern-Eurozone erreichten gleichzeitig 5,3 Prozent. Neue Kredite für Spitzenimmobilien rentieren sich damit kaum noch, AEW erwartet, dass Anleger den Fremdkapitaleinsatz überdenken und laufende Finanzierungen neu verhandeln. Für Deutschland prognostiziert AEW bis 2031 eine Gesamtrendite von 7,4 Prozent pro Jahr, für europäische Spitzenwohnimmobilien 8,8 Prozent, getragen von 3,1 Prozent jährlichem Mietwachstum im Spitzensegment. Die Kreditfinanzierungslücke der kommenden drei Jahre ist europaweit von 90 auf 45 Milliarden Euro gefallen — in Deutschland liegt sie mit 14 Milliarden Euro weiterhin am höchsten in Europa.",
+          "einordnung": "Das ist die Rechnung hinter dem Hebel-Modell: Solange der Kredit 4,9 Prozent kostet und die Immobilie 5,3 abwirft, bleibt 0,4 Punkte vor Kosten, Risiko und Tilgung. Der Gewinn liegt 2027 nicht im Leverage, sondern im Einkaufspreis — und in der Refinanzierung, sobald die Zinsen drehen.",
           "quellen": [
-            {"name": "Baustoffmarkt, 08.12.2026", "url": "https://www.baustoffmarkt-online.de/bauunternehmen-blicken-verhalten-ins-neue-jahr-08122026"},
-            {"name": "Milano Finanza / MF Newswires (Ifo-Umfrage), 08.12.2026", "url": "https://www.milanofinanza.it/mfnewswires/germania-imprese-guardano-al-2027-con-scarsa-fiducia-ifo-202612080956010246"},
-            {"name": "Interhyp Bauzinsen, Stand 07.12.2026", "url": "https://www.interhyp.de/zinsen/"}
+            {"name": "AEW-Immobilienprognose 2027, zitiert nach Cash.", "url": "https://www.cash-online.de/a/aew-ausblick-2027-immobilienrenditen-trotz-hoeherer-finanzierungskosten-positiv-733096/"}
+          ]
+        },
+        {
+          "titel": "DWS sieht die Preiskorrektur vor dem Ende — Chancen bei kleinen Wohnungen",
+          "aufmacher": "Die Deutsche Asset Management Real Estate hält den Großteil der Preisanpassungen bis Jahresende für abgeschlossen und sieht 2027 erste Erholung — beim Wohnen vor allem in kleinen Einheiten.",
+          "fakten": "2026 war dem Report zufolge ein schwieriges Jahr mit einer zweiten, ungewöhnlich starken Korrekturwelle; höhere Zinsen und neue Volatilität belasteten die Liquidität, während hohe Baukosten das Neubauangebot klein halten. Den Wendepunkt sieht DAM im Verlauf der Jahre bis 2028, gestützt auf staatliche Investitionen, Reformen und eine Industrieerholung — nach rund einem Prozent Wachstum 2026 erwartet sie 1,7 Prozent für 2028. Beim Wohnen favorisiert der Report kleine Wohneinheiten, Micro-Living, studentisches und bezahlbares Wohnen an gut angebundenen Pendlerstandorten sowie modulares Bauen; bei Logistik sieht DAM den stärksten Sektor, bei Büroflächen eine wachsende Schere zwischen Top-Lagen und Bestand.",
+          "einordnung": "Pendlerstandorte mit kleinen Einheiten — das ist genau das Troisdorf-Sieglar-Profil, nicht das Innenstadt-Luxussegment. Wenn die Korrektur wirklich ausläuft, ist 2027 das Jahr, in dem der Einkauf noch günstig ist und die Miete schon steigt. Aber: Der Report kommt von einem Asset Manager, der selbst kaufen will.",
+          "quellen": [
+            {"name": "DAM/DWS Real Estate Strategic Outlook Deutschland, zitiert nach Cash.", "url": "https://www.cash-online.de/a/deutscher-immobilienmarkt-deutsche-asset-management-sieht-preiskorrektur-vor-dem-ende-733083/"}
           ]
         }
       ]
@@ -83,52 +86,12 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB vor der dritten Erhöhung 2026: Ökonomen einstimmig bei 2,75 Prozent",
-          "aufmacher": "Am 17. Dezember dürfte der EZB-Rat den Einlagensatz um 0,25 Punkte auf 2,75 Prozent anheben — obwohl die Inflation in Deutschland auf 2,6 Prozent gefallen ist.",
-          "fakten": "In einer Reuters-Umfrage erwarten alle befragten Ökonomen den Schritt auf 2,75 Prozent. Der Einlagesatz liegt seit dem 16. September bei 2,50 Prozent, der Hauptrefinanzierungssatz bei 2,65 Prozent. Die deutsche Inflationsrate sank im November vorläufig auf 2,6 Prozent (Oktober: 2,8 Prozent), der HVPI liegt bei 2,7 Prozent; die Kernrate ohne Energie und Nahrung zieht dagegen an.",
-          "einordnung": "Steigende Zinsen stützen Tagesgeld, verteuern aber jede Anschlussfinanzierung — wer 2027 prolongiert, prüft das Fenster besser vor dem 17. Dezember als danach.",
+          "titel": "Fed erhöht auf 4,00 bis 4,25 Prozent — gegen Trump, wegen 3,8 Prozent Inflation",
+          "aufmacher": "Die US-Notenbank hat den Leitzins um einen Viertelpunkt angehoben und damit zum zweiten Mal in dieser Amtszeit gegen den ausdrücklichen Willen des Präsidenten gehandelt.",
+          "fakten": "Die Fed hebt den Satz auf eine Spanne von 4,00 bis 4,25 Prozent; das entscheidende Gremium mit 19 Mitgliedern stimmte einstimmig. Die US-Inflationsrate liegt bei 3,8 Prozent, das Ziel bei 2 Prozent — Treiber sind Importzölle und der Iran-Krieg. Trump hatte diese Woche per Mail an die Gremiumsmitglieder versucht, Einfluss zu nehmen, und schrieb: \"Die USA sollten die niedrigsten Zinsen aller Länder zahlen.\" Notenbankchef Kevin Warsh, seit Mai im Amt, sagte, Inflationsbekämpfung habe Priorität, und verteidigte die Unabhängigkeit des Hauses — \"unabhängig heißt nicht isoliert\". Mehrere Prognosen sehen den Satz Ende 2027 bei rund 4,6 Prozent.",
+          "einordnung": "Ein höherer US-Zins zieht Kapital an und stützt den Dollar, was europäische Anleihen und damit den Bauzins tendenziell nach oben drückt. Für das Depot heißt es: kurze Duration, keine Wette auf schnelle Zinssenkungen. Für Immobilienfinanzierung gilt dasselbe wie gestern — das Fenster vor dem 17. Dezember ist das günstigere.",
           "quellen": [
-            {"name": "cash-online (Reuters-Umfrage), 07.12.2026", "url": "https://www.cash-online.de/a/nach-der-zinspause-im-oktober-oekonomen-erwarten-hoehere-ezb-zinsen-732650/"},
-            {"name": "Destatis, Inflationsrate November 2026", "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html"},
-            {"name": "Bundesbank, Harmonisierter Verbraucherpreisindex November 2026", "url": "https://www.bundesbank.de/en/statistics/economic-activity-and-prices/harmonised-consumer-prices/harmonised-index-of-consumer-prices-932146"}
-          ]
-        }
-      ]
-    },
-    {
-      "titel": "IT/Server",
-      "artikel": [
-        {
-          "titel": "Bosch-Integration v0.12.52: Thermostat-Wortwahl, Testbuttons, Batteriefix",
-          "aufmacher": "Die Bosch-Smart-Home-Integration springt von v0.12.50 auf v0.12.52 — die Heizkörperthermostate zeigen den Regelalgorithmus jetzt mit den Bezeichnungen aus der Bosch-App.",
-          "fakten": "Neu in v0.12.52 (veröffentlicht 08.12.2026): Die Auswahl heißt „Standard / Optimiert\" statt „Internal / Custom\" — die Optionswerte bleiben gleich, bestehende Automationen laufen weiter. Enthalten sind außerdem die Diagnose-Testbuttons, eine Korrektur der Batteriestandsanzeige und die Bibliothek boschshcpy 0.6.27. Auto-Update ist bei dieser Integration aus, die Installation muss also von Hand angestoßen werden.",
-          "einordnung": "Kosmetik plus zwei Fehlerbehebungen — unkritisch, betrifft nur die Thermostate im Wohnbereich.",
-          "quellen": [
-            {"name": "GitHub-Release tschamm/boschshc-hass v0.12.52", "url": "https://github.com/tschamm/boschshc-hass/releases/tag/v0.12.52"}
-          ]
-        },
-        {
-          "titel": "HA-MCP-Server: Dev-Kanal zieht von dev3958 auf dev3965",
-          "aufmacher": "Der Home-Assistant-MCP-Server hat im Dev-Kanal sieben Builds aufgeholt (9.5.0.dev3958 → 9.5.0.dev3965); Release-Notes gibt es für Dev-Builds nicht.",
-          "fakten": "Auto-Update ist für dieses Add-on aktiv, der Sprung läuft also ohne Zutun. Alles andere ist aktuell: Home Assistant Core, OS und Supervisor melden keinen Handlungsbedarf, ebenso Zigbee2MQTT, Music Assistant, Frigate, HACS sowie die Shelly- und UniFi-Firmware. Der eine gestoppte Container in Portainer ist der abgeschlossene Firecrawl-DB-Init-Job (Exit 0, seit zwei Monaten beendet) — kein Fehler.",
-          "einordnung": "Kein Eingriff nötig; der MCP-Server ist die Brücke, über die ich Home Assistant steuere — nach dem Auto-Update kurz prüfen, ob die HAOS-Tools noch antworten.",
-          "quellen": [
-            {"name": "Home Assistant Update-Entitäten (eigene Instanz, 09.12.2026)", "url": "http://192.168.1.91:8123"}
-          ]
-        }
-      ]
-    },
-    {
-      "titel": "Haushaltsroboter",
-      "artikel": [
-        {
-          "titel": "Memo faltet 1.860 Wäschestücke in 20 Haushalten — zu 99,8 Prozent ohne Fernsteuerung",
-          "aufmacher": "Sunday Robotics hat die ersten Felddaten seines Heimroboters Memo veröffentlicht: In 20 echten Wohnungen lief er 99,8 Prozent der Einsatzzeit ohne menschlichen Teleoperator.",
-          "fakten": "Über mehrere Wochen erledigte Memo 1.860 Kleidungsstücke in 121 Falt-Missionen — mit einem einzigen ACT-2-Modell, ohne Nachtraining pro Haushalt und ohne einen einzigen Hardware-Ausfall. Die 0,2 Prozent Fernsteuerung dauerten im Schnitt unter drei Minuten. Nach der Ankunft faltet der Roboter binnen 20 Minuten nach den Vorlieben der Familie, Verbesserungen kommen über OTA-Updates. Preis: nicht veröffentlicht — Memo ist weiterhin nicht käuflich, Bewerbungen für das Beta-Programm sind offen.",
-          "einordnung": "Erste belastbare Autonomie-Kennzahl aus echten Haushalten — und sie zeigt die realistische Reihenfolge: Einzelaufgaben wie Wäsche laufen autonom, der Alleskönner bleibt Zukunft. Ohne Verkaufspreis und Liefertermin ist Memo keine Kaufoption, sondern ein Datenpunkt.",
-          "quellen": [
-            {"name": "Sunday Robotics, 03.12.2026", "url": "https://www.sunday.ai/blog/beta"},
-            {"name": "Humanoids Daily, 08.12.2026", "url": "https://www.humanoidsdaily.com/news/weekly-newsletter-sunday-memo-tesla-optimus-december-8"}
+            {"name": "NOS, 09.12.2026", "url": "https://nos.nl/artikel/2643113-fed-verhoogt-rente-opnieuw-tegen-wens-van-president-trump-in"}
           ]
         }
       ]
@@ -137,22 +100,13 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Black Forest Labs veröffentlicht FLUNG 8B — das erste Sprachmodell aus Freiburg",
-          "aufmacher": "Die FLUX-Entwickler aus Freiburg haben am 3./4. Dezember mit FLUNG 8B ihr erstes Sprachmodell veröffentlicht — Text wird darin wie ein Bild in Blöcken entrauscht, nicht Wort für Wort geschrieben.",
-          "fakten": "FLUNG 8B hat 7,9 Milliarden Parameter (9,0 Milliarden inklusive Embeddings), wurde auf rund einer Billion Tokens aus ausschließlich offenen Datensätzen trainiert und erzeugt 4,8 Token pro Vorwärtsschritt (bis 6,5 mit frühem Stopp) — das senkt die Zahl der Durchläufe gegenüber dem Lehrermodell um bis zu Faktor 13, und das Modell läuft auf einer GPU. Die Gewichte sind offen, aber unter CC BY-NC 4.0 und ausdrücklich als Forschungsobjekt deklariert, nicht für kommerziellen Betrieb. Auf Mathematik und Code liegt es auf Niveau offener Diffusions-Sprachmodelle, bleibt aber hinter autoregressiven Referenzen wie OLMo 3 7B zurück.",
-          "einordnung": "Damit besetzt ein deutsches Haus neben Bild auch Text — für lokale Modelle interessant, für Quixx24 aber gesperrt: Die NC-Lizenz schließt den geschäftlichen Einsatz aus.",
+          "titel": "Aleph Alpha öffnet Bienenelfe 1.1 über die europäische API-Plattform Opper",
+          "aufmacher": "Seit dem 7. Dezember ist Aleph Alphas offenes Modell Bienenelfe 1.1 für jeden Entwickler in Europa mit einem einzigen API-Schlüssel erreichbar — ohne eigene GPU-Infrastruktur.",
+          "fakten": "Bienenelfe 1.1 erschien am 23. November 2026, die Gewichte stehen unter Apache 2.0, das Modell hat 75 Milliarden Parameter und braucht nach Herstellerangaben 3,4-mal weniger GPU-Zeit pro Aufgabe als Bienenelfe 1. Bisher war eine gehostete API nur für Aleph-Alpha-Kunden zugänglich; über Opper genügt eine Zeile Code zum Wechsel. Der Weg ist durchgehend europäisch: Oppers Gateway steht in Stockholm, das Modell wird von Aleph Alphas Infrastruktur in Deutschland ausgeliefert. Eine Woche ist der Zugang kostenlos, danach gelten die Standardpreise. Aleph Alpha beschäftigt rund 200 Mitarbeiter an vier deutschen Standorten; Opper bietet über 700 Modelle von mehr als 70 Anbietern und ist ISO-27001-zertifiziert.",
+          "einordnung": "Für DSGVO-kritische Auswertungen — Paperless-Dokumente, Mietverträge, Behördenpost — ist das der erste praktikable Weg, ein deutsches Modell ohne Datenabfluss in die USA zu testen. Ilhan Scheer bringt den Kostenabstand auf den Punkt: \"Für jeden 100 Euro, die ein US-Labor für ein Modell ausgibt, geben wir einen aus.\" Ob die Qualität für deutsche Sachtexte reicht, ist selbst zu prüfen — eine Woche Test kostet nichts.",
           "quellen": [
-            {"name": "Black Forest Labs, FLUNG-Forschung", "url": "https://bfl.ai/research/flung"},
-            {"name": "Hugging Face, black-forest-labs/flung-8b", "url": "https://huggingface.co/black-forest-labs/flung-8b"}
-          ]
-        },
-        {
-          "titel": "Zusatz (the-decoder): Googles Nano Banana 3 zerlegt Bilder in Ebenen",
-          "aufmacher": "Google hat am 8. Dezember Nano Banana 3 veröffentlicht — das Bildmodell gibt fertige Motive in bis zu sechs Ebenen und als bearbeitbare SVG-Datei aus.",
-          "fakten": "Dazu kommen native Transparenz und Auflösungen bis 8K. Das Modell startet weltweit in allen Google-Diensten sowie in Adobe Firefly, Figma Weave und weiteren Bild-Werkzeugen; die Preise bleiben unverändert. Kein europäisches Haus, aber für Bildarbeit derzeit das relevanteste Update.",
-          "einordnung": "Für die Quixx24-Motive ist die Ebenen-Trennung der eigentliche Gewinn: Kabine und Hintergrund lassen sich getrennt nachbearbeiten, statt ein Composite neu zu rendern.",
-          "quellen": [
-            {"name": "the-decoder, 08.12.2026", "url": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"}
+            {"name": "Aleph Alpha, 07.12.2026", "url": "https://aleph-alpha.com/en/news/aleph-alpha-x-opper/"},
+            {"name": "Opper, Anbieterprofil Aleph Alpha", "url": "https://opper.ai/provider/alephalpha"}
           ]
         }
       ]
@@ -161,30 +115,30 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Milano Finanza, 08.12.2026: Dunkelflaute macht Deutschland zum teuersten Strommarkt",
-          "aufmacher": "Italiens Wirtschaftspresse rechnet vor, dass die deutsche Stromrechnung derzeit über der italienischen liegt — wegen Wind- und Sonnenflaute plus Gaskraftwerken.",
-          "fakten": "Am 3. Dezember sprang der deutsche Day-ahead-Preis auf 558,05 Euro je Megawattstunde, 135 Prozent über dem Vortag; Frankreich lag bei 368,28, Italien bei 319,89 Euro. Im Schnitt des 3. bis 7. Dezember zahlte Deutschland 387 Euro, Frankreich 318, Italien 273 Euro je MWh. Als Ursache nennt die Zeitung fehlenden Wind und Sonne, teure Gas- und Kohlekraft plus CO2-Kosten; in Frankreich zusätzlich Wassermangel. Enel-Chef Flavio Cattaneo fordert mehr Erneuerbare, schnellere Genehmigungen und Speicher.",
-          "einordnung": "Genau das Szenario, das deine Wärmepumpen- und PV-Planung adressiert: Bei Dunkelflaute zahlt man den Strom, den man selbst nicht speichern kann — Batterie plus steuerbare Lasten sind die Versicherung.",
+          "titel": "🇮🇹 Italien — Milano Finanza, 08.12.2026: „Deutsche Industrie bricht ein, Auto minus 12,3 Prozent\"",
+          "aufmacher": "Italiens Wirtschaftspresse liest die Oktober-Zahlen als Wendepunkt: Die deutsche Industrieproduktion fiel um 2,8 Prozent — der stärkste Rückgang seit zweieinhalb Jahren und schlechter als alle 27 von Bloomberg befragten Ökonomen erwartet hatten.",
+          "fakten": "Der Automobilsektor brach um 12,3 Prozent ein, Maschinen und Anlagen um 8,6, Pharmazeutika um 12,4 und elektrische Ausrüstungen um 10,8 Prozent. Das Bundeswirtschaftsministerium erklärte, eine breite Erholung im Schlussquartal sei \"nicht mehr wahrscheinlich\". Als Antwort hat Mercedes-Benz mit den Arbeitnehmervertretern vereinbart, die 35-Stunden-Woche zugunsten von 2,5 zusätzlichen Wochenstunden ohne Lohnausgleich aufzugeben, um alle deutschen Standorte zu halten; Ford schließt dagegen sein Werk in Köln.",
+          "einordnung": "Für Deutschland heißt das: Die Industrie trägt die Erholung nicht, auf die die Bundesbank hofft — und die Autozuliefererkette im Rhein-Sieg-Kreis hängt direkt daran. Für Mike relevant als Mieterrisiko: Werksschließungen und Arbeitszeitmodelle ohne Lohnausgleich treffen zuerst die Mietzahlungsfähigkeit im Umland.",
           "quellen": [
-            {"name": "Milano Finanza, 08.12.2026 (Original: „Energia, cos'è il Dunkelflaute e perché fa diventare gli altri Paesi europei più cari dell'Italia\")", "url": "https://www.milanofinanza.it/news/energia-cos-e-il-dunkelflaute-e-perche-fa-diventare-gli-altri-paesi-europei-piu-cari-dell-italia-202612082136357819"}
+            {"name": "Milano Finanza, 08.12.2026", "url": "https://www.milanofinanza.it/news/a-sorpresa-la-produzione-industriale-tedesca-crolla-2-8-a-ottobre-le-due-ragioni-che-affossano-il-settore-202612080957184193"}
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — NOS, 08.12.2026: Merz nennt die Wahl einen „ingrijpend keerpunt\"",
-          "aufmacher": "Der niederländische Rundfunk sammelt die deutschen Reaktionen auf den ersten AfD-Ministerpräsidenten — Kanzler Merz spricht von einem tiefgreifenden Wendepunkt.",
-          "fakten": "Merz sagte, viele Menschen hätten Sorgen und Angst, „aber wir haben eine starke Demokratie — diese Demokratie ist nicht abgewählt\". Verteidigungsminister Pistorius nannte es „schrecklich, dass eine faschistoide Partei jetzt den Ministerpräsidenten stellen darf\"; CSU-Chef Markus Söder sprach von einem schwarzen Tag für Deutschland. NOS ordnet ein, dass die AfD in Sachsen-Anhalt wegen ihres völkischen Weltbilds als extremistisch gilt und im Programm unter anderem getrennten Unterricht für Kinder mit Behinderung vorsieht.",
-          "einordnung": "Der erste AfD-Regierungschef auf Landesebene ist Realität, und die Reaktionen fallen deutlich aus — die Außenwahrnehmung des Standorts Deutschland hat sich verschoben.",
+          "titel": "🇳🇱 Niederlande — NOS, 10.12.2026: „Deutschland bekommt ein neues Organspendegesetz\"",
+          "aufmacher": "Der Bundestag hat die Widerspruchslösung beschlossen: Jeder Erwachsene ist künftig standardmäßig Organspender, sofern er nicht widersprochen hat — Vorbild ist das niederländische Modell.",
+          "fakten": "Der Beschluss fiel mit 355 zu 211 Stimmen bei 14 Enthaltungen; weil es eine ethische Frage ist, war die Fraktionsdisziplin aufgehoben. Das System soll 2030 in Kraft treten. Gesundheitsminister Linnemann sagte im Bundestag, im Vorjahr seien 633 Menschen gestorben, während sie auf ein Organ warteten; rund 8.200 stehen auf der Warteliste, 2025 wurden nach dem Tod von 985 Menschen Organe entnommen. NOS weist allerdings darauf hin, dass die niederländische Regelung seit 2020 gilt und die dortige Transplantationsstiftung im September feststellte, dass sie nur wenig zusätzliche Spenden gebracht hat.",
+          "einordnung": "Ein deutsches Gesetzesprojekt mit zehn Jahren Vorlauf, das die Niederlande als Beweis für die eigene Skepsis anführen — für den Standort Deutschland ein Signal, wie zäh Gesundheitspolitik hier läuft. Persönlich relevant für Mike und Tanja: Ein Widerspruch muss aktiv hinterlegt werden, sonst gilt ab 2030 die Zustimmung als erteilt.",
           "quellen": [
-            {"name": "NOS, 08.12.2026 (Original: „Geschokte reacties in Duitsland met extreemrechts aan de macht in Saksen-Anhalt\")", "url": "https://nos.nl/artikel/2642934-geschokte-reacties-in-duitsland-met-extreemrechts-aan-de-macht-in-saksen-anhalt"}
+            {"name": "NOS, 10.12.2026 (Original: „Duitsland krijgt nieuwe donorwet: iedereen is donor, tenzij je bezwaar maakt\")", "url": "https://nos.nl/artikel/2643127-duitsland-krijgt-nieuwe-donorwet-iedereen-is-donor-tenzij-je-bezwaar-maakt"}
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — Le Figaro, 08.12.2026: „Une rupture pour l'Allemagne\"",
-          "aufmacher": "Le Figaro wertet die Wahl von Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als Bruch — die Korrespondentin berichtet aus Magdeburg.",
-          "fakten": "Der Artikel (erschienen 12:40 Uhr, aktualisiert 19:49 Uhr) betont, dass erstmals seit 1945 eine als rechtsextrem eingestufte Partei ein Bundesland regiert; in der Rubrik International steht das Thema oben. Für französische Leser ist vor allem die Frage zentral, was das für die Stabilität der Berliner Koalition und die deutsche Europapolitik bedeutet.",
-          "einordnung": "Frankreichs bürgerliche Presse liest den Vorgang als Zäsur, nicht als Regionalposse — bei deutsch-französischen Projekten läuft das Thema politisch mit.",
+          "titel": "🇫🇷 Frankreich — Le Figaro, 09.12.2026: „Deutsche Exporte brechen ein, Defizit mit China wächst\"",
+          "aufmacher": "Le Figaro liest die deutschen Oktober-Zahlen als Alarmsignal: Die Exporte fielen um 2,1 Prozent, und China dürfte 2026 erstmals mehr Werkzeugmaschinen nach Deutschland liefern als umgekehrt.",
+          "fakten": "Die Ausfuhren sanken saisonbereinigt auf 138,2 Milliarden Euro, während Analysten plus 0,3 Prozent erwartet hatten; die Einfuhren stiegen leicht auf 126,3 Milliarden Euro, der Handelsbilanzüberschuss schrumpfte von 15,4 auf 11,9 Milliarden Euro. Die Exporte nach China fielen um 3,0 Prozent auf 5,3 Milliarden Euro, die Importe aus China lagen bei 17,4 Milliarden Euro; von Januar bis Oktober summiert sich das deutsche Defizit im China-Handel auf 103,5 Milliarden Euro. Außenminister Wadephul nannte das Ungleichgewicht in Peking \"auf Dauer nicht tragfähig\".",
+          "einordnung": "Werkzeugmaschinen sind das Rückgrat des deutschen Mittelstands — desselben Mittelstands, der Mikes Wohnungen mietet und Quixx24 als Kundenumfeld prägt. Ein Defizit von über 100 Milliarden Euro in zehn Monaten ist kein Konjunkturdip, sondern eine Verschiebung der Industrielandkarte.",
           "quellen": [
-            {"name": "Le Figaro, 08.12.2026 (Original: „«Une rupture pour l'Allemagne» : en Saxe-Anhalt, Ulrich Siegmund de l'AfD élu ministre-président\")", "url": "https://www.lefigaro.fr/international/une-rupture-pour-l-allemagne-en-saxe-anhalt-ulrich-siegmund-de-l-afd-elu-ministre-president-20261208"}
+            {"name": "Le Figaro, 09.12.2026 (Original: „Allemagne: les exportations chutent en octobre, le déséquilibre commercial avec la Chine se creuse\")", "url": "https://www.lefigaro.fr/flash-eco/allemagne-les-exportations-chutent-en-octobre-le-desequilibre-commercial-avec-la-chine-se-creuse-20261209"}
           ]
         }
       ]
