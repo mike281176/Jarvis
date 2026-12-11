@@ -1,14 +1,14 @@
 {
-  "datum": "Donnerstag, 10.12.2026",
+  "datum": "Freitag, 11.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "8,7 °C · Regen 100 % · UV 0,2",
-          "aufmacher": "🌦️ Niesel den ganzen Tag — Höchstwert 10,9 °C, Tiefstwert 7,6 °C.",
-          "fakten": "Aktuell 8,7 °C, Tageshöchstwert 10,9 °C, Tiefstwert 7,6 °C. Regenwahrscheinlichkeit 100 Prozent, UV-Index 0,2 — kein Sonnenschutz nötig.",
-          "einordnung": "Kein nennenswerter Solarertrag zu erwarten. Bei Dauerfeuchte und 8 °C laufen Heizung und Zirkulation länger — die braune Sicherung (Server und Zirkulation) bleibt im Auge zu behalten.",
+          "titel": "4,2 °C · Regen 100 % · UV 1,2",
+          "aufmacher": "☀️ Klar, aber nass — aktuell 4,2 °C, Tageshöchstwert 8,3 °C, Tiefstwert 3,4 °C.",
+          "fakten": "Aktuell 4,2 °C, Höchstwert 8,3 °C, Tiefstwert 3,4 °C. Regenwahrscheinlichkeit 100 Prozent im Tagesverlauf, UV-Index 1,2.",
+          "einordnung": "Geringer Solarertrag, Wärmepumpe und Zirkulation laufen bei diesen Temperaturen länger — die braune Sicherung (Server und Zirkulation) bleibt im Blick.",
           "quellen": [
             {"name": "Open-Meteo, Troisdorf (50.816/7.15)", "url": "https://open-meteo.com/"}
           ]
@@ -16,45 +16,24 @@
       ]
     },
     {
-      "titel": "📅 Termine",
-      "artikel": [
-        {
-          "titel": "10.12.2026 · Patrick Salman hat Geburtstag",
-          "aufmacher": "Ganztägiger Termin heute.",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        },
-        {
-          "titel": "10.12.2026 14:00 · Shelly + Home Assistant Live-Webinar",
-          "aufmacher": "Heute Nachmittag, 14 Uhr.",
-          "fakten": "",
-          "einordnung": "",
-          "quellen": []
-        }
-      ]
-    },
-    {
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Troisdorfer Rat lehnt Alkoholverbot erneut ab — Bürgerbegehren läuft weiter",
-          "aufmacher": "Der Troisdorfer Stadtrat hat am Dienstagabend die geplante Alkoholverbots-Verordnung für die Innenstadt abgelehnt — zum zweiten Mal nach Mai 2026.",
-          "fakten": "Vorgesehen war ein zunächst auf 2027 befristetes Verbot, täglich 7 bis 20 Uhr in festgelegten Teilen der Innenstadt; Außengastronomie und genehmigte Veranstaltungen wären ausgenommen gewesen. Die Verwaltung hatte für Januar bis August 2026 insgesamt 92 Fälle dokumentiert, in denen Personen oder Gruppen mit Alkohol in der Innenstadt angetroffen wurden — in 7 Fällen wurde ein Gruppentrinkgelage aufgelöst, in 85 blieb es bei präventiven Gesprächen. Bürgermeister Biber verwies auf die Möglichkeit von Bußgeldern bis 1.000 Euro. Parallel sammelt ein Bürgerbegehren weiter: Der WDR nennt als Ziel 3.565 gültige Unterschriften, bis zur Sitzung waren nach seiner Berichterstattung knapp 2.300 zusammen. Wird die Zahl erreicht und lehnt der Rat im März 2027 ein drittes Mal ab, könnte ein Bürgerentscheid folgen.",
-          "einordnung": "Rechtlich bleibt alles beim Alten — Ordnungsamt und Polizei können weiter einschreiten, nur das pauschale Verbot fehlt. Politisch brisant ist der Zeitpunkt: Die Stadt steht unter Haushaltssperre, und ein Bürgerentscheid wäre eine zusätzliche Ausgabe. Für City-Lagen geht es um dieselbe Frage wie immer — Aufenthaltsqualität im öffentlichen Raum.",
+          "titel": "Troisdorfer Rat kippt die Steuererhöhungen — 40 Millionen Euro Loch bleiben",
+          "aufmacher": "Der Troisdorfer Stadtrat hat die für 2027 geplanten höheren Grund- und Gewerbesteuern am Dienstag abgelehnt; die Stadt bleibt auf einem Fehlbetrag von rund 40 Millionen Euro sitzen.",
+          "fakten": "Die Grundsteuer B bleibt bei 640 Punkten (die Verwaltung hatte 790 vorgeschlagen), die Gewerbesteuer bei 500 Punkten — ein Antrag auf 510 Punkte war zuvor mit 13 zu 12 Stimmen bei 24 Enthaltungen durchgegangen, der SPD-Antrag auf 525 scheiterte. In der Schlussabstimmung fiel die gesamte Satzung mit 23 zu 27 Stimmen durch. Die höhere Grundsteuer hätte nach Verwaltungsrechnung rund 4,1 Millionen Euro im Jahr gebracht. Ursache des Lochs sind eingebrochene Gewerbesteuereinnahmen: 2024 lagen die Vorauszahlungen bei 84 Millionen Euro, für 2027 stehen derzeit 58 Millionen in den Büchern, eingeplant waren knapp 90 Millionen. Die Haushaltssperre läuft seit Ende Oktober bis Ende 2027.",
+          "einordnung": "Für Mike als Vermieter in Troisdorf heißt das: 2027 bleibt der Hebesatz bei 640 Punkten, die Belastung steigt nicht. Rückwirkend zum 1. Januar kann der Rat die Sätze aber nur bis 30. Juni ändern, und Bürgermeister Biber will die Vorlage in jeder Sitzung erneut einbringen — nächste Sitzung am 2. März 2027. Das Thema kommt zurück.",
           "quellen": [
-            {"name": "Troisdorf Lokal, 09.12.2026", "url": "https://troisdorf-lokal.de/alkoholverbot-troisdorf-rat-abgelehnt-dezember-2026/"},
-            {"name": "WDR, 08.12.2026", "url": "https://www1.wdr.de/nrw/rheinland/rhein-sieg-kreis/alkoholverbot-troisdorf-stadtrat-buergerbegehren-100.html"}
+            {"name": "General-Anzeiger Bonn, 09.12.2026", "url": "https://ga.de/region/sieg-und-rhein/troisdorf/troisdorf-rat-lehnt-hoehere-grund-und-gewerbesteuer-ab_aid-159760351"}
           ]
         },
         {
-          "titel": "Bus-Kürzungen im Kreis: Entscheidung am 14. Dezember über die Linien 501 und 506",
-          "aufmacher": "Der Rhein-Sieg-Kreis will rund 535.000 Fahrplankilometer pro Jahr einsparen — zwei Troisdorfer Linien stehen ausdrücklich in der Beschlussvorlage, der Kreistag entscheidet am Montag.",
-          "fakten": "Die Vorlage V/4932/26/1 nennt eine mögliche Entlastung von etwa 2,1 bis 2,6 Millionen Euro jährlich; der Kreis räumt ein, dass eine belastbare Summe erst nach Umlauf- und Dienstplanung feststeht. Auf der Linie 501 sollen schwach ausgelastete Verstärkerfahrten entfallen, der reguläre Takt bleibt (morgens mindestens alle 10, nachmittags alle 20 Minuten). Auf der Linie 506 soll in Schulferien montags bis freitags durchgehend ein 20-Minuten-Takt gelten, an Schultagen wird der 10-Minuten-Takt stärker auf Spitzenzeiten und den Abschnitt Troisdorf–Sieglar begrenzt. Die Linie 508 wird im Bereich Sankt Augustin-Menden über die verlängerte Marktstraße geführt. Der Kreisausschuss berät heute, der Kreistag beschließt am 14. Dezember 2026 um 16 Uhr im Kreishaus Siegburg; Umsetzung frühestens 2027.",
-          "einordnung": "Betroffen sind zuerst Haushalte ohne Auto in Sieglar, Friedrich-Wilhelms-Hütte und Altenrath. Für die Vermietung im Bestand zählt die Anbindung als Lagefaktor — wer 2027 neu vermietet, sollte den dann gültigen Fahrplan kennen. Die regulären Änderungen zum 13. Dezember (Fahrplanwechsel, Baustelle Schmelzer Weg, Melanbogenbrücke) sind davon unabhängig und gelten bereits.",
+          "titel": "Fahrplanwechsel am Sonntag: Troisdorf hängt künftig direkt an Bonn-Beuel",
+          "aufmacher": "Mit dem Fahrplanwechsel am 13. Dezember bekommt Troisdorf eine direkte S-Bahn-Verbindung nach Bonn-Beuel — die Siegstrecke verliert dafür zwei Fahrten pro Stunde.",
+          "fakten": "Tagsüber fährt je eine S12 und eine S19 pro Stunde von Troisdorf nach Bonn-Beuel statt nach Hennef, mit Halten an den Zwischenstationen; auf der Siegstrecke bleiben dann vier statt bisher sechs S-Bahn-Fahrten pro Stunde Hennef–Köln. Abends und sonntags fährt die S19 stündlich nach Beuel, die RB27 ergänzt sie mit Halt an allen Stationen. Die RB27 hält zu den stärker nachgefragten Zeiten zusätzlich in Bonn-Vilich, dafür entfallen ihre Halte in Friedrich-Wilhelms-Hütte und Menden — beim RE8 entfallen diese beiden Halte ebenfalls. Der Betrieb auf dem neuen Abschnitt ist der Vorlauf für die spätere S13, in der Auskunft muss man deshalb nach S12 und S19 suchen.",
+          "einordnung": "Wer von Troisdorf nach Köln pendelt, hat künftig zwei Verbindungen pro Stunde weniger — Termine in Köln oder Bonn gegen die neue Auskunft prüfen, nicht gegen den alten Fahrplan im Kopf. Nebeneffekt für die Vermietung: Beuel und Vilich werden als Lagefaktor besser, Friedrich-Wilhelms-Hütte und Menden verlieren Halte.",
           "quellen": [
-            {"name": "Beschlussvorlage V/4932/26/1, Rhein-Sieg-Kreis", "url": "https://sessionnet.owl-it.de/rhein-sieg-kreis/BI/vo0050.asp?__kvonr=2004142003&smcspf=4"},
-            {"name": "Troisdorf Lokal, 08.12.2026", "url": "https://troisdorf-lokal.de/rsvg-kuerzungen-troisdorf-linien-501-506-2027/"}
+            {"name": "Rheinticker, 05.12.2026", "url": "https://rheinticker.de/2026/12/05/ab-13-dezember-neue-s-bahn-verbindungen-von-bonn-beuel-ueber-troisdorf-nach-koeln/"}
           ]
         }
       ]
@@ -63,21 +42,13 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Fremdkapital kostet 4,9 Prozent, Spitzenrendite liegt bei 5,3 — der Hebel trägt kaum noch",
-          "aufmacher": "AEW rechnet trotzdem für über 95 Prozent der europäischen Märkte 2027 mit positiven Gesamtrenditen — aber der Kredithebel ist von 3,9 auf 4,9 Prozent verteuert und frisst den Vorteil.",
-          "fakten": "Die gesamten Fremdkapitalkosten lagen im Oktober 2026 bei 4,9 Prozent pro Jahr, vier Quartale zuvor bei 3,9 Prozent; die Spitzenrenditen in der Kern-Eurozone erreichten gleichzeitig 5,3 Prozent. Neue Kredite für Spitzenimmobilien rentieren sich damit kaum noch, AEW erwartet, dass Anleger den Fremdkapitaleinsatz überdenken und laufende Finanzierungen neu verhandeln. Für Deutschland prognostiziert AEW bis 2031 eine Gesamtrendite von 7,4 Prozent pro Jahr, für europäische Spitzenwohnimmobilien 8,8 Prozent, getragen von 3,1 Prozent jährlichem Mietwachstum im Spitzensegment. Die Kreditfinanzierungslücke der kommenden drei Jahre ist europaweit von 90 auf 45 Milliarden Euro gefallen — in Deutschland liegt sie mit 14 Milliarden Euro weiterhin am höchsten in Europa.",
-          "einordnung": "Das ist die Rechnung hinter dem Hebel-Modell: Solange der Kredit 4,9 Prozent kostet und die Immobilie 5,3 abwirft, bleibt 0,4 Punkte vor Kosten, Risiko und Tilgung. Der Gewinn liegt 2027 nicht im Leverage, sondern im Einkaufspreis — und in der Refinanzierung, sobald die Zinsen drehen.",
+          "titel": "Bauzins 4,22 Prozent — und die EZB dürfte nächste Woche trotzdem erhöhen",
+          "aufmacher": "Zehnjährige Baufinanzierungen kosten aktuell 4,22 Prozent, obwohl die Inflation fällt — weil die Märkte den Zinsschritt der EZB am 17. Dezember längst eingepreist haben.",
+          "fakten": "Die Interhyp-Zinstabelle für den 4. bis 10. Dezember zeigt: 10 Jahre Bindung bei 80 Prozent Beleihung 4,07 Prozent effektiv, bei über 90 Prozent 4,37 Prozent, bei 20 Jahren 4,30 Prozent, bei 5 Jahren 4,13 Prozent. Für den Rest des Jahres rechnet der Großteil des Bankenpanels mit 4 bis 4,5 Prozent; mittelfristig erwarten 40 Prozent der Institute steigende Zinsen, je 30 Prozent gleichbleibende oder fallende. Dr. Klein nennt für den 11. Dezember Top-Zinsen zwischen 4,04 und 4,60 Prozent je nach Zinsbindung. Seit Juli 2026 geben die Immobilienpreise nach — vor allem bei Häusern sind Abschläge möglich, und die Energieeffizienz ist der stärkste Verhandlungshebel.",
+          "einordnung": "Bei maximalem Hebel, also nur Kaufnebenkosten aus Eigenkapital, kostet jedes Zehntelprozent direkt Cashflow: Zwischen 4,07 und 4,37 Prozent liegen 30 Basispunkte, das ist bei 500.000 Euro Darlehen rund 1.500 Euro Zins im Jahr. Das eigentliche Argument ist deshalb nicht der Zins, sondern der Preisverfall seit Juli — verhandeln statt auf fallende Zinsen warten.",
           "quellen": [
-            {"name": "AEW-Immobilienprognose 2027, zitiert nach Cash.", "url": "https://www.cash-online.de/a/aew-ausblick-2027-immobilienrenditen-trotz-hoeherer-finanzierungskosten-positiv-733096/"}
-          ]
-        },
-        {
-          "titel": "DWS sieht die Preiskorrektur vor dem Ende — Chancen bei kleinen Wohnungen",
-          "aufmacher": "Die Deutsche Asset Management Real Estate hält den Großteil der Preisanpassungen bis Jahresende für abgeschlossen und sieht 2027 erste Erholung — beim Wohnen vor allem in kleinen Einheiten.",
-          "fakten": "2026 war dem Report zufolge ein schwieriges Jahr mit einer zweiten, ungewöhnlich starken Korrekturwelle; höhere Zinsen und neue Volatilität belasteten die Liquidität, während hohe Baukosten das Neubauangebot klein halten. Den Wendepunkt sieht DAM im Verlauf der Jahre bis 2028, gestützt auf staatliche Investitionen, Reformen und eine Industrieerholung — nach rund einem Prozent Wachstum 2026 erwartet sie 1,7 Prozent für 2028. Beim Wohnen favorisiert der Report kleine Wohneinheiten, Micro-Living, studentisches und bezahlbares Wohnen an gut angebundenen Pendlerstandorten sowie modulares Bauen; bei Logistik sieht DAM den stärksten Sektor, bei Büroflächen eine wachsende Schere zwischen Top-Lagen und Bestand.",
-          "einordnung": "Pendlerstandorte mit kleinen Einheiten — das ist genau das Troisdorf-Sieglar-Profil, nicht das Innenstadt-Luxussegment. Wenn die Korrektur wirklich ausläuft, ist 2027 das Jahr, in dem der Einkauf noch günstig ist und die Miete schon steigt. Aber: Der Report kommt von einem Asset Manager, der selbst kaufen will.",
-          "quellen": [
-            {"name": "DAM/DWS Real Estate Strategic Outlook Deutschland, zitiert nach Cash.", "url": "https://www.cash-online.de/a/deutscher-immobilienmarkt-deutsche-asset-management-sieht-preiskorrektur-vor-dem-ende-733083/"}
+            {"name": "Interhyp, Zinstabelle 04.–10.12.2026", "url": "https://www.interhyp.de/zinsen/"},
+            {"name": "Dr. Klein, Stand 11.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
           ]
         }
       ]
@@ -86,12 +57,27 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "Fed erhöht auf 4,00 bis 4,25 Prozent — gegen Trump, wegen 3,8 Prozent Inflation",
-          "aufmacher": "Die US-Notenbank hat den Leitzins um einen Viertelpunkt angehoben und damit zum zweiten Mal in dieser Amtszeit gegen den ausdrücklichen Willen des Präsidenten gehandelt.",
-          "fakten": "Die Fed hebt den Satz auf eine Spanne von 4,00 bis 4,25 Prozent; das entscheidende Gremium mit 19 Mitgliedern stimmte einstimmig. Die US-Inflationsrate liegt bei 3,8 Prozent, das Ziel bei 2 Prozent — Treiber sind Importzölle und der Iran-Krieg. Trump hatte diese Woche per Mail an die Gremiumsmitglieder versucht, Einfluss zu nehmen, und schrieb: \"Die USA sollten die niedrigsten Zinsen aller Länder zahlen.\" Notenbankchef Kevin Warsh, seit Mai im Amt, sagte, Inflationsbekämpfung habe Priorität, und verteidigte die Unabhängigkeit des Hauses — \"unabhängig heißt nicht isoliert\". Mehrere Prognosen sehen den Satz Ende 2027 bei rund 4,6 Prozent.",
-          "einordnung": "Ein höherer US-Zins zieht Kapital an und stützt den Dollar, was europäische Anleihen und damit den Bauzins tendenziell nach oben drückt. Für das Depot heißt es: kurze Duration, keine Wette auf schnelle Zinssenkungen. Für Immobilienfinanzierung gilt dasselbe wie gestern — das Fenster vor dem 17. Dezember ist das günstigere.",
+          "titel": "Inflation fällt auf 2,6 Prozent — Energie bleibt der Preistreiber",
+          "aufmacher": "Die Teuerung in Deutschland ist im November auf 2,6 Prozent gefallen, den zweiten Monat in Folge.",
+          "fakten": "Nach 2,8 Prozent im Oktober und 3,3 Prozent im September bestätigte das Statistische Bundesamt die vorläufigen Zahlen; der Verbraucherpreisindex sank zum Vormonat um 0,5 Prozent, harmonisiert liegt die Jahresrate bei 2,7 Prozent. Energie verteuerte sich um 9,6 Prozent (Oktober 12,7, September 15,1), Kraftstoffe um 19,8 Prozent, leichtes Heizöl um 68,8 Prozent, Strom war dagegen 3,9 Prozent billiger. Nahrungsmittel stiegen nur um 0,8 Prozent, Eier um 15,5 Prozent, Gemüse um 8,9 Prozent, Molkereiprodukte und Butter fielen um 5,6 Prozent. Die Kerninflation ohne Nahrungsmittel und Energie liegt bei 2,2 Prozent.",
+          "einordnung": "2,2 Prozent Kernrate ist keine Entwarnung: Vor der EZB-Sitzung am 17. Dezember erwarten alle 71 befragten Ökonomen den Schritt auf 2,75 Prozent Einlagesatz. Solange die Kernrate über dem Ziel liegt, bleibt der Bauzins oben — Zinsbindung früh sichern statt auf Entspannung spekulieren. Für die Nebenkosten im Bestand ist der Heizöl-Wert von plus 68,8 Prozent der Posten, der 2027 die Abrechnungen treibt.",
           "quellen": [
-            {"name": "NOS, 09.12.2026", "url": "https://nos.nl/artikel/2643113-fed-verhoogt-rente-opnieuw-tegen-wens-van-president-trump-in"}
+            {"name": "Statistisches Bundesamt, Pressemitteilung 429/2026", "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html"},
+            {"name": "aktiencheck.de, Ökonomen-Umfrage zur EZB", "url": "https://aktiencheck.de/artikel/ezb-zinsentscheid-71-von-71-oekonomen-erwarten-275-prozent-46-sehen-darin-den"}
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "IT / Server",
+      "artikel": [
+        {
+          "titel": "Paperless-ngx 3.6.0 bringt OCR-Vorlagen",
+          "aufmacher": "Paperless-ngx ist in der Nacht von 3.5.1 auf 3.6.0 gesprungen — die wichtigste Neuerung sind eigene OCR-Vorlagen.",
+          "fakten": "Neu sind OCR-Templates für eigene Erkennungsregeln je Dokumenttyp, die Option PAPERLESS_COOKIE_SECURE (Session-, CSRF- und Sprach-Cookies nur noch über HTTPS), eine überarbeitete Oberfläche für private Tags und eine kroatische Übersetzung; der Chat beantwortet Fragen jetzt aus allen abgerufenen Textabschnitten in einem Aufruf. Ebenfalls anstehend: Music Assistant 2.10.15 auf 2.10.16 und der HA-MCP-Server 9.6.0.dev3980 auf dev3987 (beides Add-ons, ein Klick). Hermes Agent selbst läuft auf 1.0.0 und ist acht Upstream-Commits im Rückstand, überwiegend Desktop-Fixes (Passwortfeld-Index, Docker-Checkout).",
+          "einordnung": "Die OCR-Vorlagen sind für dein Belegarchiv der interessante Punkt: wiederkehrende Formate wie Amazon-Rechnungen, Lieferscheine oder BWA-Seiten lesen sich damit beim Import sauberer aus. Vor dem Neubau des Containers ein Backup ziehen — ich warte auf deine Freigabe, bevor ich etwas anfasse.",
+          "quellen": [
+            {"name": "paperless-ngx v3.6.0 Release Notes (GitHub)", "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.0"}
           ]
         }
       ]
@@ -100,13 +86,13 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Aleph Alpha öffnet Bienenelfe 1.1 über die europäische API-Plattform Opper",
-          "aufmacher": "Seit dem 7. Dezember ist Aleph Alphas offenes Modell Bienenelfe 1.1 für jeden Entwickler in Europa mit einem einzigen API-Schlüssel erreichbar — ohne eigene GPU-Infrastruktur.",
-          "fakten": "Bienenelfe 1.1 erschien am 23. November 2026, die Gewichte stehen unter Apache 2.0, das Modell hat 75 Milliarden Parameter und braucht nach Herstellerangaben 3,4-mal weniger GPU-Zeit pro Aufgabe als Bienenelfe 1. Bisher war eine gehostete API nur für Aleph-Alpha-Kunden zugänglich; über Opper genügt eine Zeile Code zum Wechsel. Der Weg ist durchgehend europäisch: Oppers Gateway steht in Stockholm, das Modell wird von Aleph Alphas Infrastruktur in Deutschland ausgeliefert. Eine Woche ist der Zugang kostenlos, danach gelten die Standardpreise. Aleph Alpha beschäftigt rund 200 Mitarbeiter an vier deutschen Standorten; Opper bietet über 700 Modelle von mehr als 70 Anbietern und ist ISO-27001-zertifiziert.",
-          "einordnung": "Für DSGVO-kritische Auswertungen — Paperless-Dokumente, Mietverträge, Behördenpost — ist das der erste praktikable Weg, ein deutsches Modell ohne Datenabfluss in die USA zu testen. Ilhan Scheer bringt den Kostenabstand auf den Punkt: \"Für jeden 100 Euro, die ein US-Labor für ein Modell ausgibt, geben wir einen aus.\" Ob die Qualität für deutsche Sachtexte reicht, ist selbst zu prüfen — eine Woche Test kostet nichts.",
+          "titel": "Mistral baut jetzt Physikmodelle: Crashtral rechnet Crashs in Sekunden",
+          "aufmacher": "Mistral AI hat mit Mistral Crash Dynamics („Crashtral“) sein erstes Physik-Grundmodell vorgestellt — es sagt in Sekunden voraus, wie sich eine Fahrzeugstruktur beim Frontalaufprall verformt.",
+          "fakten": "Das Modell wurde auf 40.000 Vollfahrzeug-Crashsimulationen über acht Fahrzeuge vortrainiert; die größte Version hat 1,5 Milliarden Parameter und trifft Verformungen im Millimeterbereich. Für ein feineres Netz als alles im Trainingskorpus brauchte es laut Mistral 18-mal weniger Daten als ein von Null trainiertes Modell. Die Gewichte sollen im Januar 2027 offen auf Hugging Face erscheinen (Paper: arXiv 2612.04257), die Vermarktung läuft über die Fine-Tuning-Plattform Mistral Forge. Crashtral gehört zur Reihe der spezialisierten „Forged“-Modelle; nach Mistrals Angaben haben 2026 zehn Industriekunden aus Automotive, Luftfahrt, Halbleitern und Fertigung Mistral als Partner für souveräne KI gewählt, darunter fünf der zehn größten europäischen Industrieunternehmen.",
+          "einordnung": "Kein Consumer-Produkt, aber ein strategischer Schritt: Mistral geht von Sprachmodellen in Ingenieursdaten — genau der Bereich, in dem europäische Hersteller und Zulieferer (auch in NRW) ihre Daten nicht in US-Clouds geben wollen. Sobald die Gewichte im Januar offen sind, lässt sich das lokal testen; die Hardware-Anforderung mit Produktionsnetzen von über 20 Millionen Knoten liegt aber weit über dem, was im Haus steht.",
           "quellen": [
-            {"name": "Aleph Alpha, 07.12.2026", "url": "https://aleph-alpha.com/en/news/aleph-alpha-x-opper/"},
-            {"name": "Opper, Anbieterprofil Aleph Alpha", "url": "https://opper.ai/provider/alephalpha"}
+            {"name": "Mistral AI, Ankündigung 11.12.2026", "url": "https://mistral.ai/news/mistral-crash-dynamics/"},
+            {"name": "arXiv 2612.04257 (Paper)", "url": "https://arxiv.org/abs/2612.04257"}
           ]
         }
       ]
@@ -115,30 +101,32 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Milano Finanza, 08.12.2026: „Deutsche Industrie bricht ein, Auto minus 12,3 Prozent\"",
-          "aufmacher": "Italiens Wirtschaftspresse liest die Oktober-Zahlen als Wendepunkt: Die deutsche Industrieproduktion fiel um 2,8 Prozent — der stärkste Rückgang seit zweieinhalb Jahren und schlechter als alle 27 von Bloomberg befragten Ökonomen erwartet hatten.",
-          "fakten": "Der Automobilsektor brach um 12,3 Prozent ein, Maschinen und Anlagen um 8,6, Pharmazeutika um 12,4 und elektrische Ausrüstungen um 10,8 Prozent. Das Bundeswirtschaftsministerium erklärte, eine breite Erholung im Schlussquartal sei \"nicht mehr wahrscheinlich\". Als Antwort hat Mercedes-Benz mit den Arbeitnehmervertretern vereinbart, die 35-Stunden-Woche zugunsten von 2,5 zusätzlichen Wochenstunden ohne Lohnausgleich aufzugeben, um alle deutschen Standorte zu halten; Ford schließt dagegen sein Werk in Köln.",
-          "einordnung": "Für Deutschland heißt das: Die Industrie trägt die Erholung nicht, auf die die Bundesbank hofft — und die Autozuliefererkette im Rhein-Sieg-Kreis hängt direkt daran. Für Mike relevant als Mieterrisiko: Werksschließungen und Arbeitszeitmodelle ohne Lohnausgleich treffen zuerst die Mietzahlungsfähigkeit im Umland.",
+          "titel": "🇮🇹 Italien — Il Fatto Quotidiano, 10.12.2026: „Bilancio Ue 2028-2034, Costa rinvia il vertice a gennaio per la Spagna“",
+          "aufmacher": "Der EU-Gipfel zum Finanzrahmen 2028–2034 ist auf Mitte Januar verschoben; der Dezember-Gipfel am 16. schrumpft auf ein Abendessen mit Indiens Premier Modi und Personalentscheidungen, darunter die EZB-Nominierungen.",
+          "fakten": "Grund ist Spaniens Übergangsregierung, die keine bindenden Beschlüsse fassen kann. Merz nannte den Aufschub „verantwortlich“, aber „unangenehm“; Meloni erklärte in Rom, der Entwurf sei für Italien „nicht akzeptabel“, und ihre Mehrheit verabschiedete eine Resolution mit roten Linien zum Budget. Damit ist auch die Entscheidung über den Finanzbedarf Kiews für 2027 auf Januar gerutscht.",
+          "einordnung": "Für Deutschland relevant, weil Berlin zu den Staaten gehört, die den Haushalt drücken wollen — der Streit mit Rom und Paris über EU-Schulden ist damit offen ins nächste Jahr verschoben.",
           "quellen": [
-            {"name": "Milano Finanza, 08.12.2026", "url": "https://www.milanofinanza.it/news/a-sorpresa-la-produzione-industriale-tedesca-crolla-2-8-a-ottobre-le-due-ragioni-che-affossano-il-settore-202612080957184193"}
+            {"name": "Il Fatto Quotidiano, 10.12.2026", "url": "https://www.ilfattoquotidiano.it/2026/12/10/bilancio-ue-costa-rinvio-vertice-notizie/8598415/"},
+            {"name": "ANSA, 10.12.2026", "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/la-premier-boccia-il-bilancio-ue-con-il-rinvio-piu-tempo-per-trattare_d7c3cb34-75b1-4ced-b560-0b281441ebea.html"}
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — NOS, 10.12.2026: „Deutschland bekommt ein neues Organspendegesetz\"",
-          "aufmacher": "Der Bundestag hat die Widerspruchslösung beschlossen: Jeder Erwachsene ist künftig standardmäßig Organspender, sofern er nicht widersprochen hat — Vorbild ist das niederländische Modell.",
-          "fakten": "Der Beschluss fiel mit 355 zu 211 Stimmen bei 14 Enthaltungen; weil es eine ethische Frage ist, war die Fraktionsdisziplin aufgehoben. Das System soll 2030 in Kraft treten. Gesundheitsminister Linnemann sagte im Bundestag, im Vorjahr seien 633 Menschen gestorben, während sie auf ein Organ warteten; rund 8.200 stehen auf der Warteliste, 2025 wurden nach dem Tod von 985 Menschen Organe entnommen. NOS weist allerdings darauf hin, dass die niederländische Regelung seit 2020 gilt und die dortige Transplantationsstiftung im September feststellte, dass sie nur wenig zusätzliche Spenden gebracht hat.",
-          "einordnung": "Ein deutsches Gesetzesprojekt mit zehn Jahren Vorlauf, das die Niederlande als Beweis für die eigene Skepsis anführen — für den Standort Deutschland ein Signal, wie zäh Gesundheitspolitik hier läuft. Persönlich relevant für Mike und Tanja: Ein Widerspruch muss aktiv hinterlegt werden, sonst gilt ab 2030 die Zustimmung als erteilt.",
+          "titel": "🇳🇱 Niederlande — NOS, 09.12.2026: „Geheime steun voor AfD-deelstaatpremier Siegmund belast Duitse coalitie in Berlijn“",
+          "aufmacher": "Ulrich Siegmund, neuer Ministerpräsident von Sachsen-Anhalt, bekam bei der geheimen Wahl fünf Stimmen mehr als seine eigene AfD-Fraktion hat — der Verdacht richtet sich gegen die CDU von Kanzler Merz.",
+          "fakten": "Die Abstimmung war geheim, mehrere CDU-Abgeordnete in Sachsen-Anhalt hatten sich zuvor offen für eine Zusammenarbeit mit der AfD gezeigt; woher die fünf Stimmen kamen, ist ungeklärt. Nach NOS-Recherche belastet der Vorgang die Koalition in Berlin, weil Fragen nach der Rolle der CDU nun im Bundestag behandelt werden.",
+          "einordnung": "Für Deutschland relevant, weil der Streit um die Brandmauer damit nicht mehr Landes-, sondern Regierungsthema ist — mitten in den Haushaltsberatungen.",
           "quellen": [
-            {"name": "NOS, 10.12.2026 (Original: „Duitsland krijgt nieuwe donorwet: iedereen is donor, tenzij je bezwaar maakt\")", "url": "https://nos.nl/artikel/2643127-duitsland-krijgt-nieuwe-donorwet-iedereen-is-donor-tenzij-je-bezwaar-maakt"}
+            {"name": "NOS, 09.12.2026", "url": "https://nos.nl/artikel/2643108-geheime-steun-voor-afd-deelstaatpremier-siegmund-belast-duitse-coalitie-in-berlijn"}
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — Le Figaro, 09.12.2026: „Deutsche Exporte brechen ein, Defizit mit China wächst\"",
-          "aufmacher": "Le Figaro liest die deutschen Oktober-Zahlen als Alarmsignal: Die Exporte fielen um 2,1 Prozent, und China dürfte 2026 erstmals mehr Werkzeugmaschinen nach Deutschland liefern als umgekehrt.",
-          "fakten": "Die Ausfuhren sanken saisonbereinigt auf 138,2 Milliarden Euro, während Analysten plus 0,3 Prozent erwartet hatten; die Einfuhren stiegen leicht auf 126,3 Milliarden Euro, der Handelsbilanzüberschuss schrumpfte von 15,4 auf 11,9 Milliarden Euro. Die Exporte nach China fielen um 3,0 Prozent auf 5,3 Milliarden Euro, die Importe aus China lagen bei 17,4 Milliarden Euro; von Januar bis Oktober summiert sich das deutsche Defizit im China-Handel auf 103,5 Milliarden Euro. Außenminister Wadephul nannte das Ungleichgewicht in Peking \"auf Dauer nicht tragfähig\".",
-          "einordnung": "Werkzeugmaschinen sind das Rückgrat des deutschen Mittelstands — desselben Mittelstands, der Mikes Wohnungen mietet und Quixx24 als Kundenumfeld prägt. Ein Defizit von über 100 Milliarden Euro in zehn Monaten ist kein Konjunkturdip, sondern eine Verschiebung der Industrielandkarte.",
+          "titel": "🇫🇷 Frankreich — Le Figaro, 09.12.2026: „Allemagne: PwC écope de 130 millions d'euros d'amende pour des surfacturations au secteur public“",
+          "aufmacher": "PwC zahlt in Deutschland 130 Millionen Euro Bußgeld, weil das Beratungsunternehmen dem Staat über Jahre überhöhte Rechnungen gestellt hat.",
+          "fakten": "PwC erklärte, man kooperiere mit der Staatsanwaltschaft Berlin und habe das Ermittlungsverfahren gegen Zahlung beendet; nach Angaben der Süddeutschen Zeitung wird gegen drei Beschuldigte weiter wegen Betrugsverdachts ermittelt. Betroffen sind Beratungsmandate für Bundesbehörden.",
+          "einordnung": "Für Deutschland relevant, weil es der bislang größte Bußgeld-Fall dieser Art gegen einen der vier großen Prüfkonzerne ist — und die Frage nach der Kontrolle von Beraterverträgen im Haushalt 2027 befeuert.",
           "quellen": [
-            {"name": "Le Figaro, 09.12.2026 (Original: „Allemagne: les exportations chutent en octobre, le déséquilibre commercial avec la Chine se creuse\")", "url": "https://www.lefigaro.fr/flash-eco/allemagne-les-exportations-chutent-en-octobre-le-desequilibre-commercial-avec-la-chine-se-creuse-20261209"}
+            {"name": "Le Figaro, 09.12.2026", "url": "https://www.lefigaro.fr/flash-eco/allemagne-pwc-ecope-de-130-millions-d-euros-d-amende-pour-des-surfacturations-au-secteur-public-20261209"},
+            {"name": "Süddeutsche Zeitung, 10.12.2026", "url": "https://www.sueddeutsche.de/wirtschaft/pwc-bussgeld-wirtschaftspruefer-bundesbehoerden-beratungsmandate-li.3594085"}
           ]
         }
       ]
