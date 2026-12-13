@@ -1,13 +1,25 @@
 {
-  "datum": "Samstag, 12.12.2026",
+  "datum": "Sonntag, 13.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "4,4 °C · Regen 93 % · UV 0,7",
-          "aufmacher": "☁️ bedeckt bei 4,4 °C, Tageshöchstwert 5,5 °C, Tiefstwert 2,1 °C.",
-          "fakten": "Regenwahrscheinlichkeit 93 Prozent, UV-Index 0,7 (unbedeutend).",
+          "titel": "6,3 °C · Regen 100 % · UV 0,9",
+          "aufmacher": "🌧️ Niesel den ganzen Tag bei 6,3 °C, Tageshöchstwert 9,3 °C, Tiefstwert 3,7 °C.",
+          "fakten": "Regenwahrscheinlichkeit 100 Prozent, UV-Index 0,9 (unbedeutend).",
+          "einordnung": "",
+          "quellen": []
+        }
+      ]
+    },
+    {
+      "titel": "📅 Termine",
+      "artikel": [
+        {
+          "titel": "Mittwoch, 16.12.2026 09:00 — Quixx-Meeting",
+          "aufmacher": "",
+          "fakten": "",
           "einordnung": "",
           "quellen": []
         }
@@ -17,23 +29,14 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Rechte Rheinstrecke nach fünf Monaten wieder befahrbar",
-          "aufmacher": "Seit Freitagabend rollen zwischen Troisdorf und Wiesbaden wieder Züge — die Bauarbeiten der Generalsanierung auf der rund 160 Kilometer langen Strecke sind abgeschlossen.",
-          "fakten": "Seit Anfang Juli war die rechte Rheinstrecke komplett gesperrt, der Verkehr lief über die linke Rheinseite. Zunächst fahren einzelne Güterzüge mit rund 70 km/h; erst nach weiteren Belastungsfahrten ist die volle Geschwindigkeit frei. Ab Sonntagmorgen soll auch der Regionalverkehr rollen (RE 8, RB 27, RB 10), Ersatzbusse bleiben als Absicherung vorerst im Einsatz. Der zusätzliche RE 19 „Rheingau-Loreley-Express“ Koblenz–Frankfurt startet erst am 20. Dezember, die Arbeiten an den Bahnhöfen laufen bis 2027 weiter. Die Sanierung kostete nach Bahnangaben rund 1,6 Milliarden Euro.",
-          "einordnung": "Für Pendler aus Troisdorf Richtung Neuwied und Koblenz ist die direkte Verbindung zurück — wegen der 70-km/h-Beschränkung vorerst aber mehr Zeit einplanen.",
+          "titel": "Siegstrecke ab heute sieben Monate dicht — die RE9 endet in Köln",
+          "aufmacher": "Seit 0 Uhr ist die Siegstrecke zwischen Hennef und Siegen voll gesperrt — bis Freitag, 9. Juli 2027, 21 Uhr.",
+          "fakten": "Die DB InfraGO erneuert dafür auf 80 Kilometern rund 24 Kilometer Gleis, 40.000 Schwellen, 16 Weichen und drei Eisenbahnbrücken; mehr als 100 Millionen Euro fließen in die Maßnahmen. Montags bis samstags fährt die RE9 nur noch zwischen Aachen und Köln Messe/Deutz, S12 und S19 enden in Hennef. Zwischen Hennef und Au fahren Ersatzbusse im 15-Minuten-Takt, ab etwa 22 Uhr alle 30 Minuten; einzelne Sperrerweiterungen reichen bis Siegburg und Troisdorf, in Hennef steht nur Gleis 3 zur Verfügung. Am selben Tag greift der Fahrplanwechsel: In Bonn hält die Linie 66 neu am kombinierten Haltepunkt Villich, der Flughafenbus SB60 wird eingestellt, die Linien 117, 550 und 551 bleiben wegen der Nordbrücken-Sperrung umgeleitet.",
+          "einordnung": "Für Pendler aus Troisdorf und Siegburg sind das sieben Monate Umweg — SEV-Zeiten und Homeoffice-Tage besser jetzt festlegen als im Januar.",
           "quellen": [
-            {"name": "SWR Aktuell, 11.12.2026", "url": "https://www.swr.de/swraktuell/rheinland-pfalz/koblenz/sanierung-weitgehend-durch-auf-der-rechten-rheinseite-fahren-wieder-zuege-100.html"},
-            {"name": "Kölner Stadt-Anzeiger, 11.12.2026", "url": "https://ga.de/news/wirtschaft/regional/deutsche-bahn-wieder-zuege-zwischen-troisdorf-und-wiesbaden_aid-159309445"}
-          ]
-        },
-        {
-          "titel": "Troisdorfer Rat lehnt Alkoholverbot erneut ab — CDU bleibt allein",
-          "aufmacher": "Die Fußgängerzone und Plätze wie der Fischerplatz sollten 2027 tagsüber alkoholfrei werden; im Stadtrat stimmten nur CDU und Bürgermeister dafür.",
-          "fakten": "Für den Verwaltungsvorschlag votierten am Dienstagabend 22 Ratsmitglieder von CDU und Bürgermeister Alexander Biber, dagegen 28 aus SPD, AfD, Grünen, FDP/UWG, Linken und BSW — schon im Mai war ein Verbot gescheitert. Geplant war ein Verbot täglich von 7 bis 20 Uhr mit Bußgeld bis 1000 Euro. Der Ordnungsdienst hatte von Januar bis August 92 Fälle dokumentiert, in denen Menschen in der City tranken; eingreifen durfte er nach geltendem Recht nur in sieben. Biber verweist auf mehr als zehn Jahre Sozialarbeit und rund eine Million Euro Aufwand: „Die Zustände sind noch genauso wie vor über zehn Jahren.“ Ab 2027 zahlt die Stadt der Diakonie zudem keinen Zuschuss mehr für die Streetwork in der Innenstadt.",
-          "einordnung": "Die City bleibt für Anwohner und Händler das Sorgenkind der Stadt — und mit dem Ende der Streetwork-Förderung fällt gleichzeitig ein Baustein der bisherigen Linie weg. Für Vermietung in Innenstadtlage ein Thema, das Mieter fragen.",
-          "quellen": [
-            {"name": "Kölner Stadt-Anzeiger, 11.12.2026", "url": "https://ga.de/region/sieg-und-rhein/troisdorf/troisdorf-rat-lehnt-alkoholverbot-fuer-fussgaengerzone-ab_aid-159760243"},
-            {"name": "Radio Bonn/Rhein-Sieg, 08.12.2026", "url": "https://www.radiobonn.de/artikel/in-troisdorf-geht-es-wieder-um-ein-alkoholverbot-in-der-city-2827181"}
+            {"name": "DB InfraGO / Deutsche Bahn, 26.11.2026", "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14100914"},
+            {"name": "Stadt Hennef, 30.11.2026", "url": "https://www.hennef.de/sperrung-der-siegtalstrecke"},
+            {"name": "General-Anzeiger Bonn, 11.12.2026", "url": "https://ga.de/verkehr/news/bonn-fahrplanwechsel-13-dezember-aenderungen-bei-bus-und-bahn_aid-64411661"}
           ]
         }
       ]
@@ -42,13 +45,14 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Mieten ziehen an, Kaufpreise stehen — Bonn bleibt Schlusslicht",
-          "aufmacher": "Die Angebotsmieten sind binnen Jahresfrist um 3,9 Prozent gestiegen, während Eigentumswohnungen 0,2 Prozent verloren haben — der Abstand zwischen Miet- und Kaufmarkt wächst.",
-          "fakten": "Das Leibniz-Institut für Wirtschaftsforschung (IWH) misst für Oktober 2025 bis Oktober 2026 ein Mietplus von 3,9 Prozent; das Kiel Institut meldet für Eigentumswohnungen im selben Zeitraum minus 0,2 Prozent, die Zahl der Verkäufe geht zurück und Inserate bleiben länger online. Der GREIX-Mietindex für das dritte Quartal zeigt +3,7 Prozent zum Vorjahr, real nur +0,7 Prozent, getragen vor allem von Bestandswohnungen (+3,7 Prozent) gegenüber Neubau (+3,3 Prozent). In der Region: Köln legte im Jahresvergleich 5,4 Prozent zu und liegt bei 16,00 Euro Kaltmiete je Quadratmeter, Bonn nur 2,3 Prozent — und gab im Quartal 0,4 Prozent nach.",
-          "einordnung": "Steigende Mieten bei stehenden Kaufpreisen verbessern die Anfangsrendite — genau das Fenster für den gehebelten MFH-Kauf, solange der Bauzins bei gut vier Prozent liegt. Bonn als schwächster Markt der Region ist zugleich der, in dem Verhandlungsabschläge am ehesten realistisch sind.",
+          "titel": "Bauzinsen 4,26 Prozent — dafür lässt sich der Kaufpreis drücken",
+          "aufmacher": "Trotz gestiegener Zinsen sitzen Käufer am längeren Hebel: Wohnimmobilien sind seit dem Julihöchststand rund zwei Prozent günstiger, und Verkäufer lassen beim Preis nach.",
+          "fakten": "Der bundesweite Durchschnittszins für zehnjährige Darlehen lag zu Monatsbeginn bei 4,26 Prozent, bei Interhyp am 7. Dezember bei 4,22 Prozent. Nach Beobachtung von Interhyp lassen sich Wunschpreise seit dem Zinsanstieg deutlich leichter nachverhandeln — vor allem bei älteren Häusern mit schlechter Energieeffizienzklasse, wo die Nachlässe höher ausfallen als bei Wohnungen. Die Mieten laufen gegenläufig: In Siegburg stieg die Angebotskaltmiete für Wohnungen seit Juli von 10,40 auf 10,80 Euro je Quadratmeter, ein Plus von 3,8 Prozent.",
+          "einordnung": "Genau die Konstellation für die Cashflow-Rechnung: hoher Zins drückt den Kaufpreis, während die Miete weiter steigt. Bei Objekten mit Sanierungsbedarf zählt derzeit der Endenergiebedarf mehr als der Quadratmeterpreis — und eine durchgerechnete Modernisierung ist das beste Verhandlungsargument.",
           "quellen": [
-            {"name": "BR24, 05.12.2026", "url": "https://www.br.de/nachrichten/wirtschaft/miete-steigt-kaufpreis-stagniert-jetzt-eine-immobilie-kaufen,VcjOuOA"},
-            {"name": "Kiel Institut, GREIX-Mietpreisindex Q3 2026", "url": "https://www.kielinstitut.de/de/medien/aktuelles/greix-mietpreisindex-q3-2026-angebotsmieten-ziehen-wieder-an-bestandswohnungen-treiben-die-entwicklung/"}
+            {"name": "dpa/Interhyp, 13.12.2026", "url": "https://de.finance.yahoo.com/nachrichten/interhyp-preisnachl%C3%A4sse-haus-wohnung-040006085.html"},
+            {"name": "Interhyp, Bauzinsen Stand 07.12.2026", "url": "https://www.interhyp.de/zinsen"},
+            {"name": "Immowelt, Angebotsmieten Siegburg, Stand Dezember 2026", "url": "https://www.immowelt.de/suche/mieten/wohnung/nordrhein-westfalen/siegburg-53721/ad08de2272"}
           ]
         }
       ]
@@ -57,13 +61,13 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "Fed hebt auf 4,00–4,25 Prozent — und plant zwei weitere Schritte",
-          "aufmacher": "Die US-Notenbank hat am Mittwoch einstimmig um 25 Basispunkte erhöht und signalisiert für 2027 zwei weitere Anhebungen; die EZB dürfte am Donnerstag nachziehen.",
-          "fakten": "Die Federal Funds Rate liegt jetzt bei 4,00 bis 4,25 Prozent — die zweite Erhöhung in diesem Jahr. Die Projektionen der Notenbanker deuten auf zwei weitere Schritte 2027. Die Bank of Canada erhöhte ebenfalls um 25 Basispunkte auf 2,75 Prozent, die Schweizer Nationalbank ließ ihren Satz bei 0,0 Prozent. Für die Eurozone erwarten alle 73 von Reuters befragten Ökonomen am 17. Dezember eine Anhebung des EZB-Einlagensatzes um 25 Basispunkte auf 2,75 Prozent, 38 davon rechnen mit einem weiteren Schritt im ersten Quartal 2027. Der Euro gab gegenüber dem Dollar weiter nach, WTI-Öl notierte bei rund 81,40 Dollar.",
-          "einordnung": "Steigende US-Zinsen bei schwächerem Euro treiben die Importpreise und damit die Energiekomponente, die hierzulande schon mit 9,6 Prozent zulegt. Für die Anschlussfinanzierung heißt das: der Spielraum für fallende Bauzinsen wird kleiner, nicht größer — Zinsbindung eher früh sichern.",
+          "titel": "EZB entscheidet am Donnerstag — dritte Erhöhung wird wahrscheinlich",
+          "aufmacher": "Vor der letzten EZB-Ratssitzung des Jahres am 17. Dezember mehren sich die Stimmen für einen weiteren Zinsschritt.",
+          "fakten": "Der Einlagesatz liegt seit dem 16. September bei 2,50 Prozent, der Hauptrefinanzierungssatz bei 2,65, der Spitzenrefinanzierungssatz bei 2,90 Prozent. Bundesbankpräsident Joachim Nagel sagte der WirtschaftsWoche, „möglicherweise müssen wir im Dezember noch einmal nachlegen“, und nennt den Konflikt am Persischen Golf als Preistreiber — Gas koste dreimal so viel wie vor einem Jahr. Die Inflation im Euroraum sank im November auf 3,7 Prozent, nach 4,0 Prozent im Oktober, liegt damit aber weiter über dem Ziel von zwei Prozent. Die US-Notenbank hatte am 9. Dezember bereits um 0,25 Punkte auf 4,00 bis 4,25 Prozent erhöht.",
+          "einordnung": "Ein Schritt auf 2,75 Prozent schlägt mit Verzögerung auf Bauzinsen und damit auf jede Anschlussfinanzierung durch — Zinsbindung für geplante MFH-Käufe jetzt durchrechnen, nicht erst nach dem Beschluss.",
           "quellen": [
-            {"name": "TMGM Morning Brief, 10.12.2026", "url": "https://www.tmgm.com/de/analysis/market-insight/morning-brief-2026-12-09"},
-            {"name": "Morningstar Deutschland, 10.12.2026", "url": "https://global.morningstar.com/de/wirtschaft/usa-fed-erhht-zinsen-zum-zweiten-mal-diesem-jahr-wir-rechnen-mit-einer-senkung-2027"}
+            {"name": "Cash., 09.12.2026", "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-nagel-bringt-weitere-zinserhoehung-ins-spiel-733051/"},
+            {"name": "tagesschau.de, 09.12.2026", "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"}
           ]
         }
       ]
@@ -72,28 +76,13 @@
       "titel": "IT / Server",
       "artikel": [
         {
-          "titel": "Ein offenes Update: Home Assistant MCP Server (Dev)",
-          "aufmacher": "Von den knapp 140 Update-Entitäten in Home Assistant meldet nur der MCP-Server im Dev-Kanal einen neuen Stand: 9.6.0.dev3987 auf dev3992.",
-          "fakten": "Der Sprung um fünf Dev-Builds läuft über die aktivierte Auto-Update-Funktion von selbst; für Dev-Builds liefert Home Assistant weder Changelog noch Release-Link, belastbare Angaben zum Inhalt gibt es deshalb nicht. Alle übrigen Stände — HA Core, Supervisor, OS, Add-ons, HACS-Integrationen sowie Shelly-, UniFi- und Zigbee-Firmware — sind aktuell. Der vom Watchdog gemeldete gestoppte Container ist der einmalige Datenbank-Init von Firecrawl (Exit 0, vor zwei Monaten) und kein Fehlerbild.",
-          "einordnung": "Kein Handlungsbedarf, und der MCP-Server berührt nur die HA-Anbindung, nicht die Automatisierungen oder die Solar- und Klimasteuerung.",
+          "titel": "Frigate-Sicherheitslücke schließen — 0.18.3 → 0.18.4",
+          "aufmacher": "Ein Update ist Pflicht: Frigate 0.18.4 behebt eine Authentifizierungs-Umgehung per Request Smuggling.",
+          "fakten": "Frigate 0.18.4 (Release vom 6. Dezember) hebt das nginx-vod-module auf 1.11.3 und schließt die Lücke GHSA-mfpr-ww27-42p4, „Authentication Bypass via Request Smuggling“; inhaltlich sonst nur Doku und kleine Ergänzungen. Ebenfalls offen: PV Forecast Card v2.0.3 → v2.1.0 (12. Dezember, Stabilitäts- und Bugfixes ohne neue Funktionen) und der Home Assistant MCP Server (Dev) mit einem Sprung von 9.6.0.dev3995 auf 10.0.0.dev4012 — für den Dev-Kanal sind keine Release Notes hinterlegt, Auto-Update ist dort aktiv. Alle übrigen Stände (HA Core, Supervisor, OS, übrige Add-ons, HACS) sind aktuell.",
+          "einordnung": "Frigate hängt im Kamerapfad und ist aus dem Netz erreichbar — diese Lücke zuerst schließen. Die beiden anderen Updates sind unkritisch und können in Ruhe folgen.",
           "quellen": [
-            {"name": "HA-Update-Entitäten, Live-Abfrage 12.12.2026", "url": "http://192.168.1.2:8123/config/updates"}
-          ]
-        }
-      ]
-    },
-    {
-      "titel": "Haushaltsroboter",
-      "artikel": [
-        {
-          "titel": "XPeng setzt Preis für IRON: über 45.000 Dollar, Serie ab Januar",
-          "aufmacher": "XPeng hat den Preis seines humanoiden Roboters IRON auf mehr als 300.000 Yuan festgelegt — rund 45.000 US-Dollar oder etwa 41.600 Euro.",
-          "fakten": "CEO He Xiaopeng nannte gegenüber „People's Finance & Economics“ die Marke von über 300.000 Yuan und eine erwartete Marge von rund 50 Prozent; er erwartet, dass Roboterverkäufe binnen fünf Jahren das Autogeschäft übertreffen. Die Hardware-Serienfertigung startet im Januar, der breite Marktstart ist für das zweite Quartal 2027 geplant. IRON hat 82 Freiheitsgrade (21 pro Hand), drei hauseigene Turing-Chips mit 2.250 TOPS und ein lokal laufendes Physical-AI-Modell, dazu über 1.500 taktile Sensorpunkte in einer geschlossenen Gitterhaut — der Roboter soll ohne Fernbedienung und ohne Netzverbindung arbeiten. Umrechnung mit dem Kurs vom 11.12.2026 (1 USD = 0,9242 EUR).",
-          "einordnung": "Damit liegt IRON über dem 1X-NEO-Kaufpreis, aber unter dem, was Tesla für Optimus anpeilt — und ist wie diese kein Haushaltshelfer, sondern ein Arbeitsroboter für Handel und Service. Für den Haushalt bleibt die einzige alltagstaugliche Kategorie weiterhin Saug- und Wischrobotik.",
-          "quellen": [
-            {"name": "CnEVPost, 03.12.2026", "url": "https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/"},
-            {"name": "Electrek, 05.12.2026", "url": "https://electrek.co/2026/12/05/xpeng-puts-a-bullish-price-on-its-consumer-humanoid-robots/"},
-            {"name": "Hypebeast, 07.12.2026", "url": "https://hypebeast.com/de/2026/12/xpeng-unveils-iron-humanoid-robot-pricing-and-details"}
+            {"name": "Frigate Release 0.18.4", "url": "https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4"},
+            {"name": "PV Forecast Card v2.1.0", "url": "https://github.com/dropqube/pv-forecast-card/releases/tag/v2.1.0"}
           ]
         }
       ]
@@ -102,24 +91,12 @@
       "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Black Forest Labs kauft Zürcher Robotik-Startup mimic",
-          "aufmacher": "Der Freiburger FLUX-Hersteller Black Forest Labs hat am 10. Dezember die Zürcher Robotikfirma mimic robotics übernommen — für einen Betrag in dreistelliger Millionenhöhe.",
-          "fakten": "mimic wurde 2024 von ETH-Forschern gegründet und baut Video-Action-Modelle, Greifhände und Datenerfassungsgeräte für Robotik; über 60 Mitarbeiter kommen mit, darunter Forscher von ETH, MIT und Stanford sowie Leute von Google DeepMind und aus Teslas Optimus-Programm. Das Team läuft künftig als „Black Forest Labs Robotics“, Zürich wird dritter Standort neben Freiburg und San Francisco, die Belegschaft wächst auf über 175. Bereits im Juli war gemeinsam FLUX-mimic entstanden, das bei Audi getestet und eingesetzt wird; FLUX-mimic-x führt laut NVIDIA-RoboLab das Ranking der Echtzeitmodelle an, FLUX 3 liegt bei Physics-IQ vorn, mit BMW gibt es ein gemeinsames Forschungsprojekt zu Industriedaten. Eine offizielle Kaufsumme nannte BFL nicht, Dealroom und The Next Web berichten von einem neunstelligen Betrag.",
-          "einordnung": "BFL weitet das Geschäft von Bildmodellen auf Robotersteuerung aus — für die Quixx24-Bildproduktion ändert sich nichts, die Bild- und Videomodelle laufen auf derselben Basis weiter.",
+          "titel": "Mistral baut Physik-Modell für Crash-Simulationen",
+          "aufmacher": "Mistral AI veröffentlicht mit Crashtral ein Physik-Foundation-Modell, das die Verformung einer Fahrzeugkarosserie beim Frontalaufprall in Sekunden statt in Stunden vorhersagt.",
+          "fakten": "Das Modell hat 1,5 Milliarden Parameter, wurde auf 40.000 Vollfahrzeug-Simulationen trainiert und gibt Knotenverschiebung, Spannung und plastische Dehnung in 5-Millisekunden-Schritten aus — laut Mistral mit Millimetergenauigkeit und übertragbar von Fahrzeug zu Fahrzeug. Das Paper liegt als arXiv 2612.04257 vor, die offenen Gewichte folgen im Januar 2027 auf Hugging Face. Crashtral ist das erste Modell der „Forged“-Reihe; nach Mistral-Angaben haben 2026 zehn Industriekunden, darunter fünf der zehn größten europäischen Industrieunternehmen, Mistral als Partner für souveräne KI gewählt.",
+          "einordnung": "Kein Consumer-Produkt, aber ein strategisches Signal: Europa tritt nicht beim Chatbot gegen die USA an, sondern bei Ingenieurs-KI für die Industrie — und liefert die Gewichte gleich offen mit.",
           "quellen": [
-            {"name": "Black Forest Labs, 10.12.2026", "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"},
-            {"name": "Dealroom, 10.12.2026", "url": "https://dealroom.co/resources/black-forest-labs-buys-mimic/"},
-            {"name": "The Next Web, 10.12.2026", "url": "https://thenextweb.com/news/black-forest-labs-mimic-robotics-acquisition-nine-figure"}
-          ]
-        },
-        {
-          "titel": "UK-Gericht: KI-Modellgewichte sind keine rechtswidrige Kopie",
-          "aufmacher": "Getty Images ist mit seiner Berufung gegen Stability AI in London einstimmig gescheitert — ein Modellgewicht ist damit rechtlich keine illegale Kopie der Trainingsfotos.",
-          "fakten": "Das Berufungsgericht für England und Wales (EWCA Civ 2026/1599) wies Gettys Argument zurück, die nach Großbritannien importierten Gewichte von Stable Diffusion seien selbst eine rechtswidrige Kopie, weil beim Training geschützte Fotos verarbeitet wurden. Richter Lord Justice Arnold begründet das doppelt: Die britischen Import- und Vertriebsregeln von 1988 greifen nur bei physischen Gegenständen, nicht bei Downloads; und ohne Kopie des Werks kann es keine rechtswidrige Kopie geben. Getty hatte 2025 bereits akzeptiert, dass das Modell keine Kopien ganzer Fotos enthält. Die Rechtslage für Training mit geschütztem Material bleibt offen.",
-          "einordnung": "Für Bildgenerierung mit FLUX und Stable Diffusion ist das der zweite britische Rückenwind — innerhalb der EU bleibt der AI Act mit Transparenz- und Urheberrechtspflichten der strengere Maßstab, für Werbemotive also weiter dokumentieren, womit gearbeitet wurde.",
-          "quellen": [
-            {"name": "The Decoder, 11.12.2026", "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"},
-            {"name": "Urteil EWCA Civ 2026/1599", "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599"}
+            {"name": "Mistral AI, Newsroom", "url": "https://mistral.ai/news/mistral-crash-dynamics"}
           ]
         }
       ]
@@ -128,22 +105,12 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — ANSA, 11.12.2026: Berlin verlangt Fortschritte in Gaza und Cisgiordania",
-          "aufmacher": "Italiens Nachrichtenagentur meldet, Berlin verlange von Israels neuem Regierungschef Gadi Eisenkot eine Verbesserung der Lage in Gaza und im Westjordanland.",
-          "fakten": "Nach der Vereidigung der Regierung Eisenkot erklärte die Bundesregierung laut ANSA, man sei überzeugt, dass die neue Regierung die Gewalt der Siedler bekämpfen werde; die Lage in Gaza und Cisgiordania müsse sich verbessern. Kanzler Merz lud Eisenkot zugleich nach Berlin ein und sprach von einem neuen Kapitel der Beziehungen (Berlino, 11. Dezember 2026, 13:49).",
-          "einordnung": "Deutschland hält an der engen Linie zu Israel fest und verknüpft sie erstmals öffentlich mit einer Erwartung an das Vorgehen gegen Siedler — relevant, weil Berlin EU-Positionen zu Nahost mitbestimmt. (Original: „Berlino a Eisenkot, ‚necessario migliorare situazione a Gaza e in Cisgiordania‘“)",
+          "titel": "🇳🇱 Niederlande — NOS, 13.12.2026: Über 130.000 demonstrieren gegen die AfD",
+          "aufmacher": "In Deutschland sind am Samstag nach Angaben des Organisators Campact mehr als 130.000 Menschen gegen die AfD und Rechtsextremismus auf die Straße gegangen.",
+          "fakten": "Anlass ist die Wahl von Ulrich Siegmund zum Ministerpräsidenten Sachsen-Anhalts am 8. Dezember — der erste AfD-Ministerpräsident eines Bundeslandes seit 1945. In Hamburg und Berlin waren es laut NOS je rund 30.000 Menschen, in München, Düsseldorf und Leipzig je rund 10.000, dazu Proteste in Hannover, Stuttgart, Dortmund, Dresden und Erfurt. Die Demonstrierenden fordern, dass die CDU jede Zusammenarbeit mit der AfD ausschließt, und verlangen die Prüfung eines Parteiverbots.",
+          "einordnung": "Die niederländische Berichterstattung liest den 8. Dezember als Zäsur für die Berliner Koalition — Kanzler Merz selbst sprach von einem „tiefen Einschnitt“. Für den Standort heißt das: Förder- und Genehmigungspolitik bleibt bis zur Bundestagswahl schwer kalkulierbar. (Original: „Protesten in Duitsland tegen AfD, demonstranten willen onderzoek verbod partij“)",
           "quellen": [
-            {"name": "ANSA, 11.12.2026", "url": "https://www.ansa.it/nuova_europa/it/notizie/nazioni/germania/2026/12/11/berlino-a-eisenkot-necessario-migliorare-situazione-a-gaza-e-in-cisgiordania_0f6de373-c096-4397-9c90-5f94a34e6cfc.html"},
-            {"name": "MarketScreener/dpa-AFX, 11.12.2026", "url": "https://de.marketscreener.com/boerse-nachrichten/bundesregierung-setzt-unter-eisenkot-auf-weiter-gut-beziehungen-zu-israel-ce7850d8d08df522"}
-          ]
-        },
-        {
-          "titel": "🇫🇷 Frankreich — lepetitjournal.com Berlin, 11.12.2026: Direktzug Berlin–Paris fährt wieder",
-          "aufmacher": "Die französische Deutschland-Redaktion meldet die Rückkehr der umsteigefreien Hochgeschwindigkeitsverbindung Berlin–Paris ab Sonntag, 13. Dezember.",
-          "fakten": "Zum Jahresfahrplanwechsel stellen Deutsche Bahn und SNCF die Verbindung wieder her: ein Zug pro Tag und Richtung, Abfahrt 7:05 Uhr in Berlin und 11:07 Uhr in Paris, Fahrzeit knapp acht Stunden. Die Linie war seit August 2026 wegen Störungen im europäischen Zugsicherungssystem unterbrochen, die Auslastung lag laut DB zuletzt bei rund 80 Prozent. Von Februar bis Mitte Mai 2027 drohen erneut Bauarbeiten.",
-          "einordnung": "Für Fahrten nach Paris ist der Umstieg über Frankfurt oder Straßburg wieder verzichtbar — mit knapp acht Stunden bleibt die Bahn aber langsamer als das Flugzeug. (Original: „La liaison ferroviaire directe entre Berlin et Paris reprend le 13 décembre“)",
-          "quellen": [
-            {"name": "lepetitjournal.com Berlin, 11.12.2026", "url": "https://lepetitjournal.com/berlin/actualites/liaison-ferroviaire-directe-berlin-paris-reprend-13-decembre-461950"}
+            {"name": "NOS, 13.12.2026", "url": "https://nos.nl/artikel/2643577-protesten-in-duitsland-tegen-afd-demonstranten-willen-onderzoek-verbod-partij"}
           ]
         }
       ]
