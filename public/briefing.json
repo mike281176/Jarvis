@@ -1,13 +1,13 @@
 {
-  "datum": "Sonntag, 13.12.2026",
+  "datum": "Montag, 14.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "6,3 °C · Regen 100 % · UV 0,9",
-          "aufmacher": "🌧️ Niesel den ganzen Tag bei 6,3 °C, Tageshöchstwert 9,3 °C, Tiefstwert 3,7 °C.",
-          "fakten": "Regenwahrscheinlichkeit 100 Prozent, UV-Index 0,9 (unbedeutend).",
+          "titel": "7,3 °C · Regen 71 % · UV 0,6",
+          "aufmacher": "☁️ bedeckt, Tageshöchstwert 8,6 °C bei einem Tief von 6,9 °C.",
+          "fakten": "",
           "einordnung": "",
           "quellen": []
         }
@@ -17,7 +17,14 @@
       "titel": "📅 Termine",
       "artikel": [
         {
-          "titel": "Mittwoch, 16.12.2026 09:00 — Quixx-Meeting",
+          "titel": "Do 17.12.2026 18:30 — Dachbox abholen (Stockem)",
+          "aufmacher": "",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
+        },
+        {
+          "titel": "Fr 18.12.2026 — Urlaub beginnt",
           "aufmacher": "",
           "fakten": "",
           "einordnung": "",
@@ -29,14 +36,13 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Siegstrecke ab heute sieben Monate dicht — die RE9 endet in Köln",
-          "aufmacher": "Seit 0 Uhr ist die Siegstrecke zwischen Hennef und Siegen voll gesperrt — bis Freitag, 9. Juli 2027, 21 Uhr.",
-          "fakten": "Die DB InfraGO erneuert dafür auf 80 Kilometern rund 24 Kilometer Gleis, 40.000 Schwellen, 16 Weichen und drei Eisenbahnbrücken; mehr als 100 Millionen Euro fließen in die Maßnahmen. Montags bis samstags fährt die RE9 nur noch zwischen Aachen und Köln Messe/Deutz, S12 und S19 enden in Hennef. Zwischen Hennef und Au fahren Ersatzbusse im 15-Minuten-Takt, ab etwa 22 Uhr alle 30 Minuten; einzelne Sperrerweiterungen reichen bis Siegburg und Troisdorf, in Hennef steht nur Gleis 3 zur Verfügung. Am selben Tag greift der Fahrplanwechsel: In Bonn hält die Linie 66 neu am kombinierten Haltepunkt Villich, der Flughafenbus SB60 wird eingestellt, die Linien 117, 550 und 551 bleiben wegen der Nordbrücken-Sperrung umgeleitet.",
-          "einordnung": "Für Pendler aus Troisdorf und Siegburg sind das sieben Monate Umweg — SEV-Zeiten und Homeoffice-Tage besser jetzt festlegen als im Januar.",
+          "titel": "Kreistag entscheidet heute über 35 Buslinien — Troisdorf ist dabei",
+          "aufmacher": "Der Rhein-Sieg-Kreis stimmt am Montagabend über das größte ÖPNV-Sparpaket seiner Geschichte ab: mehr als 35 Buslinien und rund eine halbe Million Fahrkilometer pro Jahr.",
+          "fakten": "Der Kreis-Verkehrsausschuss hat dem Kürzungspaket am Donnerstag mit breiter Mehrheit zugestimmt — CDU, Grüne, FDP und AfD dafür, SPD, Linke und BSW dagegen; die Kreistagssitzung am 14. Dezember entscheidet unter TOP 5.1. Die Verwaltung erhofft sich 2,1 bis 2,6 Millionen Euro Einsparung pro Jahr. Betroffen sind laut SPD-Fraktion Troisdorf, Hennef, Windeck und Sankt Augustin-Menden: Die Linie 501 verliert ihre Verstärkerfahrten, die 502 den Sonntags-Taxibus, die 536 wird eingestellt und teilweise durch die verlängerte 537 ersetzt, die SB 56 wird samstagsmorgens ausgedünnt. Zusätzlich sollen Grundschüler nur noch drei statt vier tägliche Rückfahrten bekommen.",
+          "einordnung": "Troisdorf zahlt doppelt: über die Kreisumlage, die trotz Kürzung weiter steigt, und über ein dünneres Busangebot in die Nachbarkommunen. Wer auf Linien wie die 501 angewiesen ist, sollte ab dem Fahrplanwechsel umplanen.",
           "quellen": [
-            {"name": "DB InfraGO / Deutsche Bahn, 26.11.2026", "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-duesseldorf-de/presseinformationen-regional/Troisdorf-Hennef-Siegen-DB-InfraGO-beginnt-im-Dezember-2026-mit-umfassender-Modernisierung-der-Siegstrecke-14100914"},
-            {"name": "Stadt Hennef, 30.11.2026", "url": "https://www.hennef.de/sperrung-der-siegtalstrecke"},
-            {"name": "General-Anzeiger Bonn, 11.12.2026", "url": "https://ga.de/verkehr/news/bonn-fahrplanwechsel-13-dezember-aenderungen-bei-bus-und-bahn_aid-64411661"}
+            {"name": "Kölner Stadt-Anzeiger, 09.12.2026", "url": "https://www.ksta.de/region/rhein-sieg-bonn/siegburg/rhein-sieg-kreis-rsvg-plant-kuerzung-von-35-buslinien-1-1434826"},
+            {"name": "Honnef heute, 12.12.2026", "url": "https://honnef-heute.de/buergerverein-aegidienberg-entsetzt-ueber-geplante-streichung-der-buslinie-561/"}
           ]
         }
       ]
@@ -45,14 +51,22 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen 4,26 Prozent — dafür lässt sich der Kaufpreis drücken",
-          "aufmacher": "Trotz gestiegener Zinsen sitzen Käufer am längeren Hebel: Wohnimmobilien sind seit dem Julihöchststand rund zwei Prozent günstiger, und Verkäufer lassen beim Preis nach.",
-          "fakten": "Der bundesweite Durchschnittszins für zehnjährige Darlehen lag zu Monatsbeginn bei 4,26 Prozent, bei Interhyp am 7. Dezember bei 4,22 Prozent. Nach Beobachtung von Interhyp lassen sich Wunschpreise seit dem Zinsanstieg deutlich leichter nachverhandeln — vor allem bei älteren Häusern mit schlechter Energieeffizienzklasse, wo die Nachlässe höher ausfallen als bei Wohnungen. Die Mieten laufen gegenläufig: In Siegburg stieg die Angebotskaltmiete für Wohnungen seit Juli von 10,40 auf 10,80 Euro je Quadratmeter, ein Plus von 3,8 Prozent.",
-          "einordnung": "Genau die Konstellation für die Cashflow-Rechnung: hoher Zins drückt den Kaufpreis, während die Miete weiter steigt. Bei Objekten mit Sanierungsbedarf zählt derzeit der Endenergiebedarf mehr als der Quadratmeterpreis — und eine durchgerechnete Modernisierung ist das beste Verhandlungsargument.",
+          "titel": "Heizen verteuert sich um bis zu 70 Prozent — Wärmepumpen sind die Ausnahme",
+          "aufmacher": "Ölheizungen kosteten im Herbst rund 70 Prozent mehr als im Vorjahr, Gas knapp 16 Prozent mehr — nur Wärmepumpen wurden billiger.",
+          "fakten": "Verivox verglich die Heizkosten von September bis November 2025 und 2026 für einen Musterhaushalt mit 20.000 Kilowattstunden: Heizöl stieg von 469 auf 799 Euro, Gas von 544 auf 630 Euro, Wärmepumpen sanken von 395 auf 384 Euro. Der Gaspreis lag im November bei durchschnittlich 13,59 Cent je Kilowattstunde (plus 24 Prozent), Heizöl verteuerte sich um rund 77 Prozent — obwohl der Herbst mild war und etwa drei Prozent weniger Heizenergie verbraucht wurde.",
+          "einordnung": "In der Heizkostenabrechnung schlägt der Vorjahresvergleich voll durch, und die Wärmepumpe ist der einzige Posten, der stabil bleibt. Für Mieterhöhungen taugt der Anstieg nicht, für Nachzahlungen in der Betriebskostenabrechnung schon.",
           "quellen": [
-            {"name": "dpa/Interhyp, 13.12.2026", "url": "https://de.finance.yahoo.com/nachrichten/interhyp-preisnachl%C3%A4sse-haus-wohnung-040006085.html"},
-            {"name": "Interhyp, Bauzinsen Stand 07.12.2026", "url": "https://www.interhyp.de/zinsen"},
-            {"name": "Immowelt, Angebotsmieten Siegburg, Stand Dezember 2026", "url": "https://www.immowelt.de/suche/mieten/wohnung/nordrhein-westfalen/siegburg-53721/ad08de2272"}
+            {"name": "tagesschau.de, 13.12.2026", "url": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html"},
+            {"name": "Funke Mediengruppe / Morgenpost", "url": "https://www.morgenpost.de/wirtschaft/article413922563/oel-gas-oder-waermepumpe-analyse-zeigt-wer-rein-beim-heizen-draufzahlt.html"}
+          ]
+        },
+        {
+          "titel": "Bauzins startet mit 4,00 Prozent in die EZB-Woche",
+          "aufmacher": "Der beste Zins für zehnjährige Darlehen liegt zum Wochenstart bei 4,00 Prozent effektiv — am Donnerstag entscheidet die EZB.",
+          "fakten": "Dr. Klein meldet für den 14. Dezember 3,93 Prozent Sollzins und 4,00 Prozent effektiv bei zehn Jahren Sollzinsbindung; 15 Jahre kosten 4,22, 20 Jahre 4,33, 30 Jahre 4,61 Prozent effektiv. Seit Juli sind die Bauzinsen um rund 0,8 Prozentpunkte gestiegen, das Jahreshoch lag im September. Im repräsentativen Beispiel (350.000 Euro Darlehen, 2 Prozent Tilgung) liegt die Monatsrate bei 1.730 Euro; der Expertenrat erwartet bis Jahresende einen Korridor von 4,0 bis 4,5 Prozent.",
+          "einordnung": "Für eine Anschlussfinanzierung ist das der schlechteste Moment zum Abwarten: Der Markt hat die dritte EZB-Erhöhung am 17. Dezember bereits eingepreist, ein Sicherheitsaufschlag käme erst danach.",
+          "quellen": [
+            {"name": "Dr. Klein, Bauzinsen Stand 14.12.2026", "url": "https://www.drklein.de/aktuelle-bauzinsen.html"}
           ]
         }
       ]
@@ -61,13 +75,13 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB entscheidet am Donnerstag — dritte Erhöhung wird wahrscheinlich",
-          "aufmacher": "Vor der letzten EZB-Ratssitzung des Jahres am 17. Dezember mehren sich die Stimmen für einen weiteren Zinsschritt.",
-          "fakten": "Der Einlagesatz liegt seit dem 16. September bei 2,50 Prozent, der Hauptrefinanzierungssatz bei 2,65, der Spitzenrefinanzierungssatz bei 2,90 Prozent. Bundesbankpräsident Joachim Nagel sagte der WirtschaftsWoche, „möglicherweise müssen wir im Dezember noch einmal nachlegen“, und nennt den Konflikt am Persischen Golf als Preistreiber — Gas koste dreimal so viel wie vor einem Jahr. Die Inflation im Euroraum sank im November auf 3,7 Prozent, nach 4,0 Prozent im Oktober, liegt damit aber weiter über dem Ziel von zwei Prozent. Die US-Notenbank hatte am 9. Dezember bereits um 0,25 Punkte auf 4,00 bis 4,25 Prozent erhöht.",
-          "einordnung": "Ein Schritt auf 2,75 Prozent schlägt mit Verzögerung auf Bauzinsen und damit auf jede Anschlussfinanzierung durch — Zinsbindung für geplante MFH-Käufe jetzt durchrechnen, nicht erst nach dem Beschluss.",
+          "titel": "Rekordjahr der Übernahmen: Deutsche Firmen sind das bevorzugte Ziel",
+          "aufmacher": "2026 ist das stärkste Jahr für Fusionen und Übernahmen seit 2021 — und Deutschland war im ersten Halbjahr das beliebteste Ziel ausländischer Käufer in der EU.",
+          "fakten": "JP Morgan beziffert den globalen Investmentbanking-Umsatz auf 98 Milliarden Dollar, den höchsten Stand seit 2021, davon rund 40 Milliarden aus dem M&A-Geschäft; Treiber sind Megadeals über zehn Milliarden Dollar. Größter Abschluss: Kone kauft TK Elevator für 34,4 Milliarden Dollar, gefolgt von Uber und Delivery Hero mit 18,9 Milliarden Dollar. Laut KPMG war Deutschland im ersten Halbjahr 2026 bevorzugtes Ziel ausländischer Käufer innerhalb der EU; M&A-Professor Christoph Schalast zählt rund 175 Deals von US-Käufern in Deutschland — bei etwa 130.000 Mittelstandsunternehmen, die vor einer Nachfolgeregelung stehen.",
+          "einordnung": "Genau das ist der Markt für einen Quixx24-Verkauf: Bewertungen ziehen in einem Rekordjahr an, und die Nachfolgelücke im Mittelstand schafft Nachfrage. Wer verkaufen will, verhandelt derzeit aus einer Position der Stärke, nicht aus der des Gedrängten.",
           "quellen": [
-            {"name": "Cash., 09.12.2026", "url": "https://www.cash-online.de/a/ezb-zinsentscheid-im-dezember-nagel-bringt-weitere-zinserhoehung-ins-spiel-733051/"},
-            {"name": "tagesschau.de, 09.12.2026", "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"}
+            {"name": "tagesschau.de, 14.12.2026", "url": "https://www.tagesschau.de/wirtschaft/unternehmen/fusionen-uebernahmen-jpmorgan-rekordjahr-100.html"},
+            {"name": "FINANCE Magazin (KPMG M&A Outlook)", "url": "https://www.finance-magazin.de/deals/ma/ma-deals-mercedes-merck-bavaria-film-257369/"}
           ]
         }
       ]
@@ -76,27 +90,29 @@
       "titel": "IT / Server",
       "artikel": [
         {
-          "titel": "Frigate-Sicherheitslücke schließen — 0.18.3 → 0.18.4",
-          "aufmacher": "Ein Update ist Pflicht: Frigate 0.18.4 behebt eine Authentifizierungs-Umgehung per Request Smuggling.",
-          "fakten": "Frigate 0.18.4 (Release vom 6. Dezember) hebt das nginx-vod-module auf 1.11.3 und schließt die Lücke GHSA-mfpr-ww27-42p4, „Authentication Bypass via Request Smuggling“; inhaltlich sonst nur Doku und kleine Ergänzungen. Ebenfalls offen: PV Forecast Card v2.0.3 → v2.1.0 (12. Dezember, Stabilitäts- und Bugfixes ohne neue Funktionen) und der Home Assistant MCP Server (Dev) mit einem Sprung von 9.6.0.dev3995 auf 10.0.0.dev4012 — für den Dev-Kanal sind keine Release Notes hinterlegt, Auto-Update ist dort aktiv. Alle übrigen Stände (HA Core, Supervisor, OS, übrige Add-ons, HACS) sind aktuell.",
-          "einordnung": "Frigate hängt im Kamerapfad und ist aus dem Netz erreichbar — diese Lücke zuerst schließen. Die beiden anderen Updates sind unkritisch und können in Ruhe folgen.",
+          "titel": "Fünf Updates warten — Spook springt auf Version 6",
+          "aufmacher": "Der Spook-Helfer bekommt mit 6.0.0 erstmals eine eigene Seite in der Seitenleiste und KI-Anbindung; daneben stehen vier kleinere Aktualisierungen an.",
+          "fakten": "Spook 5.12.0 → 6.0.0 (HACS): eigene Panel-Seite, die den Zustand des Hauses prüft und Reparaturen priorisiert, plus KI-Anbindung — ein Major-Release, das nach dem Einspielen einmal angesehen werden sollte. ConnectLife 1.3.0 → 1.4.0: sieben neue Geräte (vier Waschmaschinen und Waschtrockner, drei Kühlschränke), negative Temperaturen im MyFreshChoice-Fach, neuer Schalter „Auto door open“ für Geschirrspüler — und relevant: die Anmeldung über die ConnectLife-Website scheitert seit dem 12. Dezember, der Reparaturhinweis verweist auf Benutzername und Passwort. NextFloor 0.39.1 → 0.39.2: Dachfarbe für die realistische Ansicht, dünnere Maßlabels über Theme-Variablen, ein doppelter Energiebogen zum Auto ist behoben. Dazu Home Assistant MCP Server (Dev) dev4017 → dev4026 und NAS WebDAV 2.4.8 → 2.4.9.",
+          "einordnung": "Reihenfolge: erst Spook 6.0.0 samt neuer Panel-Seite prüfen, danach ConnectLife — dort hängt die Hisense-Anbindung an der Login-Umstellung. NextFloor und WebDAV sind unkritisch.",
           "quellen": [
-            {"name": "Frigate Release 0.18.4", "url": "https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4"},
-            {"name": "PV Forecast Card v2.1.0", "url": "https://github.com/dropqube/pv-forecast-card/releases/tag/v2.1.0"}
+            {"name": "Spook v6.0.0", "url": "https://github.com/frenck/spook/releases/tag/v6.0.0"},
+            {"name": "ConnectLife HA v1.4.0", "url": "https://github.com/oyvindwe/connectlife-ha/releases/tag/v1.4.0"},
+            {"name": "NextFloor v0.39.2", "url": "https://github.com/therealMRBK/NextFloor/releases/tag/v0.39.2"},
+            {"name": "Synology WebDAV Release Notes", "url": "https://www.synology.com/en-global/releaseNote/WebDAVServer"}
           ]
         }
       ]
     },
     {
-      "titel": "Deutsche / europäische KI",
+      "titel": "Haushaltsroboter",
       "artikel": [
         {
-          "titel": "Mistral baut Physik-Modell für Crash-Simulationen",
-          "aufmacher": "Mistral AI veröffentlicht mit Crashtral ein Physik-Foundation-Modell, das die Verformung einer Fahrzeugkarosserie beim Frontalaufprall in Sekunden statt in Stunden vorhersagt.",
-          "fakten": "Das Modell hat 1,5 Milliarden Parameter, wurde auf 40.000 Vollfahrzeug-Simulationen trainiert und gibt Knotenverschiebung, Spannung und plastische Dehnung in 5-Millisekunden-Schritten aus — laut Mistral mit Millimetergenauigkeit und übertragbar von Fahrzeug zu Fahrzeug. Das Paper liegt als arXiv 2612.04257 vor, die offenen Gewichte folgen im Januar 2027 auf Hugging Face. Crashtral ist das erste Modell der „Forged“-Reihe; nach Mistral-Angaben haben 2026 zehn Industriekunden, darunter fünf der zehn größten europäischen Industrieunternehmen, Mistral als Partner für souveräne KI gewählt.",
-          "einordnung": "Kein Consumer-Produkt, aber ein strategisches Signal: Europa tritt nicht beim Chatbot gegen die USA an, sondern bei Ingenieurs-KI für die Industrie — und liefert die Gewichte gleich offen mit.",
+          "titel": "Amazon steigt ins Hausrobotergeschäft: „Sprout“ ist 1,07 Meter groß",
+          "aufmacher": "Amazon hat mit Fauna Robotics seit März ein eigenes Hausroboter-Team; der Prototyp Sprout wird jetzt Forschern und Entwicklern vorgeführt — an Privatkunden verkauft Amazon nichts.",
+          "fakten": "Sprout ist 1,07 Meter groß (3,5 Fuß), wiegt rund 23 Kilogramm (50 Pfund) und fährt auf Rollen mit gepolstertem Gehäuse; im CNBC-Test griff er zum falschen Getränk und ließ die Dose fallen. Erste Kunden sind Nvidia, Disney sowie Stanford, MIT und Carnegie Mellon — sie erhalten Hardware plus Entwicklungskit. Einen Verkaufspreis nennt Amazon nicht, einen Termin für Privatkunden gibt es nicht; Amazons früherer Hausroboter Astro (1.450 Dollar) blieb im Beta-Stadium stecken.",
+          "einordnung": "Bestellbar wird dadurch nichts: Amazons Einstieg ist Entwickler-Hardware, kein Produkt für den Haushalt. Interessant ist er trotzdem — der drittgrößte Cloud-Anbieter baut eigene Haushaltsrobotik, und wenn die Plattform steht, ist der Weg zum Endkunden kürzer als bei jedem Start-up.",
           "quellen": [
-            {"name": "Mistral AI, Newsroom", "url": "https://mistral.ai/news/mistral-crash-dynamics"}
+            {"name": "CNBC, 12.12.2026", "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"}
           ]
         }
       ]
@@ -105,12 +121,12 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇳🇱 Niederlande — NOS, 13.12.2026: Über 130.000 demonstrieren gegen die AfD",
-          "aufmacher": "In Deutschland sind am Samstag nach Angaben des Organisators Campact mehr als 130.000 Menschen gegen die AfD und Rechtsextremismus auf die Straße gegangen.",
-          "fakten": "Anlass ist die Wahl von Ulrich Siegmund zum Ministerpräsidenten Sachsen-Anhalts am 8. Dezember — der erste AfD-Ministerpräsident eines Bundeslandes seit 1945. In Hamburg und Berlin waren es laut NOS je rund 30.000 Menschen, in München, Düsseldorf und Leipzig je rund 10.000, dazu Proteste in Hannover, Stuttgart, Dortmund, Dresden und Erfurt. Die Demonstrierenden fordern, dass die CDU jede Zusammenarbeit mit der AfD ausschließt, und verlangen die Prüfung eines Parteiverbots.",
-          "einordnung": "Die niederländische Berichterstattung liest den 8. Dezember als Zäsur für die Berliner Koalition — Kanzler Merz selbst sprach von einem „tiefen Einschnitt“. Für den Standort heißt das: Förder- und Genehmigungspolitik bleibt bis zur Bundestagswahl schwer kalkulierbar. (Original: „Protesten in Duitsland tegen AfD, demonstranten willen onderzoek verbod partij“)",
+          "titel": "🇳🇱 Niederlande — NOS, 13.12.2026: Sabotage-Verdacht auf der neuen Grenzstrecke Coevorden–Bad Bentheim",
+          "aufmacher": "Am ersten Wochenende der nach 87 Jahren wiedereröffneten Grenzstrecke fielen sieben von 13 Zügen aus; die deutsche Polizei ermittelt wegen gezielter Manipulation.",
+          "fakten": "Der Direktor der Bentheimer Eisenbahn, Joachim Berends, sprach in deutschen Medien von „harten Hinweisen“ auf Sabotage: Wer das getan habe, brauche Kenntnis der Bahnsicherung und einen Schlüssel für die Gerätehäuschen; Anzeige sei gestellt. Die niederländische Bahngesellschaft ProRail geht von einem Vorfall auf deutscher Seite aus, bestätigt die Sabotage aber nicht. Quelle: Niederlande, NOS, 13.12.2026 (Original: „Duitse politie onderzoekt sabotage bij nieuwe treinverbinding“)",
+          "einordnung": "Für Deutschland ist das mehr als eine Regionalmeldung: Der erste sicherheitsrelevante Zwischenfall auf einer frisch eröffneten Ausbaustrecke trifft ausgerechnet den deutsch-niederländischen Schienenverkehr.",
           "quellen": [
-            {"name": "NOS, 13.12.2026", "url": "https://nos.nl/artikel/2643577-protesten-in-duitsland-tegen-afd-demonstranten-willen-onderzoek-verbod-partij"}
+            {"name": "NOS, 13.12.2026", "url": "https://nos.nl/artikel/2643579-duitse-politie-onderzoekt-sabotage-bij-nieuwe-treinverbinding"}
           ]
         }
       ]
