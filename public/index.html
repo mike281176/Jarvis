@@ -1026,7 +1026,7 @@ async function ladeKassenbuch() {
     const offen = (d.geplatzt || []).filter(g => !g.erledigt);
     const offenSumme = offen.reduce((s, g) => s + (g.betrag || 0), 0);
     set('kbGeplatzt', offen.length ? eur(offenSumme) : '0');
-    set('kbStand', d.stand ? 'Stand ' + d.stand.slice(0,10) : '—');
+    set('kbStand', d.stand ? 'Stand ' + deutsch(d.stand.slice(0,10)) : '—');
     set('kbHinweis', `${s.buchungen || 0} Buchungen · ${(d.auszuege||[]).length} Auszüge · VR-Bank`);
   } catch(e) { set('kbHinweis', 'nicht erreichbar'); }
 }
@@ -1047,7 +1047,7 @@ function openKassenbuch() {
 function zeichneKassenbuch() {
   if (!kbDaten) return;
   const s = kbDaten.summen || {};
-  set('kbDetailStand', kbDaten.stand ? kbDaten.stand.slice(0,16).replace('T',' ') : '—');
+  set('kbDetailStand', kbDaten.stand ? deutsch(kbDaten.stand.slice(0,10)) + (kbDaten.stand.length > 10 ? ' · ' + kbDaten.stand.slice(11,16) + ' Uhr' : '') : '—');
   set('kbDaus', eur(s.ausgaben)); set('kbDein', eur(s.einnahmen)); set('kbDsaldo', eur(s.saldo));
   // Nicht bezahlte Zahlungen
   const offen = (kbDaten.geplatzt || []).filter(g => !g.erledigt);
@@ -1073,11 +1073,13 @@ function zeichneKassenbuch() {
 
   const v = kbDaten.doppelverdacht || [];
   $('kbWarn').innerHTML = v.length
-    ? v.map(x => `<div class="kv"><span>${x.empfaenger}<br><span class="mut">${x.buchungen.join(' und ')}${x.tage===0?' · gleicher Tag':' · '+x.tage+' Tage'}</span></span><b class="num warn">${eur(x.betrag)}</b></div>`).join('')
+    ? v.map(x => `<div class="kv"><span>${x.empfaenger}<br><span class="mut">${x.buchungen.map(b => deutsch(String(b).slice(0,10))).join(' und ')}${x.tage===0?' · gleicher Tag':' · '+x.tage+' Tage'}</span></span><b class="num warn">${eur(x.betrag)}</b></div>`).join('')
     : '<div class="mut">nichts gefunden</div>';
-  $('kbListe').innerHTML = (kbDaten.letzte || []).slice(0,25).map(b =>
-    `<div class="kv"><span>${b.datum.slice(5)} ${(b.empfaenger||b.art).slice(0,28)}</span>
-     <b class="num ${b.richtung==='aus'?'':'ok'}">${b.richtung==='aus'?'−':'+'}${eur(b.betrag)}</b></div>`).join('');
+  $('kbListe').innerHTML = (kbDaten.letzte || []).slice(0,25).map(b => {
+    const d = deutsch(String(b.datum).slice(0,10));
+    return `<div class="kv"><span>${d.slice(0,6)} ${(b.empfaenger||b.art).slice(0,28)}</span>
+     <b class="num ${b.richtung==='aus'?'':'ok'}">${b.richtung==='aus'?'−':'+'}${eur(b.betrag)}</b></div>`;
+  }).join('');
 }
 
 // ============ Bewertungs-App (Flip-Deal) ============
