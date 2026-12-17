@@ -233,8 +233,8 @@ body.flip-offen{overflow:hidden}
         <div class="mut num" style="text-align:right"><span id="suRate">—</span><br>Rate / Monat</div>
       </div>
       <div class="bar"><i id="suBar" style="width:0%"></i></div>
-      <div class="between mut" style="margin-top:7px">
-        <span id="suGetilgt">getilgt 0 %</span><span id="suZins">Zins 0 % · Tilgung 0 %</span>
+      <div class="between mut" style="margin-top:7px;gap:8px;flex-wrap:wrap">
+        <span id="suGetilgt" style="white-space:nowrap">getilgt 0 %</span><span id="suZins" style="white-space:nowrap">Zins 0 % · Tilgung 0 %</span>
       </div>
     </div></div>
 
@@ -581,17 +581,28 @@ async function ladeImmobilien() {
 
   const rest = kredite.reduce((s,k) => s + (k.restschuld_aktuell || 0), 0);
   const summe = kredite.reduce((s,k) => s + (k.darlehenssumme || 0), 0);
-  const rate = kredite.reduce((s,k) => s + (k.darlehenssumme||0) * ((k.zins||0)+(k.tilgung||0))/1200, 0);
-  const getilgt = summe ? Math.max(0, Math.min(100, (1 - rest/summe) * 100)) : 0;
+  const summeVollstaendig = kredite.length > 0 && kredite.every(k => k.darlehenssumme);
+  // Rate bevorzugt aus dem Vertrag (rate_monat), sonst Annuitätenformel
+  const rate = kredite.reduce((s,k) =>
+    s + (k.rate_monat || (k.darlehenssumme || 0) * ((k.zins || 0) + (k.tilgung || 0)) / 1200), 0);
+  // Mischzins und Mischtilgung, gewichtet nach Restschuld
+  const gewichtet = feld => rest ? kredite.reduce((s,k) => s + (k[feld] || 0) * (k.restschuld_aktuell || 0), 0) / rest : 0;
 
   set('suRest', rest ? eur(rest) : '—');
   set('suRate', rate ? eur(rate) : '—');
-  set('suStand', kredite.length ? `Stand ${stand}` : 'keine Daten');
-  set('suBar', ''); $('suBar').style.width = getilgt.toFixed(1) + '%';
-  set('suGetilgt', `getilgt ${getilgt.toFixed(1)} % von ${eur(summe)}`);
-  const zins = kredite.length ? kredite.reduce((s,k)=>s+(k.zins||0),0)/kredite.length : 0;
-  const tilg = kredite.length ? kredite.reduce((s,k)=>s+(k.tilgung||0),0)/kredite.length : 0;
-  set('suZins', `Zins ${zins.toFixed(2)} % · Tilgung ${tilg.toFixed(2)} %`);
+  const standText = /^\d{4}-\d{2}-\d{2}$/.test(stand) ? stand.split('-').reverse().join('.') : stand;
+  set('suStand', kredite.length ? `Stand ${standText}` : 'keine Daten');
+  if (summeVollstaendig) {
+    const getilgt = Math.max(0, Math.min(100, (1 - rest/summe) * 100));
+    $('suBar').style.width = getilgt.toFixed(1).replace('.', ',') + '%';
+    set('suGetilgt', `getilgt ${getilgt.toFixed(1).replace('.', ',')} % von ${eur(summe)}`);
+  } else {
+    // Ohne Ursprungsbetrag ist kein Tilgungsfortschritt darstellbar — Balken weglassen statt leer zeigen
+    $('suBar').parentElement.style.display = 'none';
+    set('suGetilgt', 'Ursprungsbetrag unbekannt');
+  }
+  const prozent = v => v.toFixed(2).replace('.', ',') + ' %';
+  set('suZins', `Zins ${prozent(gewichtet('zins'))} · Tilgung ${prozent(gewichtet('tilgung'))}`);
 
   // Bestand (lokale Objekte)
   let objekte = [];

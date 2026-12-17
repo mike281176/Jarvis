@@ -1,28 +1,41 @@
 {
-  "lender": "LVM Versicherung",
-  "lastUpdated": "2026-08-14",
+  "lender": "LVM Immobilienfinanzierung (Vermittlung: Agentur Eschmann)",
+  "lastUpdated": "2025-12-31",
+  "standHinweis": "Restschulden aus den Zinsbescheinigungen der LVM für das Geschäftsjahr 2025",
   "kredite": [
     {
       "vertragsnummer": "01617662210",
-      "bezeichnung": "Hypothek Moselstraße 46",
-      "darlehenssumme": 180000,
-      "restschuld_aktuell": 165432.00,
-      "zins": 3.25,
-      "tilgung": 1.0,
-      "rate_monat": 637.50,
-      "zinsbindung_bis": "2031-06-30",
-      "besicherung": "Moselstraße 46, Troisdorf"
+      "referenznummer": "48.511.360/6",
+      "bezeichnung": "LVM-Immobilienfinanzierung Moselstraße 46",
+      "kreditnehmer": ["Mike Schiller", "Tanja Schiller"],
+      "darlehenssumme": null,
+      "restschuld_aktuell": 91729.24,
+      "restschuld_stand": "2025-12-31",
+      "zins": 1.75,
+      "tilgung": 10.36,
+      "rate_monat": 1118.54,
+      "zinsen_2025": 1698.65,
+      "tilgung_2025": 10605.29,
+      "besicherung": "Moselstraße 46, Troisdorf — Grundschuld 1. Rang",
+      "hergeleitet": "Zins und Tilgungssatz aus der Zinsbescheinigung 2025 gerechnet (Zins ÷ mittlerer Saldo, Tilgung ÷ Jahressaldo); der Ursprungsbetrag steht in keinem vorliegenden Beleg",
+      "quelle": "Zinsbescheinigung 2025 (Paperless 1816), Bestätigung 26.01.2024 (Paperless 1289), Zinsbescheinigung 2022 (Paperless 594)"
     },
     {
       "vertragsnummer": "01500132210",
-      "bezeichnung": "LVM Privatdarlehen (Tanja)",
-      "darlehenssumme": 120000,
-      "restschuld_aktuell": 112800.00,
-      "zins": 4.50,
-      "tilgung": 1.0,
-      "rate_monat": 550.00,
-      "zinsbindung_bis": "2028-12-31",
-      "besicherung": "Privat"
+      "referenznummer": "47.023.145/9",
+      "bezeichnung": "LVM-Immobilienfinanzierung — zweites Darlehen (Modernisierung)",
+      "kreditnehmer": ["Mike Schiller", "Tanja Schiller"],
+      "darlehenssumme": 70000,
+      "restschuld_aktuell": 65310.39,
+      "restschuld_stand": "2025-12-31",
+      "zins": 1.90,
+      "tilgung": 2.21,
+      "rate_monat": 227.50,
+      "zinsen_2025": 1256.11,
+      "tilgung_2025": 1473.89,
+      "besicherung": "Moselstraße 46, Troisdorf",
+      "hergeleitet": "Zins und Tilgungssatz aus der Zinsbescheinigung 2025; Rate aus Zins + Tilgung des Geschäftsjahres (zwölf Raten)",
+      "quelle": "Zinsbescheinigung 2025 (Paperless 1815/1540), Bestätigung 2023 (Paperless 1425), Baufinanzierungsvorschlag 04.04.2022 (Paperless 2557: 70.000 €, 2,15 % Sollzins, 2 % anfängliche Tilgung)"
     }
   ]
 }
