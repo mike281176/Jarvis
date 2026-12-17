@@ -1,13 +1,13 @@
 {
-  "datum": "Mittwoch, 16.12.2026",
+  "datum": "Donnerstag, 17.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "7 °C · Regen 0 % · UV 1,2",
-          "aufmacher": "☀️ klar, tagsüber bis 11,1 °C, nachts runter auf 5,1 °C.",
-          "fakten": "",
+          "titel": "6,9 °C · Regen 25 % · UV 0,4",
+          "aufmacher": "☁️ bedeckt, tagsüber bis 8,5 °C, nachts runter auf 4,8 °C.",
+          "fakten": "Trocken bleibt es überwiegend, die Regenwahrscheinlichkeit liegt bei 25 Prozent. UV-Index 0,4 — Schutzmaßnahmen nicht nötig.",
           "einordnung": "",
           "quellen": []
         }
@@ -29,6 +29,13 @@
           "fakten": "",
           "einordnung": "",
           "quellen": []
+        },
+        {
+          "titel": "Mo 21.12.2026 — Hochzeitstag mit Tanja (seit 2007)",
+          "aufmacher": "",
+          "fakten": "",
+          "einordnung": "",
+          "quellen": []
         }
       ]
     },
@@ -36,13 +43,32 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Kreistag Siegburg: Haushalt 2027 beschlossen, Kreisumlage 33,10 Prozent, Busnetz gekürzt",
-          "aufmacher": "Der Rhein-Sieg-Kreis hat am Montag seinen Haushalt 2027 verabschiedet — mit einer allgemeinen Kreisumlage von 33,10 Prozent statt der im Entwurf geplanten 33,95 Prozent.",
-          "fakten": "Der Kreis gibt 2027 rund 1,17 Milliarden Euro aus und schließt mit 40,5 Millionen Euro Fehlbetrag; von der Ausgleichsrücklage bleiben danach etwa 1,75 Millionen Euro. Beschlossen wurde gegen die Stimmen von SPD, AfD und BSW. Am selben Abend strich die Mehrheit rund 535.000 Fahrplankilometer im RSVG-Busnetz, von Troisdorf bis Windeck, und verabschiedete zugleich einen Klimakatalog, der mehr Busverkehr verlangt. Bis 2030 soll die Umlage von 365 Millionen Euro (2026) auf rund 480 Millionen steigen; nach eigener Rechnung der BSW-Kreistagsgruppe sind das etwa 191 Euro je Einwohner und Jahr, die über kurz oder lang aus der Grundsteuer kommen.",
-          "einordnung": "Troisdorf zahlt über die Kreisumlage mit, und die Buskürzungen treffen die Ortsteile direkt. Für MFH-Besitzer ist die Kombination unangenehm: steigende Umlage plus dünnerer ÖPNV drücken Vermietbarkeit und erhöhen den Druck auf die Grundsteuerhebesätze.",
+          "titel": "Grabenstraße in Sieglar vier Monate voll gesperrt",
+          "aufmacher": "Seit dem 16. Dezember ist die Grabenstraße in Sieglar zwischen Kreisverkehr und Eintrachtstraße voll gesperrt — bis zum 30. April 2027.",
+          "fakten": "Grund sind Verlegungsarbeiten an Strom-, Gas- und Wasserleitungen; eine Umleitung ist ausgeschildert. In Spich bleibt die Josef-Frank-Straße 10–18 noch bis 23. Dezember dicht. Ab dem 4. Januar folgen die Telegrafstraße 15 (bis 15. Januar) sowie die Lohmarer Straße zwischen Römerstraße und Heimbachstraße mit Teilsperrung der Römerstraße (bis 29. Januar).",
+          "einordnung": "Für Sieglar und Spich heißt das monatelange Umwege für Handwerker und Mieter — Zufahrten vor Terminen kurz prüfen.",
           "quellen": [
-            {"name": "General-Anzeiger, 14.12.2026", "url": "https://ga.de/region/sieg-und-rhein/siegburg/rhein-sieg-kreis-kreisumlage-steigt-weniger-als-befuerchtet_aid-159763575"},
-            {"name": "BSW-Gruppe im Kreistag Rhein-Sieg, Beschlussprotokoll 14.12.2026", "url": "https://bsw-gruppe.com/"}
+            {"name": "Stadt Troisdorf, PM Nr. 676 vom 16.12.2026", "url": "https://treffpunkt-troisdorf.de/aktuelle-verkehrsmeldungen-17/"},
+            {"name": "troisdorf.de", "url": "https://www.troisdorf.de/"}
+          ]
+        },
+        {
+          "titel": "Kreistag beschließt neue Rettungsdienst-Satzung",
+          "aufmacher": "Der Rhein-Sieg-Kreis hat am 14. Dezember die neue Satzung für den Rettungsdienst beschlossen; sie gilt ab 31. Dezember 2026.",
+          "fakten": "Die Satzung löst die Fassung vom 5. Oktober 2026 ab und kalkuliert Rettungsdienst- und Leitstellengebühren bis zum 31. Dezember 2027 neu. Weil Einvernehmen mit den gesetzlichen Krankenkassen besteht, ist die Kostenübernahme geklärt. Siegburg, Troisdorf, Hennef, Niederkassel, Königswinter und Lohmar betreiben eigene Rettungswachen und beschließen deshalb eigene Satzungen.",
+          "einordnung": "Troisdorf regelt seine Gebühren selbst — für die Hausverwaltung sind das keine umlagefähigen Betriebskosten, für Quixx24 aber ein Kostenfaktor bei Einsätzen.",
+          "quellen": [
+            {"name": "Rhein-Sieg-Kreis, PM Nr. 361 vom 15.12.2026", "url": "https://treffpunkt-troisdorf.de/neukalkulation/"},
+            {"name": "Rhein-Sieg-Kreis", "url": "https://www.rhein-sieg-kreis.de/"}
+          ]
+        },
+        {
+          "titel": "Bonn bekommt Zusatzvereinbarung zum Berlin/Bonn-Gesetz",
+          "aufmacher": "Der Bundesstandort Bonn wird mit einer Zusatzvereinbarung zum Berlin/Bonn-Gesetz gestärkt — mit Folgen bis in den Rhein-Sieg-Kreis.",
+          "fakten": "Kern ist der Ausbau der Hardthöhe mit der gebündelten Ansiedlung mehrerer tausend Dienstposten des Verteidigungsministeriums. Vorgesehen sind außerdem eine eigene Straßenbahnhaltestelle „Hardthöhe/Südwache\" und die „Westbahn\" als Infrastrukturprojekt. Zusätzlich verankert die Vereinbarung Investitionen des Bundes und seiner Immobilienanstalt in den Wohnungsbau.",
+          "einordnung": "Mehr Bundesdienstposten im Bonner Süden bedeutet zusätzliche Mietnachfrage — ein Argument für Bestandshaltung in Troisdorf und Siegburg.",
+          "quellen": [
+            {"name": "Sebastian Hartmann MdB, PM 16.12.2026", "url": "https://treffpunkt-troisdorf.de/zusatzvereinbarung/"}
           ]
         }
       ]
@@ -51,13 +77,13 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Verkäufer geben nach: 5,3 Prozent Abschlag bei Häusern, 3,5 Prozent bei Wohnungen",
-          "aufmacher": "Wer derzeit kauft, verhandelt erfolgreich: Bei 822 ausgewerteten Verkäufen zwischen 1. August und 2. November 2026 lagen die tatsächlichen Kaufpreise im Schnitt 3,5 Prozent unter dem ursprünglichen Inseratspreis — bei Häusern 5,3 Prozent.",
-          "fakten": "In absoluten Zahlen waren das durchschnittlich 9.500 Euro Nachlass bei Wohnungen und 25.000 Euro bei Häusern. Wohnimmobilien sind seit dem Jahreshöchststand im Juli 2026 rund zwei Prozent günstiger geworden; der bundesweite Durchschnittszins lag Anfang Dezember bei 4,26 Prozent. Der Abschlag wächst mit schlechterer Energieeffizienzklasse, bei Häusern stärker als bei Wohnungen.",
-          "einordnung": "Genau der Hebel für deine Strategie: Der Kaufpreisabschlag wirkt sofort und dauerhaft auf den Cashflow, der Zins nur bis zur Refinanzierung. Bei schwacher Energieeffizienz ist der Nachlass am größten — dort muss die Modernisierungsrechnung aber vor dem Angebot stehen, sonst frisst die Sanierung den Rabatt.",
+          "titel": "Bauzinsen bleiben über vier Prozent — der Verhandlungsspielraum wächst",
+          "aufmacher": "Zehnjährige Baufinanzierungen kosten derzeit rund 4,1 bis 4,2 Prozent, Tendenz im Dezember leicht sinkend.",
+          "fakten": "Finanztip weist zum 15. Dezember 4,1 Prozent bei 60 Prozent Beleihung und 4,2 Prozent bei 80 Prozent aus; über 20 Jahre liegen die Sätze bei 4,8 bis 4,9 Prozent. Die Interhyp-Konditionen vom 10. bis 16. Dezember zeigen die Spanne deutlicher: 3,92 Prozent unter 70 Prozent Beleihung, 4,00 Prozent bei 80 Prozent, 4,31 Prozent über 90 Prozent. Das Expertenpanel ist gespalten — 40 Prozent erwarten weiter steigende Zinsen, je 30 Prozent gleichbleibende oder fallende. Seit Juli 2026 geben die Immobilienpreise nach; Verhandlungsabschläge sind laut Interhyp vor allem bei Häusern möglich.",
+          "einordnung": "Wer nur die Kaufnebenkosten aus Eigenkapital stellt, landet im 90-Prozent-Segment: 4,31 statt 3,92 Prozent kosten bei 300.000 Euro Darlehen rund 1.170 Euro Zinsen im Jahr — genau der Betrag, der den Cashflow kippt.",
           "quellen": [
-            {"name": "dpa via Ihre Vorsorge, 14.12.2026", "url": "https://www.ihre-vorsorge.de/finanzen/nachrichten/interhyp-preisnachlaesse-bei-haus-und-wohnung"},
-            {"name": "Interhyp, Zinsstand 07.12.2026", "url": "https://www.interhyp.de/zinsen"}
+            {"name": "Finanztip, Stand 15.12.2026", "url": "https://www.finanztip.de/baufinanzierung/hypothekenzinsen/"},
+            {"name": "Interhyp, Konditionen 10.–16.12.2026", "url": "https://www.interhyp.de/zinsen/"}
           ]
         }
       ]
@@ -66,14 +92,24 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "Anlegerstimmung kippt: ZEW-Erwartungen fallen um 11,6 Punkte auf 24,0",
-          "aufmacher": "Die ZEW-Konjunkturerwartungen für Deutschland sind im Dezember stärker als erwartet um 11,6 Punkte auf 24,0 Punkte gefallen.",
-          "fakten": "Es ist der kräftigste Rückgang seit Monaten; auch im Euroraum trübte sich die Stimmung ein. Am Donnerstag, 17. Dezember, legt die EZB um 14:15 Uhr ihren letzten Zinsentscheid des Jahres vor — bei einer Inflation von 3,7 Prozent im November (Oktober: 4,0), Kernrate 2,2 Prozent und Energie immer noch plus 18,1 Prozent. Der Markt rechnet mit einer Anhebung des Einlagensatzes von 2,50 Prozent.",
-          "einordnung": "Fallende Erwartungen und fallende Energiepreise sind das Argument gegen weitere Erhöhungen 2027 — für Anschlussfinanzierungen zählt genau das, nicht der Tageszins. Wer 2027 aus der Zinsbindung läuft, sollte jetzt eine Forward-Zusage rechnen lassen.",
+          "titel": "EZB entscheidet heute über die dritte Zinserhöhung des Jahres",
+          "aufmacher": "Die EZB legt heute um 14:15 Uhr ihren Zinsentscheid vor — erwartet wird der dritte Erhöhungsschritt 2026 um 0,25 Punkte auf 2,75 Prozent.",
+          "fakten": "Die Inflation im Euroraum lag im November bei 3,7 Prozent nach 4,0 Prozent im Oktober und damit klar über dem Ziel von 2,0 Prozent. Der Einlagenzins liegt seit September bei 2,50 Prozent. Die Commerzbank rechnet damit, dass die EZB ihre Inflationsprojektion für 2027 anhebt, weil Öl- und Gaspreise über dem Basisszenario liegen. Der DAX fiel am Mittwoch unter die Marke von 25.000 Punkten.",
+          "einordnung": "Steigende Zinsen helfen beim Tagesgeld und verteuern Anschlussfinanzierungen — bei Objekten mit Zinsbindungsende 2027 lohnt jetzt eine Forward-Zusage.",
           "quellen": [
-            {"name": "MarketScreener/Reuters, 15.12.2026", "url": "https://de.marketscreener.com/boerse-nachrichten/stimmung-deutscher-anleger-faellt-im-dezember-staerker-als-erwartet-wie-das-zew-ermittelt-ce7850ded18df323"},
-            {"name": "Eurostat, Inflations-Schnellschätzung November 2026", "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"},
-            {"name": "EZB, Sitzungskalender", "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html"}
+            {"name": "tagesschau, Marktbericht 16.12.2026", "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"},
+            {"name": "Cash., EZB-Zinsentscheid Dezember", "url": "https://www.cash-online.de/a/ezb-zinsentscheid-dezember-oelpreis-treibt-euro-inflation-733560/"},
+            {"name": "heise, EZB-Zinsentscheid 17.12.2026", "url": "https://www.heise.de/tarifrechner/finanzen/ezb-zinsentscheid-dezember-2026"}
+          ]
+        },
+        {
+          "titel": "Lagarde-Nachfolge: Spanier de Cos soll die EZB führen",
+          "aufmacher": "Am Abend soll ein verkürzter EU-Gipfel den Spanier Pablo Hernández de Cos zum künftigen EZB-Präsidenten bestimmen.",
+          "fakten": "Christine Lagarde tritt im Februar vorzeitig zurück; neuer Chefökonom soll der deutsche Ökonom Markus Brunnermeier werden. Ob mit der heutigen Erhöhung der Zinsgipfel erreicht ist, gilt als offen: Das ZEW Mannheim sieht wachsende Unterschiede zwischen den Ratsmitgliedern, die Commerzbank erwartet eher vage Signale aus der Pressekonferenz.",
+          "einordnung": "Ein Personalwechsel an der Spitze mitten in der Inflationsbekämpfung erhöht die Unsicherheit an den Kapitalmärkten — und damit die Aufschläge, die Banken für Forward-Darlehen verlangen.",
+          "quellen": [
+            {"name": "tagesschau, EZB vor weiterer Zinserhöhung", "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"},
+            {"name": "Morningstar, Ausblick 17.12.2026", "url": "https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten"}
           ]
         }
       ]
@@ -82,42 +118,35 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Drei Updates im Haus: Grundriss, Backup und MCP-Server",
-          "aufmacher": "NextFloor springt auf v0.39.4, dem NAS fehlt das Hyper-Backup-Update 4.3.0, und der MCP-Server zieht seine Dev-Builds automatisch nach.",
-          "fakten": "NextFloor v0.39.4 vom 15. Dezember repariert die 3D-Ansicht auf dem Handy (Wärmepumpe scrollt mit der Energiekarte, Energiekarte startet eingeklappt), Glaswände mit Brüstung unter einer Dachschräge und den Shader-Aufbau des realistischen Looks. Neu sind eine Dock-Position für Roboter-Karten ohne gemeldetes Dock, Verschieben der 3D-Ansicht per Strg+Ziehen sowie Türen und Fenster, die über die Wandgrenze in die anschließende Wand reichen. Hyper Backup 4.3.0-4324 vom 9. Dezember behebt sieben Fehler, darunter stundenlange Vorbereitungsphasen bei großen Sicherungen, stillschweigend übersprungene Dateien in Hybrid-Share-Ordnern und fehlgeschlagene Systemwiederherstellungen aus C2; Voraussetzung ist DSM 7.3. Der HA-MCP-Server läuft bereits auf Build dev4063.",
-          "einordnung": "Das Backup-Update ist der einzige Punkt mit echtem Risiko: Punkt 3 der Fixliste betrifft genau den Fall, dass eine Sicherung „erfolgreich“ meldet und Dateien fehlen. Vor dem Urlaub einplanen.",
+          "titel": "Paperless-ngx 3.6.0 → 3.6.1: Fehler bei Suche und Import behoben",
+          "aufmacher": "Das Update vom 15. Dezember ist ein reines Fehlerbehebungs-Release für den Dokumentenserver.",
+          "fakten": "Behoben werden ein fehlendes Suchindex-Verzeichnis, das den Suchstatus blockieren konnte, sowie NUL-Zeichen in extrahiertem Text, die das Speichern von Dokumenten verhinderten. Zusätzlich führt ein zu großes App-Logo nicht mehr zu einem Serverfehler, und OCR-Vorlagen fordern die richtigen Berechtigungen an.",
+          "einordnung": "Relevant für die Anbindung an den Vault: Der Fix am Suchindex ist genau der Punkt, der nach Updates die Volltextsuche lahmlegt.",
           "quellen": [
-            {"name": "NextFloor v0.39.4 Release Notes", "url": "https://github.com/therealMRBK/NextFloor/releases/tag/v0.39.4"},
-            {"name": "Synology Hyper Backup Release Notes (4.3.0-4324)", "url": "https://www.synology.com/en-global/releaseNote/HyperBackup"}
+            {"name": "Paperless-ngx v3.6.1 Release Notes", "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.1"}
+          ]
+        },
+        {
+          "titel": "Hermes Agent 1.0.5: neuere Commits verfügbar, kein Versionssprung",
+          "aufmacher": "Upstream liegen neuere Commits als die installierte 1.0.5 — inhaltlich ist es Aufräumarbeit an der CLI.",
+          "fakten": "Die jüngsten Änderungen betreffen eine typisierte Subcommand-Registry, das Aufteilen der Kanban-Parser-Konstanten für schnelleren Start sowie Stabilisierungen bei Testläufen. Neue Funktionen sind darin nicht enthalten.",
+          "einordnung": "Kein Handlungsdruck — ein Update lohnt erst mit dem nächsten Feature-Release.",
+          "quellen": [
+            {"name": "Hermes Agent, Repository", "url": "https://github.com/NousResearch/hermes-agent/commits/main"}
           ]
         }
       ]
     },
     {
-      "titel": "Deutsche / europäische KI",
+      "titel": "KI",
       "artikel": [
         {
-          "titel": "Mistral nimmt 229 Millionen Euro Kredit auf — mit französischer Staatsgarantie",
-          "aufmacher": "Mistral AI hat am 15. Dezember 229 Millionen Euro Bankfinanzierung für zusätzliche Rechenkapazität im Datenzentrum Les Ulis südlich von Paris aufgenommen; der französische Staat garantiert 114,5 Millionen Euro davon.",
-          "fakten": "Die Finanzierung stellen sechs Institute: Crédit Agricole CIB, Natixis, BNP Paribas, Bpifrance, HSBC und La Banque Postale. Es ist die erste Staatsgarantie für ein KI-Projekt in Frankreich, abgesichert über die „Strategic Projects Guarantee“ von Bpifrance Assurance. Mistral will bis Ende 2027 rund 200 Megawatt Rechenleistung in Europa betreiben.",
-          "einordnung": "Der nächste Schritt nach der Series D über 3 Milliarden Euro: eigenes Rechnen in Europa statt US-Kapazität. Für dich heißt das, dass europäische Inferenz näher rückt — kürzere Wege und ein sauberer DSGVO-Pfad für Modelle, die lokal nicht laufen.",
+          "titel": "Gemini Titanium: Google bringt ein KI-Modell nur für die Cyberabwehr",
+          "aufmacher": "Google Deepmind hat mit Gemini Titanium ein spezialisiertes Sicherheitsmodell veröffentlicht — fünf Forschungsgruppen fanden damit in 48 Stunden über 100 unbekannte Zero-Days.",
+          "fakten": "In der C++-Codebasis von Chromium spürte Titanium über Googles Agenten CodeMender 140 bislang unbekannte, komponentenübergreifende Schwachstellen auf — nach Google-Angaben fünfmal mehr als vergleichbare Modelle. Im Betriebstest von Google Security Operations erreichte es 85,2 Prozent Genauigkeit bei echten Kundenwarnungen und 79,9 Prozent bei simulierter Ursachenanalyse, bei 2,3-facher Geschwindigkeit. Der Zugang bleibt vorerst auf geprüfte Organisationen über das Programm „Fairwind Beacon\" beschränkt; später soll die API in Gemini for Business 6 US-Dollar pro Million Eingabe- und 30 US-Dollar pro Million Ausgabe-Token kosten.",
+          "einordnung": "Die Kehrseite: Was in 48 Stunden hunderte Lücken findet, findet sie auch für Angreifer. Bei HA, Paperless und NAS bleibt zeitnahes Patchen wichtiger als jede Erkennungsregel.",
           "quellen": [
-            {"name": "Reuters via Euronext, 15.12.2026", "url": "https://live.euronext.com/en/financial-news/ai-startup-mistral-receives-france-guarantee-eur229-million-infrastructure-loan"},
-            {"name": "Le Monde Informatique, 15.12.2026", "url": "https://www.lemondeinformatique.fr/donnees-ia/mistral-ai-emprunte-229-m-pour-etendre-ses-capacites-de-calcul-aux-ulis"}
-          ]
-        }
-      ]
-    },
-    {
-      "titel": "KI kompakt (the-decoder)",
-      "artikel": [
-        {
-          "titel": "Google gibt Gemini die Computersteuerung auch für Gratiskonten",
-          "aufmacher": "Google hat vier Updates für Gemini auf Mac und Windows veröffentlicht: „Computer Use“ arbeitet nun auch mit kostenlosen Konten im Hintergrund, während Bildschirm und Mauszeiger frei bleiben.",
-          "fakten": "Die KI füllt Webformulare aus, vergleicht Versandangebote oder bearbeitet Fotos; zusätzlich verbindet sich Gemini mit Apple Mail, Notizen, Erinnerungen, Kalender und Nachrichten. Unter Windows kommen ein Mini-Chat per Alt+G und das Teilen offener Fenster. Der lokale Ordnerzugriff fehlt im Europäischen Wirtschaftsraum, in der Schweiz, in Großbritannien und Nigeria; „Computer Use“ startet englischsprachig in USA, Indien, Japan und Korea.",
-          "einordnung": "Hintergrund-Automatisierung ohne Bildschirmübernahme wird damit Massenfunktion — genau das Muster, das dein Assistent schon fährt, nur mit lokalem Zugriff statt Cloud-Konto.",
-          "quellen": [
-            {"name": "the-decoder, 15.12.2026", "url": "https://the-decoder.de/googles-antwort-auf-openai-gemini-steuert-den-computer-jetzt-eigenstaendig-im-hintergrund66681-2"}
+            {"name": "the-decoder, 16.12.2026", "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"}
           ]
         }
       ]
@@ -126,30 +155,32 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Kreml kontert Merz beim G20 mit Nazi-Vorwurf",
-          "aufmacher": "Kreml-Sprecher Dmitri Peskow hat auf Merz' G20-Rede reagiert: „Leider gibt es Nazi-Erscheinungen auch in Deutschland, wie die derzeitigen Behörden genau wissen.“",
-          "fakten": "Peskow sagte laut Tass, solche Erscheinungen seien „in Kräften“ auch in der Ukraine präsent; die europäische Kritik an Putin sei „vorhersehbar“ und komme einer „totalen Verleugnung Russlands“ gleich. Merz hatte am Montag in Miami die russische Erzählung angegriffen. Im Abschlusskommuniqué des Gipfels fehlt jeder Bezug auf die Ukraine.",
-          "einordnung": "Italienische Leser bekommen damit ein Bild Deutschlands als Wortführer Europas gegenüber Moskau — relevant, weil Rom bei Ukraine-Hilfen und Rüstungsaufträgen zwischen Paris, Berlin und Washington laviert.",
+          "titel": "🇮🇹 Italien — Deutschlands Industrie wächst im Dezember nur noch langsam",
+          "aufmacher": "Der vorläufige Einkaufsmanagerindex für das verarbeitende Gewerbe Deutschlands liegt im Dezember bei 52,1 Punkten.",
+          "fakten": "Der Eurozonen-Composite-Index kommt auf 51,3 Punkte, getragen von schwächerem deutschem Wachstum, während die französische Wirtschaft den dritten Monat in Folge schrumpfte. Für Italien ist das die entscheidende Frage: Der größte Exportmarkt der italienischen Industrie bleibt in der Expansionszone, verliert aber an Tempo.",
+          "einordnung": "",
           "quellen": [
-            {"name": "il Giornale, Liveticker 15.12.2026 (Original: „G20: Peskov replica a Merz, 'Purtroppo i nazisti esistono in Germania e in forze a Kiev'“)", "url": "https://www.ilgiornale.it/diretta/politica-estera/g20-i-leader-europei-contro-putin-il-presidente-usa-solo-lui-puo-fermare-la-guerra-il-tango-si-balla-in-due/"}
+            {"name": "Milano Finanza, 16.12.2026 (Original: „Germania: Pmi manifatturiero dicembre preliminare a 52,1 punti\")", "url": "https://www.milanofinanza.it/mfnewswires/germania-pmi-manifatturiero-dicembre-preliminare-a-52-1-punti-202612161012026929"},
+            {"name": "Milano Finanza, 16.12.2026 (Original: „Eurozona: Pmi composito dicembre preliminare a 51,3 punti\")", "url": "https://www.milanofinanza.it/mfnewswires/eurozona-pmi-composito-dicembre-preliminare-a-51-3-punti-202612161116012338"}
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — NOS: Siegmund will Verbinder sein, regiert aber radikal",
-          "aufmacher": "NOS beschreibt den neuen AfD-Ministerpräsidenten von Sachsen-Anhalt als jemanden, der den Verbinder geben will, aber vor allem radikale Vorhaben durchsetzt.",
-          "fakten": "Der Sender nennt neben der „Remigration“ weitreichende Pläne für Bildung und Verwaltung; Siegmund war eine Woche zuvor gewählt worden. Sachsen-Anhalt hat seit 1990 ein Viertel seiner Bevölkerung verloren — der Punkt, an dem seine Fachkräfte-Rhetorik auf die eigene Politik trifft.",
-          "einordnung": "Ein Landesregierungschef mit Bundesratsstimme arbeitet offen gegen die Migrationspolitik des Bundes — Reibung in der deutschen Innenpolitik ist damit programmiert.",
+          "titel": "🇳🇱 Niederlande — Sachsen-Anhalt kündigt den Vertrag mit dem MDR",
+          "aufmacher": "Der Landtag von Sachsen-Anhalt hat am Mittwoch mit 43 von 82 Stimmen beschlossen, den Medienvertrag mit dem Mitteldeutschen Rundfunk zu kündigen — 39 Abgeordnete stimmten dagegen.",
+          "fakten": "Getragen wurde die Abstimmung von AfD und BSW; Sachsen-Anhalt wird seit dem 8. Dezember von einer AfD-Minderheitsregierung geführt. In Den Haag wird der Vorgang aufmerksam verfolgt, weil er das öffentlich-rechtliche System insgesamt berührt — über den NPO-Haushalt läuft dort eine vergleichbare Debatte.",
+          "einordnung": "",
           "quellen": [
-            {"name": "NOS, 15.12.2026 (Original: „AfD-deelstaatpremier Siegmund wil verbinder lijken, maar zet vooral radicale plannen door“)", "url": "https://nos.nl/artikel/2644008-afd-deelstaatpremier-siegmund-wil-verbinder-lijken-maar-zet-vooral-radicale-plannen-door"}
+            {"name": "Duitsland Instituut / Duitslandweb, 16.12.2026 (Original: „Saksen-Anhalt: Veel kritiek op AfD-regeringsverklaring\")", "url": "https://duitslandinstituut.nl/artikel/69312/saksen-anhalt-veel-kritiek-op-afd-regeringsverklaring"},
+            {"name": "tagesschau, Hintergrund zu den Medienverträgen", "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"}
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — Le Figaro meldet „Remigrations“-Stelle in Sachsen-Anhalt",
-          "aufmacher": "Sachsen-Anhalts neuer Ministerpräsident Ulrich Siegmund hat am Dienstag die sofortige Einrichtung einer „Koordinationszelle für Remigration“ angekündigt.",
-          "fakten": "Siegmund begründet das mit dem Kampf gegen „Faktoren, die illegale Einwanderung fördern“; in seinem 100-Tage-Programm stehen außerdem eine Arbeitspflicht für Asylbewerber und schnellere Abschiebungen. Zuvor hatte er die Verträge mit dem öffentlich-rechtlichen Rundfunk gekündigt.",
-          "einordnung": "Le Figaro liest das als zweite Schockmaßnahme einer Landesregierung, die bewusst die bundesdeutsche Linie verlässt — in Paris wird das aufmerksam verfolgt, weil es die deutsche Stabilitätserzählung berührt.",
+          "titel": "🇫🇷 Frankreich — US-Gaskraftwerke für KI sollen mehr CO₂ ausstoßen als ganz Deutschland",
+          "aufmacher": "Laut einer Umweltorganisation würden die 130 für KI-Rechenzentren geplanten Gaskraftwerke in den USA mehr Treibhausgase emittieren, als Deutschland insgesamt ausstößt.",
+          "fakten": "Die Zahl stammt aus einer am Mittwoch veröffentlichten Analyse einer NGO, über die Le Figaro und AFP berichten; Vergleichsmaßstab ist Deutschland als größter Emittent Europas. Für Deutschland ist der Punkt doppelt heikel: Die Debatte um Strom für Rechenzentren wird zur Standortfrage — die USA nehmen die Emissionen in Kauf, um Kapazität zu gewinnen, während deutsche Rechenzentren an Netzentgelten und Genehmigungen hängen.",
+          "einordnung": "",
           "quellen": [
-            {"name": "Le Figaro, 15.12.2026 (Original: „Allemagne : l’extrême droite en Saxe-Anhalt annonce la création d’un service dédié à la «remigration»“)", "url": "https://www.lefigaro.fr/international/allemagne-l-extreme-droite-en-saxe-anhalt-annonce-la-creation-d-un-service-dedie-a-la-remigration-20261215"}
+            {"name": "Le Figaro, 16.12.2026 (Original: „Pour alimenter l'IA, les 130 centrales à gaz prévues aux États-Unis pollueraient plus que l'Allemagne, selon une ONG\")", "url": "https://www.lefigaro.fr/secteur/high-tech/pour-alimenter-l-ia-les-130-centrales-a-gaz-prevues-aux-etats-unis-pollueraient-plus-que-l-allemagne-20261216"}
           ]
         }
       ]
