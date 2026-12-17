@@ -19,6 +19,11 @@ __pycache__/
 .vscode/
 .idea/
 
+# Rohdaten der Standort-Analyse (aus Destatis/BKG reproduzierbar, siehe data-src/*.py)
+data-src/gv100ad.xlsx
+data-src/gemeinden_roh.json
+data-src/kennzahlen_roh.json
+
 # Node / Vercel Build-Artefakte
 node_modules/
 .vercel/

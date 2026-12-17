@@ -46,6 +46,26 @@ h1{font-size:14px;letter-spacing:.22em;font-weight:500}
 .kv{display:flex;justify-content:space-between;font-size:12px;padding:5px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 .kv:last-child{border:0}
 .kv b{font-weight:500}
+
+/* ---- Standort-Analyse ---- */
+#view-standort .kopf{display:flex;align-items:center;gap:12px;margin-bottom:9px}
+#view-standort .kopf .titel{flex:1 1 auto;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--fg)}
+.stChips{display:flex;flex-wrap:wrap;gap:6px}
+.stChip{background:var(--card2);border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:6px 11px;font-size:11.5px;font-weight:600}
+.stChip.on{background:var(--wa-teal);border-color:var(--wa-teal);color:#04141a}
+#stKarte{width:100%;height:auto;display:block;border-radius:12px;background:#0a1017;margin-top:9px}
+#stKarte path{stroke:#0b1319;stroke-width:.4;vector-effect:non-scaling-stroke;cursor:pointer}
+#stKarte path.sel{stroke:var(--acc);stroke-width:1.6}
+.stLeg{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--mut);margin-top:6px}
+.stLeg i{flex:1;height:7px;border-radius:4px;display:block}
+.stTabelle{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
+.stTabelle th,.stTabelle td{padding:7px 4px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.stTabelle th:first-child,.stTabelle td:first-child{text-align:left;white-space:normal}
+.stTabelle th{font-size:9px;letter-spacing:.1em;color:var(--mut);text-transform:uppercase;font-weight:600}
+.stTabelle tbody tr:active{background:var(--card2)}
+.stDetail{position:fixed;left:0;right:0;bottom:0;background:var(--card2);border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:14px 16px 24px;transform:translateY(110%);transition:transform .25s;z-index:40;box-shadow:0 -12px 40px rgba(0,0,0,.55);max-width:560px;margin:0 auto}
+.stDetail.on{transform:translateY(0)}
+.stHinweis{font-size:10.5px;color:var(--mut);line-height:1.45}
 .cam{position:relative;border-radius:12px;overflow:hidden;background:#0c131c;aspect-ratio:16/9}
 .cam img{width:100%;height:100%;object-fit:cover;display:block}
 .cam .cap{position:absolute;left:8px;bottom:7px;font-size:10.5px;background:rgba(0,0,0,.55);padding:2px 7px;border-radius:6px;backdrop-filter:blur(4px)}
@@ -242,6 +262,16 @@ body.flip-offen{overflow:hidden}
       <div id="anzListe" style="margin-top:8px"><div class="mut">Noch keine Inserate erfasst.</div></div>
     </div></div>
 
+    <div class="c span4" onclick="openStandort()" style="cursor:pointer"><div class="flex">
+      <div class="between"><div class="lbl">Standort-Analyse</div><div class="mut" id="stKachelKopf">lädt …</div></div>
+      <div style="display:flex;gap:16px;margin-top:10px">
+        <div><div class="sm num" id="stKachelMiete">—</div><div class="mut">Ø Miete</div></div>
+        <div><div class="sm num ok" id="stKachelRendite">—</div><div class="mut">Ø Rendite</div></div>
+        <div><div class="sm num acc" id="stKachelTop">—</div><div class="mut">beste Rendite</div></div>
+      </div>
+      <div class="mut" style="margin-top:9px">Amtlich: Zensus 2022 · BORIS NRW · Arbeitsagentur</div>
+    </div></div>
+
   </div>
 </section>
 
@@ -390,6 +420,52 @@ body.flip-offen{overflow:hidden}
       <div style="margin-top:12px"><a href="#" id="hbZumKassenbuch"
         style="font-size:11px;color:var(--acc);text-decoration:none">Alle Buchungen im Kassenbuch →</a></div>
     </div></div>
+  </div>
+</section>
+
+<!-- ============================ STANDORT-ANALYSE ============================ -->
+<section class="view" id="view-standort">
+  <div class="kopf">
+    <span class="titel">Standort-Analyse</span>
+    <div class="zurueck" onclick="closeStandort()" role="button" aria-label="Standort schließen">&times;</div>
+  </div>
+
+  <div class="c"><div class="flex">
+    <div class="between"><div class="lbl">Kennzahl</div><div class="mut" id="stStand">—</div></div>
+    <div class="stChips" id="stChips" style="margin-top:9px"></div>
+    <svg id="stKarte" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet"></svg>
+    <div class="stLeg"><span id="stLegMin">—</span><i id="stLegBar"></i><span id="stLegMax">—</span></div>
+    <div class="mut" style="margin-top:3px">Median <b id="stLegMid" style="color:var(--fg);font-weight:600">—</b></div>
+    <div class="mut" id="stLegHinweis" style="margin-top:2px"></div>
+  </div></div>
+
+  <div class="c"><div class="flex">
+    <div class="between"><div class="lbl">Einwohner mindestens</div><div class="mut num" id="stEwVal">0</div></div>
+    <input type="range" id="stEw" min="0" max="100" value="0" style="width:100%;accent-color:var(--wa-teal);margin-top:6px">
+    <div class="between" style="margin-top:10px"><div class="lbl">Entfernung maximal</div><div class="mut num" id="stKmVal">100 km</div></div>
+    <input type="range" id="stKm" min="5" max="100" value="100" style="width:100%;accent-color:var(--wa-teal);margin-top:6px">
+    <div class="mut" id="stTreffer" style="margin-top:9px">—</div>
+  </div></div>
+
+  <div class="c"><div class="flex">
+    <div class="between"><div class="lbl">Gemeinden</div><div class="mut" id="stSortHinweis"></div></div>
+    <table class="stTabelle">
+      <thead><tr>
+        <th data-sort="n">Gemeinde</th><th data-sort="e">Einw.</th><th data-sort="km">km</th>
+        <th data-sort="kennzahl" id="stThWert">Wert</th>
+      </tr></thead>
+      <tbody id="stBody"></tbody>
+    </table>
+  </div></div>
+
+  <div class="c" style="padding:11px 13px"><div class="stHinweis" id="stQuellen">—</div></div>
+
+  <div class="stDetail" id="stDetail" role="dialog" aria-modal="true">
+    <div class="between">
+      <div><div class="mid" id="stDName">—</div><div class="mut" id="stDMeta">—</div></div>
+      <div class="zurueck" onclick="closeStDetail()" role="button" aria-label="Details schließen">&times;</div>
+    </div>
+    <div id="stDKv" style="margin-top:8px"></div>
   </div>
 </section>
 
@@ -912,6 +988,192 @@ function closeFlip() {
   set('areaName','IMMOBILIEN');
 }
 
+// ============ Standort-Analyse ============
+let stDaten = null, stVoll = null, stAktiv = 'r', stSortKey = 'kennzahl', stSortDir = -1, stAuswahl = null;
+const ST_KZ = [
+  {id:'r', label:'Rendite %',       fmt:v=>v==null?'—':stNum(v,2)+' %'},
+  {id:'m', label:'Miete €/m²',      fmt:v=>v==null?'—':stNum(v,2)},
+  {id:'kp',label:'Kaufpreis €/m²',  fmt:v=>v==null?'—':stNum(v,0)},
+  {id:'e', label:'Einwohner',       fmt:v=>v==null?'—':stNum(v,0)},
+  {id:'al',label:'Arbeitslos %',    fmt:v=>v==null?'—':stNum(v,1)+' %'},
+  {id:'ls',label:'Leerstand %',     fmt:v=>v==null?'—':stNum(v,1)+' %'},
+  {id:'eq',label:'Eigentum %',      fmt:v=>v==null?'—':stNum(v,1)+' %'},
+  {id:'km',label:'Entfernung',      fmt:v=>v==null?'—':stNum(v,1)+' km'}
+];
+const stNum = (n,d=0) => n==null ? '—' : Number(n).toLocaleString('de-DE',{minimumFractionDigits:d,maximumFractionDigits:d});
+const stKz = () => ST_KZ.find(k=>k.id===stAktiv);
+
+function stFarbe(t){
+  const s=[[13,35,58],[20,84,108],[58,163,176],[245,165,36]];
+  t=Math.max(0,Math.min(1,t));
+  const x=t*(s.length-1), i=Math.min(s.length-2,Math.floor(x)), f=x-i, a=s[i], b=s[i+1];
+  return `rgb(${Math.round(a[0]+(b[0]-a[0])*f)},${Math.round(a[1]+(b[1]-a[1])*f)},${Math.round(a[2]+(b[2]-a[2])*f)})`;
+}
+
+async function ladeStandortKachel(){
+  if (stDaten) return;
+  try {
+    const r = await fetch('standorte_tabelle.json');
+    if (!r.ok) return;
+    stDaten = await r.json();
+    stKachelFuellen();
+    $('stKachelKopf').textContent = stDaten.anzahl.toLocaleString('de-DE') + ' Gemeinden';
+  } catch(e) { $('stKachelKopf').textContent = 'nicht verfügbar'; }
+}
+function stKachelFuellen(){
+  const g = stDaten.gemeinden;
+  const mieten = g.map(x=>x.m).filter(v=>v!=null);
+  const rend = g.filter(x=>x.r!=null).sort((a,b)=>b.r-a.r);
+  $('stKachelMiete').textContent = mieten.length ? stNum(stMedian(mieten),2)+' €' : '—';
+  $('stKachelRendite').textContent = rend.length ? stNum(stMedian(rend.map(x=>x.r)),2)+' %' : '—';
+  $('stKachelTop').textContent = rend.length ? stNum(rend[0].r,2)+' %' : '—';
+}
+function stMedian(a){ const s=[...a].sort((x,y)=>x-y), m=Math.floor(s.length/2); return s.length%2?s[m]:(s[m-1]+s[m])/2; }
+
+async function openStandort(){
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
+  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('on'));
+  $('view-standort').classList.add('on');
+  set('areaName','STANDORT');
+  window.scrollTo({top:0});
+  if (!stDaten) await ladeStandortKachel();
+  if (!stVoll) {
+    try {
+      const r = await fetch('standorte.json');
+      if (r.ok) stVoll = await r.json();
+    } catch(e) {}
+    if (!stVoll) { $('stTreffer').textContent = 'Daten nicht ladbar'; return; }
+    stVoll.gemeinden.forEach(g => { g.g = g.g || []; });
+    $('stChips').innerHTML = ST_KZ.map((k,i)=>`<button class="stChip${i===0?' on':''}" data-id="${k.id}">${k.label}</button>`).join('');
+    $('stQuellen').innerHTML = 'Quellen: ' + Object.values(stVoll.quellen).join(' · ');
+    $('stStand').textContent = 'Stand ' + stVoll.stand.split('-').reverse().join('.');
+    $('stEw').oninput = stAktualisiere;
+    $('stKm').oninput = stAktualisiere;
+    $('stChips').onclick = e => {
+      const b = e.target.closest('.stChip'); if (!b) return;
+      stAktiv = b.dataset.id; stSortKey = 'kennzahl';
+      document.querySelectorAll('.stChip').forEach(c=>c.classList.toggle('on', c===b));
+      stAktualisiere();
+    };
+    document.querySelectorAll('#view-standort th[data-sort]').forEach(th=>th.onclick = () => {
+      const k = th.dataset.sort;
+      if (stSortKey===k) stSortDir*=-1; else { stSortKey=k; stSortDir = k==='n' ? 1 : -1; }
+      stAktualisiere();
+    });
+    $('stKarte').onclick = e => {
+      const a = e.target.getAttribute && e.target.getAttribute('data-a');
+      const g = a && stVoll.gemeinden.find(x=>x.a===a);
+      if (g) stDetailZeigen(g);
+    };
+    $('stBody').onclick = e => {
+      const tr = e.target.closest('tr');
+      const g = tr && stVoll.gemeinden.find(x=>x.a===tr.dataset.a);
+      if (g) stDetailZeigen(g);
+    };
+  }
+  stAktualisiere();
+}
+
+function closeStandort(){
+  $('view-standort').classList.remove('on');
+  $('stDetail').classList.remove('on');
+  stAuswahl = null;
+  $('view-immo').classList.add('on');
+  document.querySelector('nav a[data-view="immo"]').classList.add('on');
+  set('areaName','IMMOBILIEN');
+  window.scrollTo({top:0});
+}
+function closeStDetail(){ $('stDetail').classList.remove('on'); stAuswahl = null; stZeichne(); }
+
+let stSichtbar = [];
+function stAktualisiere(){
+  if (!stVoll) return;
+  const ewRoh = +$('stEw').value, kmMax = +$('stKm').value;
+  const ewMin = ewRoh===0 ? 0 : Math.round(Math.pow(10, 2 + ewRoh/25));
+  $('stEwVal').textContent = stNum(ewMin)+' EW';
+  $('stKmVal').textContent = kmMax+' km';
+  stSichtbar = stVoll.gemeinden.filter(g => (g.e||0) >= ewMin && (g.km==null || g.km <= kmMax));
+  $('stTreffer').textContent = stSichtbar.length.toLocaleString('de-DE') + ' Gemeinden im Radius · '
+    + stSichtbar.filter(g=>g.r!=null).length + ' mit Kaufpreis';
+  $('stThWert').textContent = stKz().label;
+  $('stSortHinweis').textContent = stSortKey==='kennzahl' ? 'nach ' + stKz().label : '';
+  const liste = [...stSichtbar].sort((a,b)=>{
+    if (stSortKey==='n') return stSortDir * a.n.localeCompare(b.n);
+    const va = stSortKey==='kennzahl' ? a[stAktiv] : a[stSortKey];
+    const vb = stSortKey==='kennzahl' ? b[stAktiv] : b[stSortKey];
+    if (va==null && vb==null) return 0;
+    if (va==null) return 1;
+    if (vb==null) return -1;
+    return stSortDir * (va - vb);
+  }).slice(0, 60);
+  $('stBody').innerHTML = liste.map(g =>
+    `<tr data-a="${g.a}"><td>${g.n}</td><td class="num">${stNum(g.e)}</td>
+     <td class="num">${g.km<1?'Ref.':stNum(g.km,1)}</td><td class="num">${stKz().fmt(g[stAktiv])}</td></tr>`).join('');
+  stZeichne();
+}
+
+function stZeichne(){
+  if (!stVoll) return;
+  const karte = $('stKarte');
+  const werte = stSichtbar.map(g=>g[stAktiv]).filter(v=>v!=null);
+  if (!werte.length && stAktiv!=='e') { stAktiv='e'; $('stThWert').textContent=stKz().label; stAktualisiere(); return; }
+  const sortiert = [...werte].sort((a,b)=>a-b);
+  const rang = new Map(sortiert.map((v,i)=>[v, sortiert.length>1 ? i/(sortiert.length-1) : .5]));
+  const mid = sortiert.length ? sortiert[Math.floor(sortiert.length/2)] : null;
+  $('stLegMin').textContent = stKz().fmt(sortiert[0]);
+  $('stLegMid').textContent = stKz().fmt(mid);
+  $('stLegMax').textContent = stKz().fmt(sortiert[sortiert.length-1]);
+  $('stLegBar').style.background = `linear-gradient(90deg,${stFarbe(0)},${stFarbe(.33)},${stFarbe(.66)},${stFarbe(1)})`;
+  const ohne = stSichtbar.filter(g=>g[stAktiv]==null).length;
+  $('stLegHinweis').textContent = ohne ? `${ohne} Gemeinden ohne Wert (dunkel) — Kaufpreise nur für NRW` : '';
+
+  // Projektion auf die viewBox
+  let minLat=90, maxLat=-90, minLon=180, maxLon=-180;
+  for (const g of stVoll.gemeinden) {
+    if (g.la==null) continue;
+    minLat=Math.min(minLat,g.la); maxLat=Math.max(maxLat,g.la);
+    minLon=Math.min(minLon,g.lo); maxLon=Math.max(maxLon,g.lo);
+  }
+  const kx = Math.cos((minLat+maxLat)/2*Math.PI/180);
+  const breite = (maxLon-minLon)*kx, hoehe = maxLat-minLat, pad = 6;
+  const skal = Math.min((400-2*pad)/breite, (400-2*pad)/hoehe);
+  const x = lon => pad + (lon-minLon)*kx*skal, y = lat => pad + (maxLat-lat)*skal;
+
+  let d = '';
+  for (const g of stVoll.gemeinden) {
+    if (!g.g || !g.g.length) continue;
+    const sichtbar = stSichtbar.includes(g);
+    const v = g[stAktiv];
+    const fill = sichtbar ? (v==null ? '#243546' : stFarbe(rang.get(v) ?? 0)) : '#141d27';
+    const sel = stAuswahl && stAuswahl.a===g.a ? ' class="sel"' : '';
+    for (const ring of g.g) {
+      let p = '';
+      for (let i=0;i<ring.length;i++) p += (i?'L':'M') + x(ring[i][0]).toFixed(1) + ' ' + y(ring[i][1]).toFixed(1);
+      d += `<path d="${p}Z" fill="${fill}"${sel} data-a="${g.a}"/>`;
+    }
+  }
+  karte.innerHTML = d;
+}
+
+function stDetailZeigen(g){
+  stAuswahl = g;
+  $('stDName').textContent = g.n;
+  $('stDMeta').textContent = [g.p, stNum(g.km,1)+' km', stNum(g.e)+' Einwohner', stNum(g.f,1)+' km²'].filter(Boolean).join(' · ');
+  const zeilen = [
+    ['Bruttomietrendite', g.r==null?'—':stNum(g.r,2)+' %'],
+    ['Nettokaltmiete', g.m==null?'—':stNum(g.m,2)+' €/m²'],
+    ['Kaufpreis ETW', g.kp==null?'—':stNum(g.kp,0)+' €/m²'],
+    ['Arbeitslosenquote', g.al==null?'—':stNum(g.al,1)+' %'],
+    ['Leerstand', g.ls==null?'—':stNum(g.ls,1)+' %'],
+    ['Eigentumsquote', g.eq==null?'—':stNum(g.eq,1)+' %'],
+    ['AGS', g.a]
+  ];
+  $('stDKv').innerHTML = zeilen.map(([k,v])=>`<div class="kv"><span class="mut">${k}</span><b class="num">${v}</b></div>`).join('')
+    + `<div class="stHinweis" style="margin-top:9px">${stVoll.hinweis_miete||''}</div>`;
+  $('stDetail').classList.add('on');
+  stZeichne();
+}
+
 // ============ Anmeldung ============
 const SESSION_KEY = 'jarvis_session';
 function istLokal() {
@@ -1055,6 +1317,7 @@ async function start() {
   const ok = await ladeHA();
   await ladeImmobilien();
   ladeKassenbuch();
+  ladeStandortKachel();
   if (ok) { ladeHaus(); ladeKameras(); ladeSystem(); }
   else {
     set('enErzeugung','—');
