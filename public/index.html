@@ -56,6 +56,12 @@ h1{font-size:14px;letter-spacing:.22em;font-weight:500}
 #stKarte{width:100%;height:auto;display:block;border-radius:12px;background:#0a1017;margin-top:9px}
 #stKarte path{stroke:#0b1319;stroke-width:.4;vector-effect:non-scaling-stroke;cursor:pointer}
 #stKarte path.sel{stroke:var(--acc);stroke-width:1.6}
+#stKarte path.hov{stroke:var(--fg);stroke-width:1.3}
+#stTip{position:fixed;z-index:60;pointer-events:none;display:none;background:rgba(12,19,28,.96);
+  border:1px solid var(--line);border-radius:9px;padding:5px 9px;font-size:11.5px;line-height:1.35;
+  box-shadow:0 6px 20px rgba(0,0,0,.5);transform:translate(-50%,-135%);white-space:nowrap}
+#stTip b{display:block;font-weight:600}
+#stTip span{color:var(--mut)}
 .stLeg{display:flex;align-items:center;gap:6px;font-size:10px;color:var(--mut);margin-top:6px}
 .stLeg i{flex:1;height:7px;border-radius:4px;display:block}
 .stTabelle{width:100%;border-collapse:collapse;font-size:12px;margin-top:4px}
@@ -434,6 +440,7 @@ body.flip-offen{overflow:hidden}
     <div class="between"><div class="lbl">Kennzahl</div><div class="mut" id="stStand">—</div></div>
     <div class="stChips" id="stChips" style="margin-top:9px"></div>
     <svg id="stKarte" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet"></svg>
+    <div id="stTip"><b></b><span></span></div>
     <div class="stLeg"><span id="stLegMin">—</span><i id="stLegBar"></i><span id="stLegMax">—</span></div>
     <div class="mut" style="margin-top:3px">Median <b id="stLegMid" style="color:var(--fg);font-weight:600">—</b></div>
     <div class="mut" id="stLegHinweis" style="margin-top:2px"></div>
@@ -1063,7 +1070,27 @@ async function openStandort(){
     $('stKarte').onclick = e => {
       const a = e.target.getAttribute && e.target.getAttribute('data-a');
       const g = a && stVoll.gemeinden.find(x=>x.a===a);
-      if (g) stDetailZeigen(g);
+      if (g) { $('stTip').style.display = 'none'; stDetailZeigen(g); }
+    };
+    // Zeiger über einer Gemeinde: Name, Wert und leichte Kontur
+    let stHover = null;
+    $('stKarte').onmousemove = e => {
+      const tip = $('stTip');
+      const ziel = e.target.getAttribute && e.target.getAttribute('data-a') ? e.target : null;
+      if (stHover && stHover !== ziel) stHover.classList.remove('hov');
+      if (ziel) { ziel.classList.add('hov'); stHover = ziel; }
+      const g = ziel && stVoll.gemeinden.find(x=>x.a===ziel.getAttribute('data-a'));
+      if (!g) { tip.style.display = 'none'; return; }
+      tip.children[0].textContent = g.n;
+      tip.children[1].textContent = stKz().fmt(g[stAktiv]);
+      tip.style.display = 'block';
+      const hb = tip.offsetWidth / 2 + 6;
+      tip.style.left = Math.min(window.innerWidth - hb, Math.max(hb, e.clientX)) + 'px';
+      tip.style.top  = Math.max(34, e.clientY) + 'px';
+    };
+    $('stKarte').onmouseleave = () => {
+      $('stTip').style.display = 'none';
+      if (stHover) { stHover.classList.remove('hov'); stHover = null; }
     };
     $('stBody').onclick = e => {
       const tr = e.target.closest('tr');
@@ -1166,7 +1193,7 @@ function stDetailZeigen(g){
     ['Arbeitslosenquote', g.al==null?'—':stNum(g.al,1)+' %'],
     ['Leerstand', g.ls==null?'—':stNum(g.ls,1)+' %'],
     ['Eigentumsquote', g.eq==null?'—':stNum(g.eq,1)+' %'],
-    ['AGS', g.a]
+    ['Amtlicher Gemeindeschlüssel', g.a]
   ];
   $('stDKv').innerHTML = zeilen.map(([k,v])=>`<div class="kv"><span class="mut">${k}</span><b class="num">${v}</b></div>`).join('')
     + `<div class="stHinweis" style="margin-top:9px">${stVoll.hinweis_miete||''}</div>`;
