@@ -226,8 +226,8 @@ body.flip-offen{overflow:hidden}
 <section class="view on" id="view-immo">
   <div class="bento">
 
-    <div class="c span4 glow"><div class="flex">
-      <div class="between"><div class="lbl">Schuldenuhr</div><div class="mut" id="suStand">—</div></div>
+    <div class="c span4 glow" onclick="suVerlauf()" style="cursor:pointer"><div class="flex">
+      <div class="between"><div class="lbl">Schuldenuhr ›</div><div class="mut" id="suStand">—</div></div>
       <div class="between" style="margin-top:8px">
         <div class="big num acc" id="suRest">—</div>
         <div class="mut num" style="text-align:right"><span id="suRate">—</span><br>Rate / Monat</div>
@@ -237,6 +237,17 @@ body.flip-offen{overflow:hidden}
         <span id="suGetilgt" style="white-space:nowrap">getilgt 0 %</span><span id="suZins" style="white-space:nowrap">Zins 0 % · Tilgung 0 %</span>
       </div>
     </div></div>
+
+    <div class="stDetail" id="suDetail" role="dialog" aria-modal="true">
+      <div class="between">
+        <div><div class="mid">Tilgungsverlauf</div><div class="mut" id="suDKopf">—</div></div>
+        <div class="zurueck" onclick="event.stopPropagation();closeSuVerlauf()" role="button" aria-label="Verlauf schließen">&times;</div>
+      </div>
+      <svg id="suKurve" viewBox="0 0 320 84" preserveAspectRatio="none" style="width:100%;height:84px;margin-top:10px;display:block"></svg>
+      <div class="stHinweis" id="suLegende" style="margin-top:5px">—</div>
+      <div id="suListe" style="max-height:40vh;overflow:auto;margin-top:9px;-webkit-overflow-scrolling:touch"></div>
+      <div class="stHinweis" id="suFuss" style="margin-top:8px">—</div>
+    </div>
 
     <div class="c span2"><div class="flex">
       <div class="lbl">Bewertung / Flip</div>
@@ -509,6 +520,87 @@ const eur = n => {
 };
 const watt = n => n == null || isNaN(n) ? '—' : Math.round(n).toLocaleString('de-DE') + ' W';
 
+// ============ Tilgungsverlauf der Schuldenuhr ============
+function closeSuVerlauf() { const e = $('suDetail'); if (e) e.classList.remove('on'); }
+
+function suVerlauf() {
+  const d = window.suDaten;
+  if (!d || !d.kredite || !d.kredite.length) return;
+  const kr = d.kredite;
+  const st = String(kr[0].restschuld_stand || '2026-11-30').split('-').map(Number);
+
+  // Monat für Monat fortschreiben, bis alles getilgt ist (höchstens 60 Jahre)
+  let jahr = st[0], monat = st[1];
+  const restArr = kr.map(k => Number(k.restschuld_aktuell) || 0);
+  const zeilen = [];
+  let zinsSumme = 0;
+  for (let i = 0; i < 720; i++) {
+    monat++; if (monat > 12) { monat = 1; jahr++; }
+    let zS = 0, tS = 0;
+    kr.forEach((k, idx) => {
+      if (restArr[idx] <= 0.005) return;
+      const z = restArr[idx] * (Number(k.zins) || 0) / 1200;
+      let t = (Number(k.rate_monat) || 0) - z;
+      if (t < 0) t = 0;
+      if (t > restArr[idx]) t = restArr[idx];
+      restArr[idx] -= t;
+      zS += z; tS += t;
+    });
+    zinsSumme += zS;
+    const rS = restArr.reduce((a, b) => a + b, 0);
+    zeilen.push({ jahr, monat, rest: rS, zins: zS, tilg: tS });
+    if (rS <= 0.005) break;
+  }
+
+  const jahre = zeilen.length / 12;
+  set('suDKopf', `${eur(d.rest)} offen · ${eur(d.rate)}/Monat · noch ${jahre.toFixed(1).replace('.', ',')} Jahre`);
+  set('suFuss', `Gerechnet ab ${String(st[1]).padStart(2, '0')}.${st[0]} mit dem heutigen Sollzins und unveränderter Rate. `
+    + `Sondertilgungen sind nicht berücksichtigt; Zinslast bis zum Ende ${eur(zinsSumme)}.`);
+
+  // Restschuld-Kurve
+  const W = 320, H = 84, n = zeilen.length;
+  const maxR = Math.max(d.rest, 1);
+  const xAt = i => (i / n) * W;
+  const yAt = v => H - 4 - (v / maxR) * (H - 9);
+  let pfad = `M0,${yAt(d.rest).toFixed(1)}`;
+  zeilen.forEach((z, i) => { pfad += ` L${xAt(i + 1).toFixed(1)},${yAt(z.rest).toFixed(1)}`; });
+  let svg = `<path d="${pfad} L${W},${H} L0,${H} Z" fill="rgba(45,212,191,.10)" stroke="none"/>`
+          + `<path d="${pfad}" fill="none" stroke="var(--wa-teal)" stroke-width="1.6" stroke-linejoin="round"/>`;
+
+  // Ende der Zinsbindung markieren
+  const enden = [];
+  kr.forEach(k => {
+    const b = String(k.zinsbindung_bis || '').split('-').map(Number);
+    if (!b[0] || !b[1]) return;
+    const i = (b[0] - st[0]) * 12 + (b[1] - st[1]);
+    if (i > 0 && i <= n) {
+      svg += `<line x1="${xAt(i).toFixed(1)}" y1="0" x2="${xAt(i).toFixed(1)}" y2="${H}" stroke="var(--mut)" stroke-width="1" stroke-dasharray="2 2"/>`;
+      enden.push(`${String(b[1]).padStart(2, '0')}/${b[0]}`);
+    }
+  });
+  $('suKurve').innerHTML = svg;
+  $('suKurve').setAttribute('viewBox', `0 0 ${W} ${H}`);
+  set('suLegende', `Restschuld gesamt · gestrichelt: Ende der Zinsbindung ${[...new Set(enden)].join(' und ')}`);
+  $('suDetail').classList.add('on');
+
+  // Monatsliste mit Jahrestrennern
+  let html = '<table class="stTabelle" style="width:100%"><thead><tr>'
+    + '<th>Monat</th><th style="text-align:right">Restschuld</th>'
+    + '<th style="text-align:right">Zins</th><th style="text-align:right">Tilgung</th></tr></thead><tbody>';
+  let letztesJahr = null;
+  zeilen.forEach(z => {
+    if (z.jahr !== letztesJahr) {
+      html += `<tr><td colspan="4" style="padding:9px 0 3px;font-weight:600">${z.jahr}</td></tr>`;
+      letztesJahr = z.jahr;
+    }
+    html += `<tr><td class="mut">${String(z.monat).padStart(2, '0')}</td>`
+      + `<td class="num" style="text-align:right">${eur(z.rest)}</td>`
+      + `<td class="num mut" style="text-align:right">${eur(z.zins)}</td>`
+      + `<td class="num mut" style="text-align:right">${eur(z.tilg)}</td></tr>`;
+  });
+  $('suListe').innerHTML = html + '</tbody></table>';
+}
+
 // ============ Navigation ============
 document.querySelectorAll('nav a').forEach(a => a.addEventListener('click', e => {
   e.preventDefault();
@@ -602,7 +694,11 @@ async function ladeImmobilien() {
     set('suGetilgt', 'Ursprungsbetrag unbekannt');
   }
   const prozent = v => v.toFixed(2).replace('.', ',') + ' %';
-  set('suZins', `Zins ${prozent(gewichtet('zins'))} · Tilgung ${prozent(gewichtet('tilgung'))}`);
+  const zinsMonat = kredite.reduce((s,k) => s + (k.zinsanteil_nov2026 || 0), 0);
+  set('suZins', `Zins ${prozent(gewichtet('zins'))} · Zinsanteil ${eur(zinsMonat)}/Monat`);
+
+  // Verlaufsdaten für das Aufklappen der Schuldenuhr bereithalten
+  window.suDaten = { kredite, stand, rest, rate };
 
   // Bestand (lokale Objekte)
   let objekte = [];
