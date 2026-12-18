@@ -83,6 +83,23 @@ nav a.on{color:var(--acc)}
 .view.on{display:block}
 .skel{color:#3b4a5c}
 
+/* ---- Makler ---- */
+#view-makler .kopf{display:flex;align-items:center;gap:12px;margin-bottom:9px}
+#view-makler .kopf .titel{flex:1 1 auto;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--fg)}
+.mkGruppe{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600;margin:14px 0 7px}
+.mkGruppe b{color:var(--acc);font-weight:600}
+.mkEintrag{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:11px 13px;margin-bottom:9px}
+.mkName{font-size:13px;font-weight:600;color:var(--fg)}
+.mkName a{color:inherit;text-decoration:none}
+.mkName a:hover{color:var(--acc)}
+.mkOrt{font-size:11px;color:var(--mut);margin-top:2px}
+.mkArten{font-size:11px;color:var(--mut);margin-top:4px;line-height:1.4}
+.mkChip{display:inline-block;font-size:10px;font-weight:700;border-radius:999px;padding:3px 9px;margin-top:7px;letter-spacing:.04em}
+.mkChip.mkHoch{background:rgba(53,208,127,.15);color:var(--ok)}
+.mkChip.mkMittel{background:rgba(245,165,36,.15);color:var(--acc)}
+.mkChip.mkGering{background:var(--card);color:var(--mut)}
+.mkFehler{color:var(--warn);font-size:12px;padding:10px 0}
+
 /* Login */
 #login{position:fixed;inset:0;background:var(--bg);z-index:100;display:none;flex-direction:column;
        justify-content:center;padding:32px max(24px, calc(50% - 200px))}
@@ -289,6 +306,15 @@ body.flip-offen{overflow:hidden}
       <div class="mut" style="margin-top:9px">Amtlich: Zensus 2022 · BORIS NRW · Arbeitsagentur</div>
     </div></div>
 
+    <div class="c span4" onclick="openMakler()" style="cursor:pointer"><div class="flex">
+      <div class="between"><div class="lbl">Makler</div><div class="mut" id="mkKachelKopf">lädt …</div></div>
+      <div style="display:flex;gap:16px;margin-top:10px">
+        <div><div class="sm num acc" id="mkKachelAktiv">—</div><div class="mut">regelmäßig abgefragt</div></div>
+        <div><div class="sm num" id="mkKachelWeitere">—</div><div class="mut">weitere Anbieter</div></div>
+      </div>
+      <div class="mut" style="margin-top:9px">Maklerquellen mit eigener Objektliste</div>
+    </div></div>
+
   </div>
 </section>
 
@@ -485,6 +511,31 @@ body.flip-offen{overflow:hidden}
     </div>
     <div id="stDKv" style="margin-top:8px"></div>
   </div>
+</section>
+
+<!-- ============================ MAKLER ============================ -->
+<section class="view" id="view-makler">
+  <div class="kopf">
+    <span class="titel">Makler</span>
+    <div class="zurueck" onclick="closeMakler()" role="button" aria-label="Makler schließen">&times;</div>
+  </div>
+
+  <div class="c"><div class="flex">
+    <div class="between"><div class="lbl">Maklerquellen</div><div class="mut num" id="mkStand">—</div></div>
+    <div class="mut" id="mkHinweis" style="margin-top:2px"></div>
+  </div></div>
+
+  <div class="c"><div class="flex">
+    <div class="mkGruppe">Regelmäßig abgefragt <b id="mkAnzahlAktiv">—</b></div>
+    <div id="mkAktiv"></div>
+  </div></div>
+
+  <div class="c"><div class="flex">
+    <div class="mkGruppe">Weitere Anbieter <b id="mkAnzahlWeitere">—</b></div>
+    <div id="mkWeitere"></div>
+  </div></div>
+
+  <div class="c"><div class="mut" id="mkQuellen" style="font-size:10.5px;line-height:1.45"></div></div>
 </section>
 
 <section class="view" id="view-bewertung">
@@ -1220,6 +1271,79 @@ function closeStandort(){
   window.scrollTo({top:0});
 }
 function closeStDetail(){ $('stDetail').classList.remove('on'); stAuswahl = null; stZeichne(); }
+
+// ============ Makler ============
+let mkDaten = null;
+const mkRelOrder = { hoch:0, mittel:1, gering:2 };
+const mkRelLabel = { hoch:'hohe Relevanz', mittel:'mittlere Relevanz', gering:'geringe Relevanz' };
+const mkEsc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function openMakler(){
+  document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));
+  document.querySelectorAll('nav a').forEach(a=>a.classList.remove('on'));
+  $('view-makler').classList.add('on');
+  set('areaName','MAKLER');
+  window.scrollTo({top:0});
+  if (!mkDaten) mkLaden(); else mkRendern();
+}
+function closeMakler(){
+  $('view-makler').classList.remove('on');
+  $('view-immo').classList.add('on');
+  document.querySelector('nav a[data-view="immo"]').classList.add('on');
+  set('areaName','IMMOBILIEN');
+  window.scrollTo({top:0});
+}
+async function mkLaden(){
+  const fehler = m => {
+    $('mkAktiv').innerHTML = ''; $('mkWeitere').innerHTML = '';
+    $('mkStand').textContent = 'Fehler';
+    $('mkHinweis').innerHTML = '<span class="mkFehler">' + mkEsc(m) + '</span>';
+  };
+  let d = null;
+  for (const p of ['makler.json', '../makler.json']) {
+    try {
+      const r = await fetch(p);
+      if (r.ok) { d = await r.json(); break; }
+    } catch(e) {}
+  }
+  if (!d) { fehler('Maklerliste konnte nicht geladen werden (makler.json).'); return; }
+  mkDaten = d;
+  mkRendern();
+}
+function mkRendern(){
+  if (!mkDaten) return;
+  const list = mkDaten.makler || [];
+  const aktiv = list.filter(m => m.aktiv);
+  const weitere = list.filter(m => !m.aktiv)
+    .sort((a,b) => (mkRelOrder[a.relevanz] ?? 9) - (mkRelOrder[b.relevanz] ?? 9));
+  set('mkAnzahlAktiv', aktiv.length.toLocaleString('de-DE'));
+  set('mkAnzahlWeitere', weitere.length.toLocaleString('de-DE'));
+  set('mkKachelAktiv', aktiv.length.toLocaleString('de-DE'));
+  set('mkKachelWeitere', weitere.length.toLocaleString('de-DE'));
+  const stand = mkDaten.stand ? mkDaten.stand.split('-').reverse().join('.') : '—';
+  set('mkStand', 'Stand ' + stand);
+  set('mkKachelKopf', 'Stand ' + stand);
+  if (mkDaten.hinweis) $('mkHinweis').textContent = mkDaten.hinweis;
+  $('mkAktiv').innerHTML = aktiv.map(mkZeile).join('');
+  $('mkWeitere').innerHTML = weitere.map(mkZeile).join('');
+  $('mkQuellen').textContent = 'Quelle: makler_quellen.json · Name als Link öffnet die Objektliste des Maklers.';
+}
+function mkZeile(m){
+  const rel = m.relevanz || 'gering';
+  const chip = rel === 'hoch' ? 'mkHoch' : rel === 'mittel' ? 'mkMittel' : 'mkGering';
+  // Ort und Gebiet nur einmal zeigen, wenn beide denselben Text tragen
+  const mkTeile = [];
+  if (m.ort) mkTeile.push(m.ort);
+  if (m.gebiet && m.gebiet !== m.ort) mkTeile.push(m.gebiet);
+  const ort = mkTeile.join(' · ');
+  return '<div class="mkEintrag">'
+    + '<div class="mkName"><a href="' + mkEsc(m.quelle || '#') + '" target="_blank" rel="noopener">' + mkEsc(m.name) + '</a></div>'
+    + '<div class="mkOrt">' + mkEsc(ort) + '</div>'
+    + '<div class="mkArten">' + mkEsc(m.objektarten || '') + '</div>'
+    + '<span class="mkChip ' + chip + '">' + (mkRelLabel[rel] || rel) + '</span>'
+    + '</div>';
+}
+
 
 let stSichtbar = [];
 function stAktualisiere(){
