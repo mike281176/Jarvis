@@ -1,13 +1,13 @@
 {
-  "datum": "Donnerstag, 17.12.2026",
+  "datum": "Freitag, 18.12.2026",
   "bereiche": [
     {
       "titel": "🌤️ Wetter heute",
       "artikel": [
         {
-          "titel": "6,9 °C · Regen 25 % · UV 0,4",
-          "aufmacher": "☁️ bedeckt, tagsüber bis 8,5 °C, nachts runter auf 4,8 °C.",
-          "fakten": "Trocken bleibt es überwiegend, die Regenwahrscheinlichkeit liegt bei 25 Prozent. UV-Index 0,4 — Schutzmaßnahmen nicht nötig.",
+          "titel": "8,5 °C · Regen 25 % · UV 1,1",
+          "aufmacher": "☁️ bedeckt, tagsüber bis 9,6 °C, nachts runter auf 6,7 °C.",
+          "fakten": "Weitgehend trocken, Regenwahrscheinlichkeit 25 Prozent. UV-Index 1,1 — niedrig, kein Schutz nötig.",
           "einordnung": "",
           "quellen": []
         }
@@ -17,21 +17,21 @@
       "titel": "📅 Termine",
       "artikel": [
         {
-          "titel": "Do 17.12.2026 18:30 — Dachbox abholen (Stockem)",
+          "titel": "Fr 18.12.2026 — Urlaub",
           "aufmacher": "",
           "fakten": "",
           "einordnung": "",
           "quellen": []
         },
         {
-          "titel": "Fr 18.12.2026 — Urlaub beginnt",
+          "titel": "Mo 21.12.2026 — Tanja: besonderer Tag (pamperedchef Schiller)",
           "aufmacher": "",
           "fakten": "",
           "einordnung": "",
           "quellen": []
         },
         {
-          "titel": "Mo 21.12.2026 — Hochzeitstag mit Tanja (seit 2007)",
+          "titel": "Mo 21.12.2026 — Hochzeitstag mit Tanja (seit 21.12.2007)",
           "aufmacher": "",
           "fakten": "",
           "einordnung": "",
@@ -43,32 +43,23 @@
       "titel": "Regional/Überregional",
       "artikel": [
         {
-          "titel": "Grabenstraße in Sieglar vier Monate voll gesperrt",
-          "aufmacher": "Seit dem 16. Dezember ist die Grabenstraße in Sieglar zwischen Kreisverkehr und Eintrachtstraße voll gesperrt — bis zum 30. April 2027.",
-          "fakten": "Grund sind Verlegungsarbeiten an Strom-, Gas- und Wasserleitungen; eine Umleitung ist ausgeschildert. In Spich bleibt die Josef-Frank-Straße 10–18 noch bis 23. Dezember dicht. Ab dem 4. Januar folgen die Telegrafstraße 15 (bis 15. Januar) sowie die Lohmarer Straße zwischen Römerstraße und Heimbachstraße mit Teilsperrung der Römerstraße (bis 29. Januar).",
-          "einordnung": "Für Sieglar und Spich heißt das monatelange Umwege für Handwerker und Mieter — Zufahrten vor Terminen kurz prüfen.",
+          "titel": "Rhein-Sieg-Kreis beschließt 1,1-Milliarden-Etat mit 40 Millionen Minus",
+          "aufmacher": "Der Kreistag in Siegburg hat am Montagabend den Haushalt 2027 verabschiedet — mit einer Lücke von rund 40 Millionen Euro.",
+          "fakten": "Das Zahlenwerk umfasst rund 1,1 Milliarden Euro; die Unterdeckung ist deutlich größer als im Vorjahr. Gespart wird unter anderem beim Busverkehr. Die Kreisumlage steigt zwar, aber schwächer als von den Bürgermeistern befürchtet.",
+          "einordnung": "Die Kreisumlage zahlen die Städte — auch Troisdorf. Steigt sie, wächst der Druck auf Hebesätze und freiwillige Leistungen, was beim MFH-Bestand über die Grundsteuer B ankommt.",
           "quellen": [
-            {"name": "Stadt Troisdorf, PM Nr. 676 vom 16.12.2026", "url": "https://treffpunkt-troisdorf.de/aktuelle-verkehrsmeldungen-17/"},
-            {"name": "troisdorf.de", "url": "https://www.troisdorf.de/"}
+            {"name": "General-Anzeiger, 16.12.2026", "url": "https://www.ga.de/region/sieg-und-rhein/siegburg/rhein-sieg-kreis-kreistag-verabschiedet-haushalt-2027_aid-160021479"},
+            {"name": "Kölner Stadt-Anzeiger, 16.12.2026", "url": "https://www.ksta.de/region/rhein-sieg-bonn/kreistag-beschliesst-etat-sparen-beim-busverkehr-1441804"}
           ]
         },
         {
-          "titel": "Kreistag beschließt neue Rettungsdienst-Satzung",
-          "aufmacher": "Der Rhein-Sieg-Kreis hat am 14. Dezember die neue Satzung für den Rettungsdienst beschlossen; sie gilt ab 31. Dezember 2026.",
-          "fakten": "Die Satzung löst die Fassung vom 5. Oktober 2026 ab und kalkuliert Rettungsdienst- und Leitstellengebühren bis zum 31. Dezember 2027 neu. Weil Einvernehmen mit den gesetzlichen Krankenkassen besteht, ist die Kostenübernahme geklärt. Siegburg, Troisdorf, Hennef, Niederkassel, Königswinter und Lohmar betreiben eigene Rettungswachen und beschließen deshalb eigene Satzungen.",
-          "einordnung": "Troisdorf regelt seine Gebühren selbst — für die Hausverwaltung sind das keine umlagefähigen Betriebskosten, für Quixx24 aber ein Kostenfaktor bei Einsätzen.",
+          "titel": "Troisdorf-Spich: Transporter mit Crossmaschine gestohlen — 11.000 Euro weg",
+          "aufmacher": "In Spich ist zwischen Sonntagabend und Dienstagnachmittag ein kompletter Kleintransporter samt Motorcross-Maschine gestohlen worden.",
+          "fakten": "Der Citroën Jumper (SU-FF 1217) stand am Fahrbahnrand des Biberwegs; im Laderaum lag die Crossmaschine des 30-jährigen Halters. Glassplitter am Abstellort deuten auf eine eingeschlagene Scheibe hin, der einzige Fahrzeugschlüssel ist weiterhin beim Halter. Die Polizei schätzt den Gesamtwert auf rund 11.000 Euro und ermittelt wegen besonders schweren Diebstahls (Hinweise: 02241 541-3221).",
+          "einordnung": "Für Spich und die Nachbarortsteile: Fahrzeuge über die Feiertage nicht tagelang am Fahrbahnrand parken — hier lagen fast 48 Stunden zwischen Tat und Entdeckung.",
           "quellen": [
-            {"name": "Rhein-Sieg-Kreis, PM Nr. 361 vom 15.12.2026", "url": "https://treffpunkt-troisdorf.de/neukalkulation/"},
-            {"name": "Rhein-Sieg-Kreis", "url": "https://www.rhein-sieg-kreis.de/"}
-          ]
-        },
-        {
-          "titel": "Bonn bekommt Zusatzvereinbarung zum Berlin/Bonn-Gesetz",
-          "aufmacher": "Der Bundesstandort Bonn wird mit einer Zusatzvereinbarung zum Berlin/Bonn-Gesetz gestärkt — mit Folgen bis in den Rhein-Sieg-Kreis.",
-          "fakten": "Kern ist der Ausbau der Hardthöhe mit der gebündelten Ansiedlung mehrerer tausend Dienstposten des Verteidigungsministeriums. Vorgesehen sind außerdem eine eigene Straßenbahnhaltestelle „Hardthöhe/Südwache\" und die „Westbahn\" als Infrastrukturprojekt. Zusätzlich verankert die Vereinbarung Investitionen des Bundes und seiner Immobilienanstalt in den Wohnungsbau.",
-          "einordnung": "Mehr Bundesdienstposten im Bonner Süden bedeutet zusätzliche Mietnachfrage — ein Argument für Bestandshaltung in Troisdorf und Siegburg.",
-          "quellen": [
-            {"name": "Sebastian Hartmann MdB, PM 16.12.2026", "url": "https://treffpunkt-troisdorf.de/zusatzvereinbarung/"}
+            {"name": "Kreispolizeibehörde Rhein-Sieg-Kreis, 16.12.2026", "url": "https://www.presseportal.de/blaulicht/pm/65853/6411256"},
+            {"name": "news.de, Polizeimeldungen RSK 17.12.2026", "url": "https://www.news.de/lokales/860279587/blaulicht-news-polizei-einsatz-siegburg-17-12-26-diebstahl-heute/1/"}
           ]
         }
       ]
@@ -77,13 +68,13 @@
       "titel": "Immobilien",
       "artikel": [
         {
-          "titel": "Bauzinsen bleiben über vier Prozent — der Verhandlungsspielraum wächst",
-          "aufmacher": "Zehnjährige Baufinanzierungen kosten derzeit rund 4,1 bis 4,2 Prozent, Tendenz im Dezember leicht sinkend.",
-          "fakten": "Finanztip weist zum 15. Dezember 4,1 Prozent bei 60 Prozent Beleihung und 4,2 Prozent bei 80 Prozent aus; über 20 Jahre liegen die Sätze bei 4,8 bis 4,9 Prozent. Die Interhyp-Konditionen vom 10. bis 16. Dezember zeigen die Spanne deutlicher: 3,92 Prozent unter 70 Prozent Beleihung, 4,00 Prozent bei 80 Prozent, 4,31 Prozent über 90 Prozent. Das Expertenpanel ist gespalten — 40 Prozent erwarten weiter steigende Zinsen, je 30 Prozent gleichbleibende oder fallende. Seit Juli 2026 geben die Immobilienpreise nach; Verhandlungsabschläge sind laut Interhyp vor allem bei Häusern möglich.",
-          "einordnung": "Wer nur die Kaufnebenkosten aus Eigenkapital stellt, landet im 90-Prozent-Segment: 4,31 statt 3,92 Prozent kosten bei 300.000 Euro Darlehen rund 1.170 Euro Zinsen im Jahr — genau der Betrag, der den Cashflow kippt.",
+          "titel": "Bauzinsen bleiben bei rund 4 Prozent — Entlastung ist nicht in Sicht",
+          "aufmacher": "Zehnjährige Annuitätendarlehen kosten derzeit effektiv 3,90 bis 3,98 Prozent — je nach Beleihungsauslauf.",
+          "fakten": "Die Interhyp-Konditionen der Woche (11.–17.12.2026) liegen bei 3,90 Prozent effektiv unter 70 Prozent Beleihung und 3,98 Prozent bei 80 Prozent; über 90 Prozent Beleihung sind es 4,29 Prozent. Der Durchschnitt der zehnjährigen Darlehen lag zuletzt bei 4,22 Prozent. Das Bankenpanel erwartet bis zum Jahresende 4 bis 4,5 Prozent; 40 Prozent der Institute rechnen mit weiter steigenden Zinsen, je 30 Prozent mit gleichbleibenden oder fallenden.",
+          "einordnung": "Bei Kaufnebenkosten aus Eigenkapital und maximalem Hebel entscheidet der Zins über die Anschlussfähigkeit: Wer 2027 refinanziert, sollte die aktuelle Spanne als Untergrenze einplanen, nicht als Zwischentief.",
           "quellen": [
-            {"name": "Finanztip, Stand 15.12.2026", "url": "https://www.finanztip.de/baufinanzierung/hypothekenzinsen/"},
-            {"name": "Interhyp, Konditionen 10.–16.12.2026", "url": "https://www.interhyp.de/zinsen/"}
+            {"name": "Interhyp, Zinstabelle 11.–17.12.2026", "url": "https://www.interhyp.de/zinsen/"},
+            {"name": "Wüest Partner, 17.12.2026", "url": "https://www.wuestpartner.com/de-de/blog/ezb-zinsentscheid-immobilienmaerkte-erwarten-keine-schnelle-entlastung/"}
           ]
         }
       ]
@@ -92,24 +83,14 @@
       "titel": "Finanzen",
       "artikel": [
         {
-          "titel": "EZB entscheidet heute über die dritte Zinserhöhung des Jahres",
-          "aufmacher": "Die EZB legt heute um 14:15 Uhr ihren Zinsentscheid vor — erwartet wird der dritte Erhöhungsschritt 2026 um 0,25 Punkte auf 2,75 Prozent.",
-          "fakten": "Die Inflation im Euroraum lag im November bei 3,7 Prozent nach 4,0 Prozent im Oktober und damit klar über dem Ziel von 2,0 Prozent. Der Einlagenzins liegt seit September bei 2,50 Prozent. Die Commerzbank rechnet damit, dass die EZB ihre Inflationsprojektion für 2027 anhebt, weil Öl- und Gaspreise über dem Basisszenario liegen. Der DAX fiel am Mittwoch unter die Marke von 25.000 Punkten.",
-          "einordnung": "Steigende Zinsen helfen beim Tagesgeld und verteuern Anschlussfinanzierungen — bei Objekten mit Zinsbindungsende 2027 lohnt jetzt eine Forward-Zusage.",
+          "titel": "EZB hebt zum dritten Mal in diesem Jahr an — Einlagensatz steigt auf 2,75 Prozent",
+          "aufmacher": "Die Europäische Zentralbank hat am 17. Dezember alle drei Leitzinsen um 25 Basispunkte angehoben; der Einlagensatz liegt ab 23. Dezember bei 2,75 Prozent.",
+          "fakten": "Es ist der dritte Zinsschritt 2026. Die Teuerung im Euroraum fiel im November auf 3,7 Prozent (minus 0,3 Punkte), in Deutschland auf 2,6 Prozent — beide weiter über dem Ziel von 2 Prozent. Die Spanne in der Eurozone reicht von 2,2 Prozent in der Slowakei bis 6,1 Prozent in Litauen.",
+          "einordnung": "Tagesgeld und kurze Anlagen werden etwas attraktiver, Anschlussfinanzierungen teurer — bei einem Portfolio mit Refinanzierung 2027 ist das der ungünstigere Weg. Wer Zinsbindungen verlängern will, verhandelt jetzt gegen steigende Konditionen.",
           "quellen": [
-            {"name": "tagesschau, Marktbericht 16.12.2026", "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"},
-            {"name": "Cash., EZB-Zinsentscheid Dezember", "url": "https://www.cash-online.de/a/ezb-zinsentscheid-dezember-oelpreis-treibt-euro-inflation-733560/"},
-            {"name": "heise, EZB-Zinsentscheid 17.12.2026", "url": "https://www.heise.de/tarifrechner/finanzen/ezb-zinsentscheid-dezember-2026"}
-          ]
-        },
-        {
-          "titel": "Lagarde-Nachfolge: Spanier de Cos soll die EZB führen",
-          "aufmacher": "Am Abend soll ein verkürzter EU-Gipfel den Spanier Pablo Hernández de Cos zum künftigen EZB-Präsidenten bestimmen.",
-          "fakten": "Christine Lagarde tritt im Februar vorzeitig zurück; neuer Chefökonom soll der deutsche Ökonom Markus Brunnermeier werden. Ob mit der heutigen Erhöhung der Zinsgipfel erreicht ist, gilt als offen: Das ZEW Mannheim sieht wachsende Unterschiede zwischen den Ratsmitgliedern, die Commerzbank erwartet eher vage Signale aus der Pressekonferenz.",
-          "einordnung": "Ein Personalwechsel an der Spitze mitten in der Inflationsbekämpfung erhöht die Unsicherheit an den Kapitalmärkten — und damit die Aufschläge, die Banken für Forward-Darlehen verlangen.",
-          "quellen": [
-            {"name": "tagesschau, EZB vor weiterer Zinserhöhung", "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html"},
-            {"name": "Morningstar, Ausblick 17.12.2026", "url": "https://global.morningstar.com/de/wirtschaft/zinsentscheidung-der-ezb-was-ist-am-17-dezember-zu-erwarten"}
+            {"name": "EZB, Monetary policy decisions, 17.12.2026", "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"},
+            {"name": "cash-online, 17.12.2026", "url": "https://www.cash-online.de/a/ezb-erhoeht-leitzins-zum-dritten-mal-einlagenzins-steigt-auf-275-prozent-733832/"},
+            {"name": "Wüest Partner, 17.12.2026", "url": "https://www.wuestpartner.com/de-de/blog/ezb-zinsentscheid-immobilienmaerkte-erwarten-keine-schnelle-entlastung/"}
           ]
         }
       ]
@@ -118,35 +99,37 @@
       "titel": "IT/Server",
       "artikel": [
         {
-          "titel": "Paperless-ngx 3.6.0 → 3.6.1: Fehler bei Suche und Import behoben",
-          "aufmacher": "Das Update vom 15. Dezember ist ein reines Fehlerbehebungs-Release für den Dokumentenserver.",
-          "fakten": "Behoben werden ein fehlendes Suchindex-Verzeichnis, das den Suchstatus blockieren konnte, sowie NUL-Zeichen in extrahiertem Text, die das Speichern von Dokumenten verhinderten. Zusätzlich führt ein zu großes App-Logo nicht mehr zu einem Serverfehler, und OCR-Vorlagen fordern die richtigen Berechtigungen an.",
-          "einordnung": "Relevant für die Anbindung an den Vault: Der Fix am Suchindex ist genau der Punkt, der nach Updates die Volltextsuche lahmlegt.",
+          "titel": "paperless-ngx 3.6.0 → 3.6.2: reines Fehlerbehebungs-Update",
+          "aufmacher": "Für die Dokumentenablage liegt Version 3.6.2 vom 17. Dezember bereit — 14 Änderungen, keine neuen Funktionen.",
+          "fakten": "Behoben werden unter anderem veraltete Notizen nach dem Vorladen, Workflow-Filter mit gelöschten benutzerdefinierten Feldern, ein hängenbleibendes OCR-Datumsformat, der Versand der Archivversion per E-Mail (falscher Dateityp) sowie ein Navigationsfehler auf Dashboard-Karten. Dazu kommt eine klarere Versionsnummern-Logik.",
+          "einordnung": "Unkritisch und ohne Migration — ein ruhiges Fenster über die Feiertage genügt. Nebenbefund des Scans: ein Docker-Container läuft nicht, das sehe ich mir separat an.",
           "quellen": [
-            {"name": "Paperless-ngx v3.6.1 Release Notes", "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.1"}
+            {"name": "paperless-ngx Releases (v3.6.2)", "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.2"}
           ]
         },
         {
-          "titel": "Hermes Agent 1.0.5: neuere Commits verfügbar, kein Versionssprung",
-          "aufmacher": "Upstream liegen neuere Commits als die installierte 1.0.5 — inhaltlich ist es Aufräumarbeit an der CLI.",
-          "fakten": "Die jüngsten Änderungen betreffen eine typisierte Subcommand-Registry, das Aufteilen der Kanban-Parser-Konstanten für schnelleren Start sowie Stabilisierungen bei Testläufen. Neue Funktionen sind darin nicht enthalten.",
-          "einordnung": "Kein Handlungsdruck — ein Update lohnt erst mit dem nächsten Feature-Release.",
+          "titel": "KI-gestützte Angriffe: Allstate nennt IT-Störungen Hacking, 80 US-Behörden über IIS-Lücke getroffen",
+          "aufmacher": "Der US-Versicherer Allstate führt wochenlange IT-Störungen auf mutmaßlich KI-gestützte Cyberangriffe zurück; parallel traf eine Einbruchswelle über eine Microsoft-IIS-Schwachstelle rund 80 US-Behörden.",
+          "fakten": "Betroffen waren laut Bericht Kundenservice und Neugeschäft. Unter den rund 80 getroffenen Stellen sind NASA und das US-Justizministerium. Forensische Ergebnisse zu Tätern und möglichem Datenzugriff stehen noch aus.",
+          "einordnung": "Der Fall zeigt die Richtung: Angriffe werden automatisiert und in Echtzeit angepasst. Für die eigenen Dienste heißt das: exponierte Weboberflächen aktuell halten und den Reverse Proxy nicht als Sicherheitsnetz verstehen.",
           "quellen": [
-            {"name": "Hermes Agent, Repository", "url": "https://github.com/NousResearch/hermes-agent/commits/main"}
+            {"name": "the-decoder.de, 17.12.2026", "url": "https://the-decoder.de/ki-hacker-greifen-weiter-privatwirtschaft-und-us-regierung-an/"}
           ]
         }
       ]
     },
     {
-      "titel": "KI",
+      "titel": "Deutsche / europäische KI",
       "artikel": [
         {
-          "titel": "Gemini Titanium: Google bringt ein KI-Modell nur für die Cyberabwehr",
-          "aufmacher": "Google Deepmind hat mit Gemini Titanium ein spezialisiertes Sicherheitsmodell veröffentlicht — fünf Forschungsgruppen fanden damit in 48 Stunden über 100 unbekannte Zero-Days.",
-          "fakten": "In der C++-Codebasis von Chromium spürte Titanium über Googles Agenten CodeMender 140 bislang unbekannte, komponentenübergreifende Schwachstellen auf — nach Google-Angaben fünfmal mehr als vergleichbare Modelle. Im Betriebstest von Google Security Operations erreichte es 85,2 Prozent Genauigkeit bei echten Kundenwarnungen und 79,9 Prozent bei simulierter Ursachenanalyse, bei 2,3-facher Geschwindigkeit. Der Zugang bleibt vorerst auf geprüfte Organisationen über das Programm „Fairwind Beacon\" beschränkt; später soll die API in Gemini for Business 6 US-Dollar pro Million Eingabe- und 30 US-Dollar pro Million Ausgabe-Token kosten.",
-          "einordnung": "Die Kehrseite: Was in 48 Stunden hunderte Lücken findet, findet sie auch für Angreifer. Bei HA, Paperless und NAS bleibt zeitnahes Patchen wichtiger als jede Erkennungsregel.",
+          "titel": "Mistral bringt Nano und Flash 5 — und nimmt 229 Millionen Euro für eigene Rechenleistung auf",
+          "aufmacher": "Mistral AI hat am 17. Dezember zwei offene Modelle veröffentlicht: Mistral Nano und Mistral Flash 5.",
+          "fakten": "Flash 5 hat 422 Milliarden Parameter und liegt laut Mistral auf Augenhöhe mit DeepSeek V4.1 Flash, bleibt aber unter Moonshot Kimi K3.1. Nano ist ein Zehntel der Größe heutiger Frontier-Modelle und läuft auf einer einzelnen Nvidia H100; Flash 5 braucht acht H100 oder zwei B200/B300. Beide wurden mit Nvidia von Grund auf neu trainiert. Zwei Tage zuvor nahm Mistral 229 Millionen Euro Schuldfinanzierung für zusätzliche Rechenkapazität in Les Ulis bei Paris auf, teilweise staatlich über Bpifrance abgesichert.",
+          "einordnung": "Modelle dieser Klasse lokal betreibbar zu machen, ist der interessante Teil für eigene RAG- und Agenten-Setups: Flash 5 für Dokumentenanalyse und Agentenketten, Nano für hohe Tokenmengen.",
           "quellen": [
-            {"name": "the-decoder, 16.12.2026", "url": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/"}
+            {"name": "TechCrunch, 17.12.2026", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+            {"name": "Data Center Dynamics, 17.12.2026", "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/"},
+            {"name": "Mistral AI Newsroom", "url": "https://mistral.ai/news/"}
           ]
         }
       ]
@@ -155,32 +138,30 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Deutschlands Industrie wächst im Dezember nur noch langsam",
-          "aufmacher": "Der vorläufige Einkaufsmanagerindex für das verarbeitende Gewerbe Deutschlands liegt im Dezember bei 52,1 Punkten.",
-          "fakten": "Der Eurozonen-Composite-Index kommt auf 51,3 Punkte, getragen von schwächerem deutschem Wachstum, während die französische Wirtschaft den dritten Monat in Folge schrumpfte. Für Italien ist das die entscheidende Frage: Der größte Exportmarkt der italienischen Industrie bleibt in der Expansionszone, verliert aber an Tempo.",
-          "einordnung": "",
+          "titel": "🇮🇹 Italien — Ifo-Geschäftsklima im Dezember bei 90,7 Punkten",
+          "aufmacher": "Das Ifo-Geschäftsklima für Deutschland liegt im Dezember bei 90,7 Punkten.",
+          "fakten": "Milano Finanza meldete den Wert am 17. Dezember aus der laufenden Ifo-Erhebung; die Stimmung der deutschen Unternehmen bleibt damit auf flachem Niveau. Zuvor war der ZEW-Index der Finanzmarktprofis im Dezember deutlich gefallen.",
+          "einordnung": "In Italien wird der Wert als Frühindikator für die deutsche Binnennachfrage gelesen — relevant, weil Italiens Exporte stark an der deutschen Industrie hängen. Quelle: Milano Finanza, 17.12.2026 (Original: „Germania: indice Ifo dicembre a 90,7 punti“).",
           "quellen": [
-            {"name": "Milano Finanza, 16.12.2026 (Original: „Germania: Pmi manifatturiero dicembre preliminare a 52,1 punti\")", "url": "https://www.milanofinanza.it/mfnewswires/germania-pmi-manifatturiero-dicembre-preliminare-a-52-1-punti-202612161012026929"},
-            {"name": "Milano Finanza, 16.12.2026 (Original: „Eurozona: Pmi composito dicembre preliminare a 51,3 punti\")", "url": "https://www.milanofinanza.it/mfnewswires/eurozona-pmi-composito-dicembre-preliminare-a-51-3-punti-202612161116012338"}
+            {"name": "Milano Finanza, 17.12.2026", "url": "https://www.milanofinanza.it/mfnewswires/germania-indice-ifo-dicembre-a-90-7-punti-202612171036024186"}
           ]
         },
         {
-          "titel": "🇳🇱 Niederlande — Sachsen-Anhalt kündigt den Vertrag mit dem MDR",
-          "aufmacher": "Der Landtag von Sachsen-Anhalt hat am Mittwoch mit 43 von 82 Stimmen beschlossen, den Medienvertrag mit dem Mitteldeutschen Rundfunk zu kündigen — 39 Abgeordnete stimmten dagegen.",
-          "fakten": "Getragen wurde die Abstimmung von AfD und BSW; Sachsen-Anhalt wird seit dem 8. Dezember von einer AfD-Minderheitsregierung geführt. In Den Haag wird der Vorgang aufmerksam verfolgt, weil er das öffentlich-rechtliche System insgesamt berührt — über den NPO-Haushalt läuft dort eine vergleichbare Debatte.",
-          "einordnung": "",
+          "titel": "🇳🇱 Niederlande — Zwölf Jahre Haft für deutschen Kinderarzt",
+          "aufmacher": "Ein 46-jähriger deutscher Kinderarzt ist wegen Missbrauchs von 70 Kindern zu zwölf Jahren Haft verurteilt worden.",
+          "fakten": "Die Taten fanden zwischen 2016 und 2025 auf Kinderstationen in Rathenow und Nauen westlich von Berlin statt, die Opfer waren zwei bis 20 Jahre alt; die Staatsanwaltschaft hatte 14 Jahre und acht Monate gefordert. Das Gericht verhängte zusätzlich ein lebenslanges Berufsverbot und Sicherungsverwahrung.",
+          "einordnung": "NOS berichtet ausführlich über den Fall — in den Niederlanden wird er als Beleg für die dortige Debatte über Kontrolle in Kliniken gelesen. Quelle: NOS, 17.12.2026 (Original: „Duitse kinderarts krijgt 12 jaar cel voor seksueel misbruik van 70 kinderen“).",
           "quellen": [
-            {"name": "Duitsland Instituut / Duitslandweb, 16.12.2026 (Original: „Saksen-Anhalt: Veel kritiek op AfD-regeringsverklaring\")", "url": "https://duitslandinstituut.nl/artikel/69312/saksen-anhalt-veel-kritiek-op-afd-regeringsverklaring"},
-            {"name": "tagesschau, Hintergrund zu den Medienverträgen", "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"}
+            {"name": "NOS, 17.12.2026", "url": "https://nos.nl/artikel/2644402-duitse-kinderarts-krijgt-12-jaar-cel-voor-seksueel-misbruik-van-70-kinderen"}
           ]
         },
         {
-          "titel": "🇫🇷 Frankreich — US-Gaskraftwerke für KI sollen mehr CO₂ ausstoßen als ganz Deutschland",
-          "aufmacher": "Laut einer Umweltorganisation würden die 130 für KI-Rechenzentren geplanten Gaskraftwerke in den USA mehr Treibhausgase emittieren, als Deutschland insgesamt ausstößt.",
-          "fakten": "Die Zahl stammt aus einer am Mittwoch veröffentlichten Analyse einer NGO, über die Le Figaro und AFP berichten; Vergleichsmaßstab ist Deutschland als größter Emittent Europas. Für Deutschland ist der Punkt doppelt heikel: Die Debatte um Strom für Rechenzentren wird zur Standortfrage — die USA nehmen die Emissionen in Kauf, um Kapazität zu gewinnen, während deutsche Rechenzentren an Netzentgelten und Genehmigungen hängen.",
-          "einordnung": "",
+          "titel": "🇫🇷 Frankreich — SPD tauscht die Führung aus: Schwesig und Heil",
+          "aufmacher": "Die deutsche SPD bekommt zwei neue Vorsitzende: Manuela Schwesig und Hubertus Heil.",
+          "fakten": "Das Präsidium nominierte beide am Abend des 16. Dezember; bestätigen soll sie ein außerordentlicher Parteitag am 16. und 17. Januar 2027. Beide sind nicht Teil der Regierungsmannschaft mit der CDU — der Wechsel ist der Versuch, Profil gegenüber dem Kabinett Merz zu schärfen.",
+          "einordnung": "L'Humanité liest das als Selbsterhaltungsmanöver einer Partei, die von Wahl zu Wahl verliert — für die Stabilität der Koalition in Berlin ist entscheidend, wie viel Distanz die neue Führung zulässt. Quelle: L'Humanité, 17.12.2026 (Original: „Allemagne : Manuela Schwesig et Hubertus Heil, deux nouvelles têtes d'un SPD en crise“).",
           "quellen": [
-            {"name": "Le Figaro, 16.12.2026 (Original: „Pour alimenter l'IA, les 130 centrales à gaz prévues aux États-Unis pollueraient plus que l'Allemagne, selon une ONG\")", "url": "https://www.lefigaro.fr/secteur/high-tech/pour-alimenter-l-ia-les-130-centrales-a-gaz-prevues-aux-etats-unis-pollueraient-plus-que-l-allemagne-20261216"}
+            {"name": "L'Humanité, 17.12.2026", "url": "https://www.humanite.fr/monde/acces-au-logement/allemagne-manuela-schwesig-et-hubertus-heil-deux-nouvelles-tetes-dun-spd-en-crise"}
           ]
         }
       ]
