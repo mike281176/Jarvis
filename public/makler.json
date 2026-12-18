@@ -1,7 +1,7 @@
 {
   "stand": "2026-12-18",
   "hinweis": "Makler mit eigener Objektliste in Rhein-Sieg-Kreis, Bonn und Köln. aktiv=true laufen im Cron Mo+Do 09:30.",
-  "zaehlung": { "aktiv": 9, "vorgeschlagen": 21 },
+  "zaehlung": { "aktiv": 10, "vorgeschlagen": 20 },
   "makler": [
     { "name": "Sieger & Sieger", "ort": "Troisdorf", "gebiet": "Troisdorf, Rhein-Sieg-Kreis", "quelle": "https://www.sieger-sieger.de/", "objektarten": "Mehrfamilienhaus, Eigentumswohnung, Wohnhaus", "relevanz": "hoch", "aktiv": true, "technisch": "wird bereits ausgelesen (Sitemap)" },
     { "name": "CS Immobilien", "ort": "Rhein-Sieg-Kreis", "gebiet": "Rhein-Sieg-Kreis", "quelle": "https://www.immobilien-cs.com/verkauf/kaufobjekte/", "objektarten": "Mehrfamilienhaus, Eigentumswohnung, Wohnhaus", "relevanz": "hoch", "aktiv": true, "technisch": "wird bereits ausgelesen" },
@@ -33,6 +33,6 @@
     { "name": "Auction Partners", "ort": "Königswinter", "gebiet": "Königswinter, Köln, Bonn, Aachen", "quelle": "https://www.auctionpartners.de/", "objektarten": "Zwangsversteigerungen, Auktionen", "relevanz": "gering", "aktiv": false, "technisch": "Termine und Kataloge als eigene Liste" },
     { "name": "Henseler Wohnbau", "ort": "Köln", "gebiet": "Köln, Bonn, Bergisches Land", "quelle": "https://henseler-wohnbau.de/", "objektarten": "Neubau-Eigentumswohnung, Reihenhaus", "relevanz": "gering", "aktiv": false, "technisch": "Bauträger-Projektliste" },
     { "name": "terra colonia", "ort": "Köln", "gebiet": "Köln, urbanes NRW", "quelle": "https://terra-colonia.de/", "objektarten": "Neubau-Eigentumswohnung, Wohnanlagen", "relevanz": "gering", "aktiv": false, "technisch": "Projektliste" },
-    { "name": "DB Immobilien", "ort": "Niederkassel", "gebiet": "Niederkassel, Troisdorf, Sankt Augustin, Eitorf, Köln", "quelle": "https://dbimmobilien.info/objekte/", "objektarten": "Haus, Eigentumswohnung, Grundstück, Gewerbe und Renditeobjekte", "relevanz": "mittel", "aktiv": false, "technisch": "23 Objekte auf zwei Seiten, strukturierte Karten über die Maklersoftware onOffice, gut auslesbar" }
+    { "name": "DB Immobilien", "ort": "Niederkassel", "gebiet": "Niederkassel, Troisdorf, Sankt Augustin, Eitorf, Köln", "quelle": "https://dbimmobilien.info/objekte/", "objektarten": "Haus, Eigentumswohnung, Grundstück, Gewerbe und Renditeobjekte", "relevanz": "mittel", "aktiv": true, "technisch": "wird ausgelesen (23 Objekte, 18 davon Kauf)" }
   ]
 }
