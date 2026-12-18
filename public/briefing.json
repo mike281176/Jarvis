@@ -104,15 +104,17 @@
           "fakten": "Behoben werden unter anderem veraltete Notizen nach dem Vorladen, Workflow-Filter mit gelöschten benutzerdefinierten Feldern, ein hängenbleibendes OCR-Datumsformat, der Versand der Archivversion per E-Mail (falscher Dateityp) sowie ein Navigationsfehler auf Dashboard-Karten. Dazu kommt eine klarere Versionsnummern-Logik.",
           "einordnung": "Unkritisch und ohne Migration — ein ruhiges Fenster über die Feiertage genügt. Nebenbefund des Scans: ein Docker-Container läuft nicht, das sehe ich mir separat an.",
           "quellen": [
-            {"name": "paperless-ngx Releases (v3.6.2)", "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.2"}
+            {"name": "paperless-ngx Releases (v3.6.2), 17.12.2026", "url": "https://github.com/paperless-ngx/paperless-ngx/releases/tag/v3.6.2"},
+            {"name": "Docker Hub, Image-Tags paperlessngx/paperless-ngx", "url": "https://hub.docker.com/r/paperlessngx/paperless-ngx/tags?name=3.6.2"}
           ]
         },
         {
-          "titel": "KI-gestützte Angriffe: Allstate nennt IT-Störungen Hacking, 80 US-Behörden über IIS-Lücke getroffen",
-          "aufmacher": "Der US-Versicherer Allstate führt wochenlange IT-Störungen auf mutmaßlich KI-gestützte Cyberangriffe zurück; parallel traf eine Einbruchswelle über eine Microsoft-IIS-Schwachstelle rund 80 US-Behörden.",
-          "fakten": "Betroffen waren laut Bericht Kundenservice und Neugeschäft. Unter den rund 80 getroffenen Stellen sind NASA und das US-Justizministerium. Forensische Ergebnisse zu Tätern und möglichem Datenzugriff stehen noch aus.",
-          "einordnung": "Der Fall zeigt die Richtung: Angriffe werden automatisiert und in Echtzeit angepasst. Für die eigenen Dienste heißt das: exponierte Weboberflächen aktuell halten und den Reverse Proxy nicht als Sicherheitsnetz verstehen.",
+          "titel": "KI-gestützte Angriffswelle: Justice Department bestätigt Einbruch über IIS-Lücke CVE-2026-142748",
+          "aufmacher": "Das US-Justizministerium ermittelt nach einem Einbruch in sein Notfall-Kommunikationssystem — ausgeführt über die kritische IIS-Lücke NemesIIS.",
+          "fakten": "CVE-2026-142748 ist eine kritische Remote-Code-Execution in klassischem ASP.NET auf Microsoft IIS: ein einziger präparierter HTTP-Request genügt, ohne Anmeldung. Microsoft hat am 8. Dezember gepatcht, seither läuft die Ausnutzungswelle. Laut Reuters zählen rund 80 US-Regierungsstellen zu den Opfern, darunter NASA und das Energieministerium; aufgedeckt wurde der Fall, weil die Angreifer Logs ihres KI-Pentest-Frameworks ARTEX offen liegen ließen. Parallel meldet der Versicherer Allstate wochenlange IT-Störungen durch mutmaßlich KI-gestützte Angriffe.",
+          "einordnung": "Der Fall zeigt die Richtung: Angriffe werden automatisiert und in Echtzeit angepasst, und die Lücke zwischen Patch und Ausnutzung liegt bei Tagen. Für die eigenen Dienste heißt das: exponierte Weboberflächen aktuell halten und den Reverse Proxy nicht als Sicherheitsnetz verstehen.",
           "quellen": [
+            {"name": "BleepingComputer, 16.12.2026", "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"},
             {"name": "the-decoder.de, 17.12.2026", "url": "https://the-decoder.de/ki-hacker-greifen-weiter-privatwirtschaft-und-us-regierung-an/"}
           ]
         }
@@ -138,30 +140,33 @@
       "titel": "Ausland über Deutschland",
       "artikel": [
         {
-          "titel": "🇮🇹 Italien — Ifo-Geschäftsklima im Dezember bei 90,7 Punkten",
-          "aufmacher": "Das Ifo-Geschäftsklima für Deutschland liegt im Dezember bei 90,7 Punkten.",
-          "fakten": "Milano Finanza meldete den Wert am 17. Dezember aus der laufenden Ifo-Erhebung; die Stimmung der deutschen Unternehmen bleibt damit auf flachem Niveau. Zuvor war der ZEW-Index der Finanzmarktprofis im Dezember deutlich gefallen.",
+          "titel": "🇮🇹 Italien — Ifo-Geschäftsklima steigt leicht auf 90,7 Punkte",
+          "aufmacher": "Das Ifo-Geschäftsklima für Deutschland ist im Dezember von 90,6 auf 90,7 Punkte gestiegen.",
+          "fakten": "Milano Finanza meldete den Wert am 17. Dezember unmittelbar nach der Ifo-Veröffentlichung. Die Unternehmen beurteilen ihre Lage etwas besser, die Erwartungen bleiben gedämpft; zuvor war der ZEW-Index der Finanzmarktprofis im Dezember deutlich gefallen.",
           "einordnung": "In Italien wird der Wert als Frühindikator für die deutsche Binnennachfrage gelesen — relevant, weil Italiens Exporte stark an der deutschen Industrie hängen. Quelle: Milano Finanza, 17.12.2026 (Original: „Germania: indice Ifo dicembre a 90,7 punti“).",
           "quellen": [
-            {"name": "Milano Finanza, 17.12.2026", "url": "https://www.milanofinanza.it/mfnewswires/germania-indice-ifo-dicembre-a-90-7-punti-202612171036024186"}
+            {"name": "Milano Finanza, 17.12.2026", "url": "https://www.milanofinanza.it/mfnewswires/germania-indice-ifo-dicembre-a-90-7-punti-202612171036024186"},
+            {"name": "ifo Institut, Pressemitteilung 17.12.2026", "url": "https://www.ifo.de/pressemitteilung/2026-12-17/ifo-geschaeftsklimaindex-leicht-gestiegen-dezember-2026"}
           ]
         },
         {
           "titel": "🇳🇱 Niederlande — Zwölf Jahre Haft für deutschen Kinderarzt",
           "aufmacher": "Ein 46-jähriger deutscher Kinderarzt ist wegen Missbrauchs von 70 Kindern zu zwölf Jahren Haft verurteilt worden.",
-          "fakten": "Die Taten fanden zwischen 2016 und 2025 auf Kinderstationen in Rathenow und Nauen westlich von Berlin statt, die Opfer waren zwei bis 20 Jahre alt; die Staatsanwaltschaft hatte 14 Jahre und acht Monate gefordert. Das Gericht verhängte zusätzlich ein lebenslanges Berufsverbot und Sicherungsverwahrung.",
+          "fakten": "Das Landgericht Potsdam verurteilte ihn am 17. Dezember für Taten zwischen 2016 und 2025 auf Kinderstationen in Rathenow und Nauen; die Opfer waren zwei bis 20 Jahre alt. Die Staatsanwaltschaft hatte 14 Jahre und acht Monate gefordert, das Gericht verhängte zusätzlich Sicherungsverwahrung und ein lebenslanges Berufsverbot. Aufgedeckt wurde die Serie durch die Anzeige einer Mutter und anschließende Bildfunde.",
           "einordnung": "NOS berichtet ausführlich über den Fall — in den Niederlanden wird er als Beleg für die dortige Debatte über Kontrolle in Kliniken gelesen. Quelle: NOS, 17.12.2026 (Original: „Duitse kinderarts krijgt 12 jaar cel voor seksueel misbruik van 70 kinderen“).",
           "quellen": [
-            {"name": "NOS, 17.12.2026", "url": "https://nos.nl/artikel/2644402-duitse-kinderarts-krijgt-12-jaar-cel-voor-seksueel-misbruik-van-70-kinderen"}
+            {"name": "NOS, 17.12.2026", "url": "https://nos.nl/artikel/2644402-duitse-kinderarts-krijgt-12-jaar-cel-voor-seksueel-misbruik-van-70-kinderen"},
+            {"name": "rbb24, 17.12.2026", "url": "https://www.rbb24.de/panorama/beitrag/2026/12/prozess-kinderarzt-brandenburg-sexueller-missbrauch-urteil.html"}
           ]
         },
         {
           "titel": "🇫🇷 Frankreich — SPD tauscht die Führung aus: Schwesig und Heil",
           "aufmacher": "Die deutsche SPD bekommt zwei neue Vorsitzende: Manuela Schwesig und Hubertus Heil.",
-          "fakten": "Das Präsidium nominierte beide am Abend des 16. Dezember; bestätigen soll sie ein außerordentlicher Parteitag am 16. und 17. Januar 2027. Beide sind nicht Teil der Regierungsmannschaft mit der CDU — der Wechsel ist der Versuch, Profil gegenüber dem Kabinett Merz zu schärfen.",
+          "fakten": "Präsidium und Vorstand nominierten beide am Mittwochabend, dem 16. Dezember; bestätigen soll sie ein außerordentlicher Parteitag am 16. und 17. Januar 2027. Beide sind nicht Teil der Regierungsmannschaft mit der CDU — der Wechsel ist der Versuch, Profil gegenüber dem Kabinett Merz zu schärfen.",
           "einordnung": "L'Humanité liest das als Selbsterhaltungsmanöver einer Partei, die von Wahl zu Wahl verliert — für die Stabilität der Koalition in Berlin ist entscheidend, wie viel Distanz die neue Führung zulässt. Quelle: L'Humanité, 17.12.2026 (Original: „Allemagne : Manuela Schwesig et Hubertus Heil, deux nouvelles têtes d'un SPD en crise“).",
           "quellen": [
-            {"name": "L'Humanité, 17.12.2026", "url": "https://www.humanite.fr/monde/acces-au-logement/allemagne-manuela-schwesig-et-hubertus-heil-deux-nouvelles-tetes-dun-spd-en-crise"}
+            {"name": "L'Humanité, 17.12.2026", "url": "https://www.humanite.fr/monde/acces-au-logement/allemagne-manuela-schwesig-et-hubertus-heil-deux-nouvelles-tetes-dun-spd-en-crise"},
+            {"name": "tagesschau, 17.12.2026", "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html"}
           ]
         }
       ]
